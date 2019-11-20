@@ -7,7 +7,7 @@ Now that you've got everything setup let's walk you through how to interact with
 
 ### The Story
 John Snow is aiming to become a first generation high school graduate. John's counselor, Maria, has encouraged him to seek out opportunities at local colleges by registering and attending events aimed at High School seniors. John begins his search at the University of St. Thomas. John finds an event taking place this week. As he completes the registration process he sees that the University is offering attendees a free lunch. He is also offered the option of speaking with a counselor. And to make things even sweeter - he gets free ice cream if he does! What does he do? He signs up for both!<br><br>
-After submitting his Registration, John receives a confirmation email along with event details as well as a link to save the event to his personal calendar. John also notices a link to a free parking pass and a link to cancel his registration should anything come up. "Well that was easy!" John says out loud! The next day at school John tells his counselor that he's registered for the event at UST and she makes a point to jot that down in Salesforce.
+After submitting his Registration, John receives a confirmation email along with event details as well as a link to add the event to his personal calendar. John also notices a link to a free parking pass and a link to cancel his registration should anything come up. "Well that was easy!" John says out loud! The next day at school John tells his counselor that he's registered for the event at UST and she makes a point to jot that down in Salesforce.
 
 ### Finding the Event
 1. Run the command `cci org brower <org_name>`. This command will open up your scratch org in a browser.<br>
