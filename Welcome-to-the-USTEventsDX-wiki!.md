@@ -3,7 +3,7 @@
 ## Getting Started for Admins and Developers!
 
 If you've made it this far then you've successfully installed the USTEvents app in a developer scratch org using the information located [here](https://github.com/tcdahlberg/USTEventsDX/blob/master/docs/scatch-org-creation.md). Congrats!<br><br>
-Now that you've got everything setup let's walk you through how to interact with the App based on the sample data that was included as part of the install using your scratch org.
+Now that you've got everything setup let's walk you through how to interact with the App, using your scratch org, based on the sample data that was included as part of the install.
 
 ### The Story
 John Snow is aiming to become a first generation high school graduate. John's counselor, Maria, has encouraged him to seek out opportunities at local colleges by registering and attending events aimed at High School seniors. John begins his search at the University of St. Thomas. John finds an event taking place this week. As he completes the registration process he sees that the University is offering attendees a free lunch. He is also offered the option of speaking with a counselor. And to make things even sweeter - he gets free ice cream if he does! What does he do? He signs up for both! Duh! After submitting his Registration, John receives a confirmation email along with event details as well as a link to save the event to his personal calendar. John also notices a link to a free parking pass and a link to cancel his registration should anything come up. "Well that was easy!", John says outloud! The next day at school John tells his counselor that he's registered for the event at UST and she makes a point to jot that down in Salesforce.
