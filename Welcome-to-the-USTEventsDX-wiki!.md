@@ -1,4 +1,4 @@
-# THIS WIKI IS UNDER CONSTRUCTION AT THIS TIME.
+# THIS WIKI IS UNDER CONSTRUCTION.
 
 ## Getting Started for Admins and Developers!
 
