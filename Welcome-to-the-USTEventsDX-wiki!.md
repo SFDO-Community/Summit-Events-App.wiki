@@ -1,6 +1,6 @@
 # THIS WIKI IS UNDER CONSTRUCTION.
 
-## Getting Started for Admins and Developers!
+## Test out the USTEvents App in your Scratch Org!
 
 If you've made it this far then you've successfully installed the USTEvents app in a developer scratch org using the information located [here](https://github.com/tcdahlberg/USTEventsDX/blob/master/docs/scatch-org-creation.md). Congrats!<br><br>
 Now that you've got everything setup let's walk you through how to interact with the App, using your scratch org, based on the sample data that was included as part of the install.
