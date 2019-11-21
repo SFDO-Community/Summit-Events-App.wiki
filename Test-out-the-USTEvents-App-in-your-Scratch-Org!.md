@@ -9,7 +9,7 @@ John Snow is aiming to become a first generation high school graduate. John's co
 That evening, John opens his email on his phone and sees a link to the event forwarded to him by Maria. As he completes the registration process he sees that the University is offering attendees a free lunch as part of the event. He is also offered the option to schedule an appointment with a University counselor. And to make things even sweeter - he gets free ice cream if he does! What does he do? He signs up for both!
 
 
-After submitting his Registration, John receives a confirmation email along with event details and a link to add the event to his personal calendar. John also notices a link to a free parking pass in the email and a link to cancel his registration should anything come up. "Well that was easy!" John says out loud! The next day at school John tells his counselor that he's registered for the event at the University of St. Thomas and she makes a point to jot that down as a win in Salesforce.
+After submitting his Registration, John receives a confirmation email along with event details and a link to add the event to his personal calendar. John also notices a link to a free parking pass in the email and a link to cancel his registration should anything come up. "Well that was easy!" John says out loud! The next day, Maria receives an email from John letting her know that registered for the event at the University of St. Thomas. Maria smiles to herself and makes a point to jot that down as a win in Salesforce.
 
 ### Finding the Event
 1. Run the command `cci org brower <org_name>`. This command will open up your scratch org in a browser.<br>
