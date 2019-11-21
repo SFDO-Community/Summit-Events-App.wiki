@@ -29,3 +29,7 @@ After submitting his Registration, John receives a confirmation email along with
 
 ### Event Registration Email is Received
 10. 
+
+### The University of St. Thomas Events Team
+
+The Events team receives an alert that a new registration has come in. 
