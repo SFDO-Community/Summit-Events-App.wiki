@@ -1,4 +1,4 @@
-# THIS WIKI IS UNDER CONSTRUCTION.
+# THIS PAGE IS UNDER CONSTRUCTION.
 
 ## Test out the USTEvents App in your Scratch Org!
 
