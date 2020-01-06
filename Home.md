@@ -1,1 +1,1 @@
-Welcome to the USTEventsDX wiki!
+Welcome to the USTEventsDX wiki!  Thad asked me to write something here.
