@@ -21,7 +21,7 @@ _Note: This application is being built with a focus on Higher Education. That be
 
 * Method: Work to establish and sustain a dedicated project team of community sponsored organizations.
     * Measure(s):
-        * Committed project team with organizational diversity of at least 3 and project roles of manager, developer, QA testers, technical writer, support and marketing being claimed by those on the team using Open Source Common Definitions (https://powerofus.force.com/s/article/SFDO-OSC-Build-Team#ariaid-title3) as a guide for these roles.
+        * Committed project team with organizational diversity of at least 3 and project roles of manager, developer, QA testers, technical writer, support and marketing being claimed by those on the team using [Open Source Common Definitions](https://powerofus.force.com/s/article/SFDO-OSC-Build-Team#ariaid-title3) as a guide for these roles.
 * Method: Utilize continuous integration development and collaboration framework starting with CumulusCI, Salesforce DX, and GitHub.
     * Measure(s):
         * 10 GitHub users star the project repository
@@ -46,7 +46,7 @@ _Note: This application is being built with a focus on Higher Education. That be
         * Encourage early adopters to attend at least 1 Sprint in 2020
 * Method: Couple EDA and/or NPSP data as much as possible to not reinvent already in use best data architecture practices.
     * Measure(s):
-        * School lookup and program linkages re-established in event definition (currently commented out because of previous non-Salesforce.org (http://non-salesforce.org/) data architectures).
+        * School lookup and program linkages re-established in event definition (currently commented out because of previous non-Salesforce.org data architectures).
 
 ## Obstacles
 
@@ -55,4 +55,4 @@ _Note: This application is being built with a focus on Higher Education. That be
 * Lack of community visibility and engagement around solution as it stands today.
 * Lack of invested community resources (i.e. developers, admins, business analysts, documenters, testers, and engagers).
 * Lack of community experience collaborating in an Open Source environment.
-* Lack of community experience using Salesforce.org (http://salesforce.org/) continuous development and delivery toolsets.
+* Lack of community experience using Salesforce.org continuous development and delivery toolsets.
