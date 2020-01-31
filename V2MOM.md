@@ -6,16 +6,16 @@ What's a V2MOM you may ask. That's a good question and there is a [Trailhead for
 
 To introduce a sustainable open source community events app that serves a broad variety of needs for EDUs and NGOs. The event solution has the flexibility needed to offer events of different types: paid, free, group, guests, and individual. The solution will include the full life cycle of the event: registration, receipting, confirmation, reporting and web faced exposure. This solution facilitates a Salesforce connected campus and will be compatible with Salesforce.org’s Data Architectures.
 
-Note: This application is being built with a focus on Higher Education. That being said, the project understands the application has value for both K-12 and nonprofit audiences. This project encourages other uses and welcomes any support around increasing the flexibility of its architecture.
+_Note: This application is being built with a focus on Higher Education. That being said, the project understands the application has value for both K-12 and nonprofit audiences. This project encourages other uses and welcomes any support around increasing the flexibility of its architecture._
 
 ## Values
 
-* Trust: We value solutions built upon the continuous feedback and engagement of its community. Everything that goes into this solution is considered to have merit by its core community of users. When installing such solutions, an org should assured knowing they have access to a dedicated project team ready to support them should they encounter any issues, speed-bumps, or have questions.
-* Community Sourced Innovation: We value the belief that a rising tide lifts all boats and by working together we can support and sustain the life of this application to the benefit of all involved.
-* Continuous Delivery: We value innovating quickly by removing development obstacles to support feature enhancements, issue resolution, and release management.
-* Ease of adoption: We value the fact that lowering the cost of implementation and ongoing support increases the potential for adoption and we’ve uphold this value through the introduction of an engaged open source community of collaborators and contributors, a dedicated project team, and an architecture that is compatible with EDA and/or NPSP.
-* Ease of use: We value the need for end users (non admins and developers) to find this solution intuitive to use in the creation, reporting, and management of events.. 
-* Flexibility: We value maintaining an architecture that is versatile enough to match the event needs of a variety business process and/or department needs.
+* **Trust** - We value solutions built upon the continuous feedback and engagement of its community. Everything that goes into this solution is considered to have merit by its core community of users. When installing such solutions, an org should assured knowing they have access to a dedicated project team ready to support them should they encounter any issues, speed-bumps, or have questions.
+* **Community Sourced Innovation** - We value the belief that a rising tide lifts all boats and by working together we can support and sustain the life of this application to the benefit of all involved.
+* **Continuous Delivery** - We value innovating quickly by removing development obstacles to support feature enhancements, issue resolution, and release management.
+* **Ease of adoption** - We value the fact that lowering the cost of implementation and ongoing support increases the potential for adoption and we’ve uphold this value through the introduction of an engaged open source community of collaborators and contributors, a dedicated project team, and an architecture that is compatible with EDA and/or NPSP.
+* **Ease of use** - We value the need for end users (non admins and developers) to find this solution intuitive to use in the creation, reporting, and management of events.. 
+* ****Flexibility**** - We value maintaining an architecture that is versatile enough to match the event needs of a variety business process and/or department needs.
 
 ## Methods & Measures
 
