@@ -1,4 +1,6 @@
-*Power of Us Hub* - https://powerofus.force.com/s/group/0F91E000000bo8OSAQ/summit-events-app
+### **Power of Us Hub**<h3>
+_https://powerofus.force.com/s/group/0F91E000000bo8OSAQ/summit-events-app_
+
 The Power of Us Hub is (or will be) the public facing site to the Open Source Tool (Summit Events) regarding *community engagement* with the intention of it being a space for:
 
     * Central location for all Summit Events engagement
@@ -8,7 +10,9 @@ The Power of Us Hub is (or will be) the public facing site to the Open Source To
     * Release Announcement and Schedules
 
  
-*GitHub* - https://github.com/tcdahlberg/Summit-Events-App
+### **GitHub**<h3>
+_https://github.com/tcdahlberg/Summit-Events-App_
+
 Github is the public facing site for the Open Source Tool (Summit Events) regarding *all development* with the intention of it being a space for:
 
     * Code Management
@@ -19,7 +23,9 @@ Github is the public facing site for the Open Source Tool (Summit Events) regard
     * Backlogged items (with a Backlog label)
 
  
-*Asana - **https://app.asana.com/0/1161331834969618/board* (https://app.asana.com/0/1161331834969618/board)
+### **Asana**<h3>
+_https://app.asana.com/0/1161331834969618/board_
+
 Asana is the Summit Events User Group’s *project management* tool for non-development efforts with the intention of tracking:
 
     * Pre-GitHub project management
