@@ -5,6 +5,7 @@ Role | Description | Members
 Project Team Members: | Members who are involved in the overall development of Summit Events doing a variety of things to advance the Open Source solution | [Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw), [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5), [Jim Hubert](https://powerofus.force.com/s/profile/0051E000003iaTwQAI), [Mike Walter](https://powerofus.force.com/s/profile/00580000008ZkSLAA0), [Farrah Friedrich](https://powerofus.force.com/s/profile/0058000000A6dbNAAR), [Shayna Stockon](https://powerofus.force.com/s/profile/0058000000FLsXBAA1)
 
 
+
 To ensure the sustainability of Summit Events, there are Key roles with assigned team members to fulfill the following roles at minimum:
 
 Role | Description | Lead | Support
