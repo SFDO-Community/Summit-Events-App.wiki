@@ -10,7 +10,7 @@ To ensure the sustainability of Summit Events, there are Key roles with assigned
 
 Role | Description | Lead | Support
 -------|------------|-------------|---------------|
-Product Owner | Person to sets direction for Summit Events.| | 
+Product Owner | Person to sets direction for Summit Events.| [Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw) | 
 Project Manager: | This person leads the project as a whole, schedules and runs meetings, and provides meeting notes. The PM is the hub of communication and keeps the team on track. |[Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw)| |
 Developer/Engineer: | Projects with technical elements (like custom code or apps) need a technical engineer to develop the build. This role will likely also package and release your application using GitHub and CumulusCI. | [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | 
 Quality Assurance Tester: | Each new element will need to be thoroughly tested to ensure a quality product. | | 
