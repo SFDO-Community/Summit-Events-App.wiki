@@ -2,7 +2,7 @@ Developments identified below are articulating when development will start with 
 
 ## Sprint One - 2020
 
-Hope to see you March 30 - April 1 at the [Salesforce.org Open Source Community Sprint - Atlanta](https://www.eventbrite.com/e/salesforceorg-open-source-community-sprint-atlanta-registration-86857542247)!
+Hope to see you virtually March 31 - April 1 at the [Salesforce.org Open Source Community Sprint - Virtual](https://quip.com/CyI6AWvRrw7O)!
 
 Payment processes - Touchnet Upay (open to more later)
 
