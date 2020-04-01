@@ -1,0 +1,1 @@
+![Summit Events App ERD](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20ERD.PNG?raw=true)
