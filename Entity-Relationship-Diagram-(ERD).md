@@ -1,1 +1,0 @@
-![ERD for Summit Events](https://drive.google.com/file/d/1XkQMIa-zMilHW1p7crtMuxFXS8Xbq8lf/view?usp=sharing)
