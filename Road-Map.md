@@ -27,7 +27,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 
 ### Project Team Accomplishments
 * Demo of current state to Sprint Group
-* ERD for Summit Events to GitHub
+* [ERD for Summit Events to GitHub](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/ERD)
 * Summit Events added to Metecho
 * Collaboration efforts in development through GitHub
 * Started developing a data dictionary
