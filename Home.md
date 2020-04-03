@@ -6,7 +6,7 @@ The Summit Events App is a sustainable open source community events app that ser
 
 * [V2MOM statement](https://github.com/tcdahlberg/Summit-Events-App/wiki/V2MOM) (Vision, Values, Methods, Obstacles, Measures)
 * [Project Roadmap](https://github.com/tcdahlberg/Summit-Events-App/wiki/Road-Map)
-* [Recorded Demo](https://stthomas.zoom.us/rec/play/7JQpceuoqj03GYGT5gSDUfMoW43rJq-s13JL-aENxBqwUXVRNgKkZLURZ7eMpSdBz3AK4f8bDToecuUf?startTime=1585079741000&_x_zm_rtaid=SgeYI3aNSYiMtMXEBn0KIQ.1585950513439.27f6ac6e8370c20412dce88e54fdb019&_x_zm_rhtaid=158)
+* [Recorded Demo - March 2020](https://stthomas.zoom.us/rec/play/7JQpceuoqj03GYGT5gSDUfMoW43rJq-s13JL-aENxBqwUXVRNgKkZLURZ7eMpSdBz3AK4f8bDToecuUf?startTime=1585079741000&_x_zm_rtaid=SgeYI3aNSYiMtMXEBn0KIQ.1585950513439.27f6ac6e8370c20412dce88e54fdb019&_x_zm_rhtaid=158)
 
 [1]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/scatch-org-creation.md> "Setting up Summit Events App for Scratch org Development"
 [2]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/Prod-Install.md> "How to install Summit Events in Production, Sandbox, or Dev org"
