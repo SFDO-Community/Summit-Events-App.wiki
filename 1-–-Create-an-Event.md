@@ -21,7 +21,7 @@ _Step 3 only applies if you are using record types. Record types are used to onl
     * Confirmation Page
     * Cancel Review Page
 
-## Information(Details)
+## Information (Details) section fields
 
 **Event Label**: This is a Salesforce standard field. Salesforce uses this field across the system. For example, other event objects (will be explained later) such as Summit Event Instances and Summit Event Registrations use this field as a reference to a parent event. 
 
@@ -53,8 +53,9 @@ The field uses picklist values that have been defined by your Salesforce admin f
 
 **Template**: Pre-programmed template/page layout for the event registration pages. 
 The field has the following picklist values:
-* GeneralSLDS: this is the default template based on the [Salesforce Lightning Design System](https://www.lightningdesignsystem.com/)
-NOTE: You are encouraged to create your own custom templates and add them as options to this field.
+* GeneralSLDS: this is the default template based on the [Salesforce Lightning Design System](https://www.lightningdesignsystem.com/).
+
+_Note: You are encouraged to create your own custom templates and add them as options to this field._
 
 **Alternative Registration URL**: If you do not wish to use Salesforce for event registration but rather another event system, please enter the URL to that registration page to this field. For example, you want people to register the event on Eventbrite. By using this field, you will just create a shell for the event in Salesforce. Salesforce will not execute the registration process or store any registration-related data. The whole registration process will be handled by the external event system.
 
@@ -68,55 +69,64 @@ NOTE: You are encouraged to create your own custom templates and add them as opt
 
 **Event Instance Feed URL**: (Formula) You will not need to edit this.
 
-_NOTE: Although you will need to set up a Summit Event Instance to view the event registration page, the screenshot below shows how the fields in the Information section display on the registration page._
+_Note: Although you will need to set up a Summit Event Instance to view the event registration page, the screenshot below shows how the fields in the Information section display on the registration page._
 
-## Options
- 
-Ask Mailing Address: Specify whether to ask mailing address on the registration page. The default value is Checked. On the event registration page, the Street, Zip, City, and State are required to submit a registration.
- 
 
-Ask Phone:  Specify whether to ask phone numbers on the registration page. The default value is Checked. 
+
+## Options section fields
+ 
+**Ask Mailing Address**: Specify whether to ask mailing address on the registration page. The default value is Checked. On the event registration page, the Street, Zip, City, and State are required to submit a registration.
+
+**Ask Phone**: Specify whether to ask phone numbers on the registration page. The default value is Checked. 
 The phone numbers are asked under the Student Information section on the event registration page. Home Phone, Mobile Phone and a checkbox “I am willing to receive text messages about this event” are given on the page, but none of them are required to submit the registration.
+
+**Ask if Parent**: Ask whether the registrant is a parent/guardian or student. The default value is Unchecked. 
+If the box is checked, the registrant will have to pick a value from the drop-down list “I am:” on the event registration page. The values in the drop-down list are: 
+* The student
+* A student parent/guardian
+* Other
+
+**Include Time frame List**: Ask whether the registrant has a preferred visit time. The default value is Unchecked. 
+If the box is checked, the registrant will have to pick a value from the drop-down list “Preferred visit Time” on the event registration page. The drop-down menu is under the Additional Information section. The values in the drop-down list are:
+* Morning
+* Afternoon
+* All Day
  
+**Ask Date of Birth**: Has the following three options:
+* Do not ask
+* Ask
+* Ask and require
 
-Ask if Parent: Ask whether the registrant is a parent/guardian or student. The default value is Unchecked. 
-If the box is checked, the registrant will have to pick a value from the drop-down list “I am:” on the event registration page. The values in the drop-down list are “The student”, “A student parent/guardian” and “Other”. 
- 
+**Allow Other Attendees**: Specify whether to allow other attendees to the event in addition to the registrant.  The default value is Unchecked.
 
-Include Time frame List: Ask whether the registrant has a preferred visit time. The default value is Unchecked. 
-If the box is checked, the registrant will have to pick a value from the drop-down list “Preferred visit Time” on the event registration page. The drop-down menu is under the Additional Information section. The values in the drop-down list are “Morning”, “Afternoon” and “All Day”. 
- 
-
-Portal Login Required: Specify whether the registrant is required to log in through the student portal. This field is usually used for events such as interviews. The default value is Unchecked.
-
-Allow Other Attendees: Specify whether to allow other attendees to the event in addition to the registrant.  The default value is Unchecked.
-
-Max Other Attendees: If Allow Other Attendees is checked, then specify how many other attendees are allowed to the event. 
+**Max Other Attendees**: If Allow Other Attendees is checked, then specify how many other attendees are allowed to the event.
 The registrant will need to choose the number of other attendees from a drop-down list “Additional Guests” that is under the Additional Information section. The values in the drop-down list are incremental integers that start from 0 to the number of the max attendees allowed.
  
+**Close Event Days Before**: The amount of days before the event starts that you want the registration to close. It can be used to set the deadline for the registration. The field defaults to be 0. 
 
-Close Event Days Before: The amount of days before the event starts that you want the registration to close. It can be used to set the deadline for the registration. The field defaults to be 0. 
-
-College High School Ask: Specify whether to ask high school and college information, high school graduation date or last attendance year of college. The default value is Blank.
+**College High School Ask**: Specify whether to ask high school and college information, high school graduation date or last attendance year of college. The default value is Blank.
 The field has the following picklist values:
 * Don’t Ask: The registration page would not ask the registrant to provide either the high school or college info.
 * Both College and HS: Registering the event requires the registrant’ s responses to both high school and college info.
 * HS Only: Registering the event only requires the registrant’ s response to the high school info.
 * College Only: Registering the event only requires the registrant’ s response to the college info.
-* Auto Select on Audience: The registration page will determine whether to ask the high school or college info based on the value in the Audience field in the Audience and Location section (explained below) and the people’s response to “Select who you are to see events that are curated for you” when viewing the event calendar. For example, if you select High School Senior and Transfer for the Audience field values and the registrant chooses High School Senior when viewing the event calendar, the event registration page will only ask the high school info. But if the registrant chooses Transfer, the registration page will only ask the college info instead. 
-NOTE: This field will not work properly if the registrant navigates to the event NOT from the event calendar. For example, if the registrant navigates to the event registration page by the link of the registration, the system will be confused about who the registrant is (since the audience info is not provided) and will not ask either the high school or college info on the registration page. 
+* Auto Select on Audience: The registration page will determine whether to ask the high school or college info based on the value in the Audience field in the Audience and Location section (explained below) and the people’s response to “Select who you are to see events that are curated for you” when viewing the event calendar. For example, if you select High School Senior and Transfer for the Audience field values and the registrant chooses High School Senior when viewing the event calendar, the event registration page will only ask the high school info. But if the registrant chooses Transfer, the registration page will only ask the college info instead.
+
+_Note: This field will not work properly if the registrant navigates to the event NOT from the event calendar. For example, if the registrant navigates to the event registration page by the link of the registration, the system will be confused about who the registrant is (since the audience info is not provided) and will not ask either the high school or college info on the registration page. _
 On the event registration page, the registrant provides the school name using a drop-down searching tool. The registrant can check “I can’t find my High School/College” is the school entered cannot be found from the search tool. Graduation Year and Last year attended need to be filled in with a 4-digit year format.  
    
-
-Ask Gender: Specify whether to ask registrants’ gender. The default value is Blank.
+**Ask Gender**: Specify whether to ask registrants’ gender. The default value is Blank.
 The field has the following picklist values: 
 * Do Not Ask: The registration page would not ask the gender info. 
 * Ask but do not require: The registration page has a section to ask a registrant’s gender, but the response is not required to register the event. 
 * Ask and require: The registrant’ s response to the gender is required in order to register the event.
 If Ask but do not require or Ask and require is selected, the registrant will need to choose the gender from a drop-down list “Sex” that is under the Additional Information section. The values from the drop-down list are “Male” and “Female”.
- 
 
-Audience and Location
+**Hand Raise Action**: Creates a system based receipt of client interest outside of the event application.
+* None
+* Touchpoint
+
+## Audience and Location
  
 Location Type: Select the campus where the event will be hosted or off campus.
 The field has the following picklist values:
