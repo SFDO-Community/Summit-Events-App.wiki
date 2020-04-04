@@ -1,85 +1,76 @@
 # How To Create an Event:
-1.	Click on the Summit Events tab on the top.
+1.	Click on the **Summit Events** tab on the top.
 
-2.	Click the New button on the Summit Event Home page. If you are on the Summit Events List View page, click the New Summit Event button. 
+2.	Click the **New** button on the Summit Event Home page.
 
-3.	Select the Summit Event Record Type and click Continue to open the Summit Event Edit page. You will be in the Edit mode of the event. 
+_Step 3 only applies if you are using record types. Record types are used to only display the fields and picklist values relevant to your department instead of displaying all fields_
 
-NOTE: The screenshots of this documentation are based on the page layout of UG Event Layout.
+3.	Select the Summit Event Record Type for your department and click **Next** to open the Summit Event Edit page. You will be in the Edit mode of the event.
 
- 
+   Optional: If you will only be using one record type, you can skip the step of selecting the record type each time by using these instructions to [set a default record type](https://help.salesforce.com/articleView?id=user_recordtype.htm&type=5).
 
-Optional: You can skip the step of selecting the record type by setting up default record types in My Setting. Below please see the steps and the screenshot:
+4.	You will need to enter information to set up an event on the Summit Event Edit page. Salesforce organizes the fields into sections. These are the sections on the page (these sections are described in detail below):
+    * Information (“Details” in the View mode)
+    * Options
+    * Audience and Location
+    * Programs related to event
+    * Event Description
+    * Additional Questions (Optional)
+    * Appointment Option Page
+    * Submit Page
+    * Confirmation Page
+    * Cancel Review Page
 
-Step 1: Click your Salesforce User name and click My Setting. 
-Step 2: Click Display & Layout and choose Set Default Record Types.
-Step 3: Check the checkbox of the Summit Event and click Save. 
-	 
+## Information(Details)
 
-NOTE: Now you have defaulted the Summit Event Record Type to Undergraduate. You can ONLY use Undergraduate as the default value since it has been set up that way for the Record Type field. If you do not want the Undergraduate as the default value, you can uncheck the Summit Event and click Save. By unchecking the Summit Event, you remove the default record type setup and you will need to choose the event record type every time you create a new event. 
+**Event Label**: This is a Salesforce standard field. Salesforce uses this field across the system. For example, other event objects (will be explained later) such as Summit Event Instances and Summit Event Registrations use this field as a reference to a parent event. 
 
-4.	You will need to enter information to set up an event on the Summit Event Edit page. Salesforce organizes the fields into sections. The sections are shown and described below:
-* Information (“Summit Event Detail” in the View mode)
-* Options
-* Audience and Location
-* Programs related to event
-* Event Description
-* Additional Questions (Optional)
-* Appointment Option Page
-
-Information(Summit Event Detail)
- 
-Event Label: This is a Salesforce standard field. Salesforce uses this field across the system. For example, other event objects (will be explained later) such as Summit Event Instances and Summit Event Registrations use this field as a reference to a parent event. 
-
-Event Status: For tracking the status of the event and can be used for list views and reporting. 
+**Event Status**: For tracking the status of the event and can be used for list views and reporting. 
 The field has the following picklist values:
 * Planning
-* Active: The event calendar only displays events with an Active Status.
+* Active (The event calendar only displays events with an Active Status.)
 * Inactive
 * Closed
 * Canceled
-NOTE: You can preview how the event appears on the calendar by clicking the Preview Event Webform button on the View page of the event. 
+
+_NOTE: You can preview how the event appears on the calendar by clicking the Preview Event Webform button on the View page of the event._
  
+**Event Name**: The name of the event. The Event Label and Event Name can be different. The event registration page only shows the Event name. Event Label is used internally in Salesforce.  
 
-Event Name: The name of the event. The Event Label and Event Name can be different. The event registration page only shows the Event name. Event Label is used internally in the Salesforce.  
+**Event Type**: Choose an event type from the picklist to meet your needs. The Event Type is usually used for reporting. 
+The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
 
-Event Type: Choose an event type from the picklist to meet your needs. The Event Type is usually used for reporting. 
+**Start Date**: The start date of the event. The Start Date will NOT be displayed on the event registration page or affects the event registration process. It is an informative field of the event and can be used for reporting in the future.  
+
+**End Date**: The end date of the event. Same as the Start Date, the End Date will NOT be displayed on the event registration page or affects the event registration process. It is an informative field of the event and can be used for reporting.  
+
+**Contact Creation**: These values determine how Contacts will be created for your event registrants. Here are the three options available:
+* Full matching contact creation with duplicate management
+* Hard matching contact creation and with no duplicate management
+* No matching or contact creation
+
+**Owner**: The Salesforce user who creates the event. Salesfoce automatically fills in the value when a user creates an event.
+
+**Template**: Pre-programmed template/page layout for the event registration pages. 
 The field has the following picklist values:
-* Admissions Event
-* Class Visit
-* Coffee Chat
-* Counselor Meet-up
-* Info Session
-* Live Chat
-* Lunch
-* Open House
-* Overnight
-* Visit
-* Webinar
+* GeneralSLDS: this is the default template based on the [Salesforce Lightning Design System](https://www.lightningdesignsystem.com/)
+NOTE: You are encouraged to create your own custom templates and add them as options to this field.
 
-Start Date: The start date of the event. The Start Date will NOT be displayed on the event registration page or affects the event registration process. It is an informative field of the event and can be used for reporting in the future.  
+**Alternative Registration URL**: If you do not wish to use Salesforce for event registration but rather another event system, please enter the URL to that registration page to this field. For example, you want people to register the event on Eventbrite. By using this field, you will just create a shell for the event in Salesforce. Salesforce will not execute the registration process or store any registration-related data. The whole registration process will be handled by the external event system.
 
-End Date: The end date of the event. Same as the Start Date, the End Date will NOT be displayed on the event registration page or affects the event registration process. It is an informative field of the event and can be used for reporting.  
+**Event Home Link Title**: The title that will appear as a link at the top of the event registration page.
 
-Alternative Registration URL: If you do not wish to use Salesforce for event registration but rather another event system, please enter the URL to that registration page to this field. For example, you want people to register the event on Eventbrite. By using this field, you will just create a shell for the event in Salesforce. Salesforce will not execute the registration process or store any registration-related data. The whole registration process will be handled by the external event system.   
+**Event Home Link URL**: No need to fill in this field. It is a customized field that has a formula.
 
-Owner: The Salesforce user who creates the event. Salesfoce automatically fills in the value when a user creates an event. 
+**Record Type**: Record types are used to only display the fields and picklist values relevant to your department instead of displaying all fields. Record types are optional and need to be created by your Salesforce admin.
 
-Template: Pre-programmed template/page layout for the event registration pages. 
-The field has the following picklist values:
-* CastorTemplate2017: for general St. Thomas events.
-* OPUSTemplate2018: for OPUS College of Business events.
-NOTE: The screenshots of the registration pages in this documentation is based on the template of CastorTemplate2017. 
+**Community Base URL**: (Formula) The base URL of the Salesforce community. This is not the start of the event app, just the start of the orgs community.
 
-Event Home Link Title: The title that will appear as a link at the top of the event registration page.
+**Event Instance Feed URL**: (Formula) You will not need to edit this.
 
-Event Home Link URL: No need to fill in this field. It is a customized field that has a formula.
+_NOTE: Although you will need to set up a Summit Event Instance to view the event registration page, the screenshot below shows how the fields in the Information section display on the registration page._
 
-NOTE: Although you will need to set up a Summit Event Instance to view the event registration page, the screenshot below shows how the fields in the Information section display on the registration page.
- 
-
-
-Options
+## Options
  
 Ask Mailing Address: Specify whether to ask mailing address on the registration page. The default value is Checked. On the event registration page, the Street, Zip, City, and State are required to submit a registration.
  
