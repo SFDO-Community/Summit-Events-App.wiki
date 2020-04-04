@@ -20,6 +20,7 @@ _Step 3 only applies if you are using record types. Record types are used to onl
     * Submit Page
     * Confirmation Page
     * Cancel Review Page
+    * Analytic Tracking (Advanced users only)
 
 ## Information (Details) section fields
 
@@ -33,7 +34,7 @@ The field has the following picklist values:
 * Closed
 * Canceled
 
-_NOTE: You can preview how the event appears on the calendar by clicking the Preview Event Webform button on the View page of the event._
+_Note: You can preview how the event appears on the calendar by clicking the Preview Event Webform button on the View page of the event._
  
 **Event Name**: The name of the event. The Event Label and Event Name can be different. The event registration page only shows the Event name. Event Label is used internally in Salesforce.  
 
@@ -127,7 +128,7 @@ If Ask but do not require or Ask and require is selected, the registrant will ne
 * None
 * Touchpoint
 
-## Audience and Location
+## Audience and Location section fields
  
 **Location Type**: Select the campus where the event will be hosted or off campus. The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
 
@@ -156,7 +157,7 @@ Use this field if you know all the event registrants will fall under the same ap
  
 **Event Sponsor**: Select an event sponsor from the picklist. This will allow filtering on the event based on non-program events and can be used for reporting in the future. This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-## Program related to Event
+## Program related to Event section fields
 _Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
   
 Ask Registration Program of Interest: Specify whether to ask the registrant the program of interest. It will be displayed under the Additional Information section on the registration page and the registrant will select a program/programs from a dropdown list. 
@@ -179,8 +180,7 @@ Program Filter: List of the Selected Programs that are in the format of TEXT ver
 
 Academic Program List: List of the Selected Programs. No need to fill in.
 
-Event Description
- 
+## Event Description section fields
 
 Event Description: The description that will display on the event registration page. You can insert pictures in the description. 
  xl
@@ -197,7 +197,8 @@ Event is Full Display Text: The description that will display when the event can
 NOTE: The deadline of the registration can be set by the field Close Event Days Before in the Options section (explained above). Also, the system does not allow same-day appointment.  
   
 
-Additional Questions (Optional)
+## Additional Questions (Optional) section fields
+
 This section is very useful if you want to ask additional questions on the registration page. The question can be a pick-list or an open-ended question. You can add up to 5 additional questions. 
  
 Add Info Question Type: The type of the additional question. 
@@ -217,20 +218,20 @@ Add Info Question Text: The text of the question.
 Add Info Question Pick List: The picklist options that you provide the registrant to choose. This field MUST and ONLY be used if you choose Pick-List or Picklist required as the question type. 
 
 NOTE: The additional questions will be displayed under the Additional Information section on the registration page. Please see the screenshot below to better understand how the fields flow to the registration page and see the difference between Text Area and Text Box. 
- 
 
+## Appointment Option Page section fields
 
-Appointment Option Page
 Event Appointment Title: The title(heading) that appears on the appointment (if any) scheduling page. The event appointment will be explained more in the Summit Event Appointments object
 Event Appointment Description: The description that appears on the appointment scheduling page.
  
 
-Submit Page
+## Submit Page section fields
+
 Event Submit Title: The title(heading) that appears on the registration submit page.
 Event Submit Description: The description that appears on the registration submit page.
 NOTE: The registrant will not see the Submit page if the event does not include appointments (will be explained in ht Summit Event Appointments object)
 
-Confirmation Page
+## Confirmation Page section fields
 The confirmation is usually the final step of the event registration process and the registration confirmation page is the last page that the registrant will see for the whole process. 
 Event Confirmation Title: The title(heading) that appears on the registration confirmation page. 
 
@@ -238,7 +239,7 @@ Event Confirmation Description: The description that appears on the registration
  
 
 
-Cancel Review page
+## Cancel Review page section fields
 Event Cancel Review Title: The title(heading) that appears on the event cancellation review page.
 Event Cancel Review Description: The description that appears on the cancellation review page.
 Event Cancelled Notification Text: The description to tell the registrant that the event is canceled. 
@@ -249,7 +250,7 @@ NOTE: You may notice that there are 2 fields Created By and Last Modified By in 
 The Created By field shows the user who created the event and the date and time that the event was first created. The Last Modified By field shows the user who last modified the event and the date and time. They are the standard Salesforce fields that require no user input. They will be filled in and updated automatically by the system. 
  
 
-Analytic Tracking (Advanced users only)
+## Analytic Tracking (Advanced users only) section fields
  
 This five fields in this section are for adding an analytic tracking script to the corresponding event pages. They are used for advanced users only. 
 Tracking Event Registration: Analytic tracking script on the event registration page. 
@@ -261,6 +262,9 @@ Tracking Cancel Registration: Analytic tracking script on the event cancel page.
 5.	Click the Save button to save the record or click Save & New to save the record and create a new event. Once you click either of the buttons, you will exit the Exit page/mode of the event and enter to the View mode. In the View mode, you can still edit the record by clicking the Edit button to re-enter the Edit page or double-clicking the field value of a certain field to edit that field. 
 If you click Cancel, the new data that you put in will not be saved. 
 
-6.	Now you have created an event. That is a parent event that may contain more than one event occurrences. Therefore, you will also need to create event instances (will be explained in the Summit Event Instances object) to allow the user to register. Only creating an event without an event instance will not create a registration page to allow the prospective participants to register. You can also add Event Appointments, Event Emails and Event Hosts to a parent event. Those will be explained in each of the objects respectively. 
-In the lower part of the Summit Events view page, you can find there are sections of other objects that allow you to view the information related to the parent event and navigate to the objects. 
- You can also view the related information of other objects at the top of the Event page. Just simply move your cursor to the name of the object and the information will be displayed. If you click the object name, it will not direct you to the object page but the sections of the object that display at the lower of the event page (described above). 
+6.	Now you have created an event. That is a parent event that may contain more than one event occurrences. Therefore, you will also need to create event instances (will be explained in the Summit Event Instances object) to allow the user to register. Only creating an event without an event instance will not create a registration page to allow the prospective participants to register. You can also add Event Appointments, Event Emails and Event Hosts to a parent event. Those will be explained in each of the objects respectively.
+
+On the Summit Events view page, you will also find there are sections that allow you to view the information on other objects related to the parent event and navigate to the objects.
+
+* You can view the related information of other objects at the top of the Event page. Just simply move your cursor to the name of the object and the information will be displayed. If you click the object name, it will direct you to the object page.
+* On the right you will see Summit Event Instances, Summit Event Appointment Types, Summit Events Registrations and Summit Event Emails.
