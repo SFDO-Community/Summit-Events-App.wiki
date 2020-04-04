@@ -112,7 +112,8 @@ The field has the following picklist values:
 * College Only: Registering the event only requires the registrant’ s response to the college info.
 * Auto Select on Audience: The registration page will determine whether to ask the high school or college info based on the value in the Audience field in the Audience and Location section (explained below) and the people’s response to “Select who you are to see events that are curated for you” when viewing the event calendar. For example, if you select High School Senior and Transfer for the Audience field values and the registrant chooses High School Senior when viewing the event calendar, the event registration page will only ask the high school info. But if the registrant chooses Transfer, the registration page will only ask the college info instead.
 
-_Note: This field will not work properly if the registrant navigates to the event NOT from the event calendar. For example, if the registrant navigates to the event registration page by the link of the registration, the system will be confused about who the registrant is (since the audience info is not provided) and will not ask either the high school or college info on the registration page. _
+_Note: This field will not work properly if the registrant navigates to the event NOT from the event calendar. For example, if the registrant navigates to the event registration page by the link of the registration, the system will be confused about who the registrant is (since the audience info is not provided) and will not ask either the high school or college info on the registration page._
+
 On the event registration page, the registrant provides the school name using a drop-down searching tool. The registrant can check “I can’t find my High School/College” is the school entered cannot be found from the search tool. Graduation Year and Last year attended need to be filled in with a 4-digit year format.  
    
 **Ask Gender**: Specify whether to ask registrants’ gender. The default value is Blank.
@@ -128,82 +129,35 @@ If Ask but do not require or Ask and require is selected, the registrant will ne
 
 ## Audience and Location
  
-Location Type: Select the campus where the event will be hosted or off campus.
-The field has the following picklist values:
-* Minneapolis
-* St. Paul
-* St. Paul - North
-* St. Paul - South
-* Off Campus
-* Online
-* Rome
-NOTE: If you choose one of the first four values (Minneapolis, St. Paul, St. Paul - North, St. Paul - South), the system will know the event will be hosted on-campus. If the Status is Confirmed and the Substatus is Attended on the event registration (will be explained in Summit Event Registrations object), Salesforce will update the participant’s Contact record based on the Start Date and End Date on the registered event instance (in the Summit Event Instances object). The fields of Initial Foot on Campus, Last Time on Campus and Foot on Campus will be updated on the participant’s Contact record.  
- 
+**Location Type**: Select the campus where the event will be hosted or off campus. The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
 
-Location Title: Title of the location where the event will be hosted. That will also be used for the Location Map Link on the event registration page. 
+**Location Title**: Title of the location where the event will be hosted. That will also be used for the Location Map Link on the event registration page. 
 The Location Tile is displayed under the Event Details on the event registration page. If you use Location Map Link (explained below), you will see the Location Tile repeats underneath but it is a hyperlink to the map.
  
+**Location Address**: The address of the location where the event will be hosted.
 
-Location Address: The address of the location where the event will be hosted.
+**Location Map Link**: URL link to a map of the event location. Displayed as a hyperlink with the text of the Location Title on the event registration page. 
+_Note: The URL link in the browser might not be the link of the map. For example, if you want to get the link of a Google Map, you will need to click Share and copy the link that the system generates._
 
-Location Map Link: URL link to a map of the event location. Displayed as a hyperlink with the text of the Location Title on the event registration page. 
-NOTE: The URL link in the browser might not be the link of the map. For example, if you want to get the link of a Google Map, you will need to click Share and copy the link that the system generates. 
- 
+**Building**: Select a building where the event will be hosted. The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
 
-Building: Select a building where the event will be hosted
-
-Feed Registration Button Text: The default value is Register. The text of the registration link in the feeds that appear on external Web sites.
+**Feed Registration Button Text**: The default value is Register. The text of the registration link in the feeds that appear on external Web sites.
    
+**Audience**: Choose the audience that the event is targeted. The selection will affect whether the event is visible to prospective event participants based on their responses to who they are on the event calendar. It will also affect whether and how the registration page asks about the high school or college info if Auto Select on Audience is selected for the College High School Ask field(explained in the Options section above). 
+This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-Audience: Choose the audience that the event is targeted. The selection will affect whether the event is visible to prospective event participants based on their responses to who they are on the event calendar. It will also affect whether and how the registration page asks about the high school or college info if Auto Select on Audience is selected for the College High School Ask field(explained in the Options section above). 
-The field has the following picklist values(multi-select): 
-* Dougherty Family College (2-year)
-* First-Year International
-* Graduate Alumni
-* Graduate Public
-* Graduate Staff
-* Graduate Student
-* High School Junior or Younger
-* High School Senior
-* International Graduate Student
-* No Audience
-* Prospective Graduate Student
-* Transfer
-* Transfer International
-* Regional Event
-* High School Group
-* College of Business Undergraduate
-
-School: School that the event is representing.
-It is a lookup field that is linked to the School object. The value entered should be matched with the School Name value in the School object. You can manually type in the school name or click the Lookup button on the right to open a lookup page. You can find the school name on the lookup page by searching the school name or school-related info (field value in the School object) such as Dean, School Address, City and so on. 
+**School**: School that the event is representing. 
+It is a lookup field that is linked to the School object (or the object where your organization stores school records). The value entered should be matched with the School Name value in the School object. You can manually type in the school name or click the Lookup button on the right to open a lookup page. You can find the school name on the lookup page by searching the school name or school-related info (field value in the School object) such as Dean, School Address, City and so on. 
 The value in the School field here will also affect the Available Programs to choose if we want to ask registrant the program of interest in the next section of “Programs related to event”, which will be explained more later. 
 
-Applicant Type: The applicant type of registrant. 
-The field has the following picklist values:
-* First-year
-* Transfer
+**Applicant Type**: The applicant type of registrant.
+The field uses picklist values that have been defined by your Salesforce admin for your org and record type. 
 Use this field if you know all the event registrants will fall under the same applicant type. If the field is not used, the registrant will be asked to provide applicant type (but not required for registration submission) under the Student Information section on the event registration page. If you use this field when creating an event, the registrant will not be asked Application Type on the registration page.
  
+**Event Sponsor**: Select an event sponsor from the picklist. This will allow filtering on the event based on non-program events and can be used for reporting in the future. This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-Event Sponsor: Select an event sponsor from the picklist. This will allow filtering on the event based on non-program events and can be used for reporting in the future. 
-The field has the following picklist values(multi-select): 
-* Center for Ethics in Practice
-* Center for Innovation in the Business of Health Care
-* Center for Nonprofit Management
-* Entrepreneurship
-* Executive Education
-* Family Business Center
-* Graduate Admissions
-* Healthcare
-* Norris Institute
-* Principled Leadership
-* Schulze School of Entrepreneurship
-* Small Business Development Center
-* Small Business Institute
-* Veritas Institute
-
-Program related to Event
-NOTE: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode. 
+## Program related to Event
+_Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
   
 Ask Registration Program of Interest: Specify whether to ask the registrant the program of interest. It will be displayed under the Additional Information section on the registration page and the registrant will select a program/programs from a dropdown list. 
 The field has the following picklist values:
