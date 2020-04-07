@@ -149,7 +149,8 @@ The Location Tile is displayed under the Event Details on the event registration
  
 **Location Address**: The address of the location where the event will be hosted.
 
-**Location Map Link**: URL link to a map of the event location. Displayed as a hyperlink with the text of the Location Title on the event registration page. 
+**Location Map Link**: URL link to a map of the event location. Displayed as a hyperlink with the text of the Location Title on the event registration page.
+
 _Note: The URL link in the browser might not be the link of the map. For example, if you want to get the link of a Google Map, you will need to click Share and copy the link that the system generates._
 
 **Building**: Select a building where the event will be hosted. The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
@@ -183,8 +184,10 @@ After specifying whether to ask the program of interest, you can also determine 
 For example, if you only want the registrant to choose programs from the business school, you can select the programs from the list of Available Programs, click the right arrow button to add them to the list of Selected Programs. If you want to remove Selected Programs, highlight the programs in the Selected Programs list and click the left arrow button. You can also use the Up and Down arrow buttons on the right to the Selected Programs to change the order. Once the selection is completed, click the Update Selected Program button to make the change effective on the registration page. 
 If you do not specify any selected programs, all the programs in the Available Programs list will show up in the dropdown list on the registration page.
  
-After clicking the Update Selected Program button, the Program Filter and Academic Program List will be automatically filled in or updated. 
+After clicking the Update Selected Program button, the Program Filter and Academic Program List will be automatically filled in or updated.
+
 _Note 1: if the Selected Programs list is empty but you click the Update Selected Programs button, you may get an error message “Attempt to de-reference a null object’._
+
 _Note 2: As mentioned in the Audience and Location section, the value in the School field will affect the Available programs listed. For example, if the School value is School of Law, then only programs in the law school will show up in the Available Program list._
 
 **Program Filter**: List of the Selected Programs that are in the format of TEXT version. No need to fill in by the user. 
@@ -197,13 +200,12 @@ _Note 2: As mentioned in the Audience and Location section, the value in the Sch
 
 **Event Description**: The description that will display on the event registration page. You can insert pictures in the description. 
 
-**Event Short Listing Description**: The description that will display on the event calendar when the cursor is on the event tile. 
- 
-The Event Short Listing Description will also display on the concise list of the events.
+**Event Short Listing Description**: The description that will display on the event calendar when the cursor is on the event tile. The Event Short Listing Description will also display on the concise list of the events.
 
 **Event Footer**: The description that will display as a footer in the event registration page. It usually contains the event process, agenda, and contact information. The event footer will also appear on the event registration confirmation page.
 
 **Event is Full Display Text**: The description that will display when the event cannot be registered. The reasons can be that the capacity has been reached, the Active Status of the related event instance is not Active, or the deadline of registration has been passed
+
 _Note: The deadline of the registration can be set by the field Close Event Days Before in the Options section (explained above). Also, the system does not allow same-day appointment._
 
 ## Additional Questions (Optional) section fields
@@ -219,7 +221,7 @@ The field has the following picklist values:
 * Text Box: The registrant will provide an open-ended answer in a text box.
 * Text box required: Works as Text Box but the response is required to submit a registration.
 
-_Note: Both the Text Area and Text Box accept an answer that is no more than 1000 characters. The difference between Text Area and Text Box is the size of the area that the registrant can enter the response to. By using Text Area, the registrant will have a larger space to enter a response, provide a response in the format of multiple lines/paragraphs, and can expand the space of text area. While by using Text Box, the registrant will be given a text box.    _
+_Note: Both the Text Area and Text Box accept an answer that is no more than 1000 characters. The difference between Text Area and Text Box is the size of the area that the registrant can enter the response to. By using Text Area, the registrant will have a larger space to enter a response, provide a response in the format of multiple lines/paragraphs, and can expand the space of text area. While by using Text Box, the registrant will be given a text box._
 
 **Add Info Question Text**: The text of the question. 
 
@@ -239,7 +241,7 @@ _Note: The additional questions will be displayed under the Additional Informati
 
 **Event Submit Description**: The description that appears on the registration submit page.
 
-_Note: The registrant will not see the Submit page if the event does not include appointments (will be explained in ht Summit Event Appointments object)_
+_Note: The registrant will not see the Submit page if the event does not include appointments (will be explained in the Summit Event Appointments object)_
 
 ## Confirmation Page section fields
 The confirmation is usually the final step of the event registration process and the registration confirmation page is the last page that the registrant will see for the whole process.
