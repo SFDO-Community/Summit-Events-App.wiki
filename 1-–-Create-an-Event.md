@@ -3,9 +3,13 @@
 
 2.	Click the **New** button on the Summit Event Home page.
 
+![Creating a new Summit Event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.1%20-%20New%20Event.png?raw=true)
+
 _Step 3 only applies if you are using record types. Record types are used to only display the fields and picklist values relevant to your department instead of displaying all fields_
 
 3.	Select the Summit Event Record Type for your department and click **Next** to open the Summit Event Edit page. You will be in the Edit mode of the event.
+
+![Selecting a record type](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.2%20-%20Record%20type.png?raw=true)
 
    Optional: If you will only be using one record type, you can skip the step of selecting the record type each time by using these instructions to [set a default record type](https://help.salesforce.com/articleView?id=user_recordtype.htm&type=5).
 
@@ -24,6 +28,8 @@ _Step 3 only applies if you are using record types. Record types are used to onl
 
 ## Information (Details) section fields
 
+![The Information (Details) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.5%20-%20Information%20details%20section%20of%20Summit%20Events%20page.png?raw=true)
+
 **Event Label**: This is a Salesforce standard field. Salesforce uses this field across the system. For example, other event objects (will be explained later) such as Summit Event Instances and Summit Event Registrations use this field as a reference to a parent event. 
 
 **Event Status**: For tracking the status of the event and can be used for list views and reporting. 
@@ -35,6 +41,10 @@ The field has the following picklist values:
 * Canceled
 
 _Note: You can preview how the event appears on the calendar by clicking the Preview Event Webform button on the View page of the event._
+
+![The "Preview Event Webform" button](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.3%20-%20Preview%20Event%20Webform.png?raw=true)
+
+![The Previewed Event Calendar](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.4%20-%20Calendar%20view.png?raw=true)
  
 **Event Name**: The name of the event. The Event Label and Event Name can be different. The event registration page only shows the Event name. Event Label is used internally in Salesforce.  
 
@@ -75,6 +85,8 @@ _Note: Although you will need to set up a Summit Event Instance to view the even
 
 
 ## Options section fields
+
+![The Information (Details) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.7%20Options%20section%20of%20Summit%20Events%20page.png?raw=true)
  
 **Ask Mailing Address**: Specify whether to ask mailing address on the registration page. The default value is Checked. On the event registration page, the Street, Zip, City, and State are required to submit a registration.
 
