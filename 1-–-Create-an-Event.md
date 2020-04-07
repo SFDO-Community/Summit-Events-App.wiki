@@ -169,53 +169,49 @@ Use this field if you know all the event registrants will fall under the same ap
  
 **Event Sponsor**: Select an event sponsor from the picklist. This will allow filtering on the event based on non-program events and can be used for reporting in the future. This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-## Program related to Event section fields
+## Programs related to Event section fields
 _Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
-  
-Ask Registration Program of Interest: Specify whether to ask the registrant the program of interest. It will be displayed under the Additional Information section on the registration page and the registrant will select a program/programs from a dropdown list. 
+
+**Ask Registration Program of Interest**: Specify whether to ask the registrant the program of interest. It will be displayed under the Additional Information section on the registration page and the registrant will select a program/programs from a dropdown list. 
 The field has the following picklist values:
 * Do Not Ask: Do not ask the program of interest on the registration page.
 * Ask but do not require: Ask the program of interest but the response is not required to register the event. 
 * Ask and require: Ask the program of interest and the response is required to register the event. The registrant can have up to 4 selections. 
 * Ask and require one selection: Ask the program of interest but the response is required to register the event. The registrant can ONLY have one selection.
- 
+
 After specifying whether to ask the program of interest, you can also determine what programs that the registrant can choose from the dropdown list.
 For example, if you only want the registrant to choose programs from the business school, you can select the programs from the list of Available Programs, click the right arrow button to add them to the list of Selected Programs. If you want to remove Selected Programs, highlight the programs in the Selected Programs list and click the left arrow button. You can also use the Up and Down arrow buttons on the right to the Selected Programs to change the order. Once the selection is completed, click the Update Selected Program button to make the change effective on the registration page. 
 If you do not specify any selected programs, all the programs in the Available Programs list will show up in the dropdown list on the registration page.
  
 After clicking the Update Selected Program button, the Program Filter and Academic Program List will be automatically filled in or updated. 
-NOTE 1: if the Selected Programs list is empty but you click the Update Selected Programs button, you may get an error message “Attempt to de-reference a null object’. 
-NOTE 2: As mentioned in the Audience and Location section, the value in the School field will affect the Available programs listed. For example, if the School value is School of Law, then only programs in the law school will show up in the Available Program list. 
- 
+_Note 1: if the Selected Programs list is empty but you click the Update Selected Programs button, you may get an error message “Attempt to de-reference a null object’._
+_Note 2: As mentioned in the Audience and Location section, the value in the School field will affect the Available programs listed. For example, if the School value is School of Law, then only programs in the law school will show up in the Available Program list._
 
-Program Filter: List of the Selected Programs that are in the format of TEXT version. No need to fill in by the user. 
+**Program Filter**: List of the Selected Programs that are in the format of TEXT version. No need to fill in by the user. 
 
-Academic Program List: List of the Selected Programs. No need to fill in.
+**Academic Program List**: List of selected Academic Programs.
+
+**Academic Program List Selected**: List of the Selected Programs. No need to fill in.
 
 ## Event Description section fields
 
-Event Description: The description that will display on the event registration page. You can insert pictures in the description. 
- xl
+**Event Description**: The description that will display on the event registration page. You can insert pictures in the description. 
 
-Event Short Listing Description: The description that will display on the event calendar when the cursor is on the event tile. 
+**Event Short Listing Description**: The description that will display on the event calendar when the cursor is on the event tile. 
  
 The Event Short Listing Description will also display on the concise list of the events.
- 
 
-Event Footer: The description that will display as a footer in the event registration page. It usually contains the event process, agenda, and contact information. The event footer will also appear on the event registration confirmation page. 
- 
+**Event Footer**: The description that will display as a footer in the event registration page. It usually contains the event process, agenda, and contact information. The event footer will also appear on the event registration confirmation page.
 
-Event is Full Display Text: The description that will display when the event cannot be registered. The reasons can be that the capacity has been reached, the Active Status of the related event instance is not Active, or the deadline of registration has been passed 
-NOTE: The deadline of the registration can be set by the field Close Event Days Before in the Options section (explained above). Also, the system does not allow same-day appointment.  
-  
+**Event is Full Display Text**: The description that will display when the event cannot be registered. The reasons can be that the capacity has been reached, the Active Status of the related event instance is not Active, or the deadline of registration has been passed
+_Note: The deadline of the registration can be set by the field Close Event Days Before in the Options section (explained above). Also, the system does not allow same-day appointment._
 
 ## Additional Questions (Optional) section fields
 
 This section is very useful if you want to ask additional questions on the registration page. The question can be a pick-list or an open-ended question. You can add up to 5 additional questions. 
  
-Add Info Question Type: The type of the additional question. 
-The field has the following picklist value:
-
+**Add Info Question Type**: The type of the additional question. 
+The field has the following picklist values:
 * Pick-list: The registrant will answer the question by choosing an option from the picklist.
 * Pick-list required: Works as Pick-list but the response is required to submit a registration. 
 * Text Area: The registrant will provide an open-ended answer in a text area. 
@@ -223,48 +219,55 @@ The field has the following picklist value:
 * Text Box: The registrant will provide an open-ended answer in a text box.
 * Text box required: Works as Text Box but the response is required to submit a registration.
 
-NOTE: Both the Text Area and Text Box accept an answer that is no more than 1000 characters. The difference between Text Area and Text Box is the size of the area that the registrant can enter the response to. By using Text Area, the registrant will have a larger space to enter a response, provide a response in the format of multiple lines/paragraphs, and can expand the space of text area. While by using Text Box, the registrant will be given a text box.    
+_Note: Both the Text Area and Text Box accept an answer that is no more than 1000 characters. The difference between Text Area and Text Box is the size of the area that the registrant can enter the response to. By using Text Area, the registrant will have a larger space to enter a response, provide a response in the format of multiple lines/paragraphs, and can expand the space of text area. While by using Text Box, the registrant will be given a text box.    _
 
-Add Info Question Text: The text of the question. 
+**Add Info Question Text**: The text of the question. 
 
-Add Info Question Pick List: The picklist options that you provide the registrant to choose. This field MUST and ONLY be used if you choose Pick-List or Picklist required as the question type. 
+**Add Info Question Pick List**: The picklist options that you provide the registrant to choose. This field MUST and ONLY be used if you choose Pick-List or Picklist required as the question type. 
 
-NOTE: The additional questions will be displayed under the Additional Information section on the registration page. Please see the screenshot below to better understand how the fields flow to the registration page and see the difference between Text Area and Text Box. 
+_Note: The additional questions will be displayed under the Additional Information section on the registration page. Please see the screenshot below to better understand how the fields flow to the registration page and see the difference between Text Area and Text Box._
 
 ## Appointment Option Page section fields
 
-Event Appointment Title: The title(heading) that appears on the appointment (if any) scheduling page. The event appointment will be explained more in the Summit Event Appointments object
-Event Appointment Description: The description that appears on the appointment scheduling page.
- 
+**Event Appointment Title**: The title (heading) that appears on the appointment (if any) scheduling page. The event appointment will be explained more in the Summit Event Appointments object
+
+**Event Appointment Description**: The description that appears on the appointment scheduling page.
 
 ## Submit Page section fields
 
-Event Submit Title: The title(heading) that appears on the registration submit page.
-Event Submit Description: The description that appears on the registration submit page.
-NOTE: The registrant will not see the Submit page if the event does not include appointments (will be explained in ht Summit Event Appointments object)
+**Event Submit Title**: The title(heading) that appears on the registration submit page.
+
+**Event Submit Description**: The description that appears on the registration submit page.
+
+_Note: The registrant will not see the Submit page if the event does not include appointments (will be explained in ht Summit Event Appointments object)_
 
 ## Confirmation Page section fields
-The confirmation is usually the final step of the event registration process and the registration confirmation page is the last page that the registrant will see for the whole process. 
-Event Confirmation Title: The title(heading) that appears on the registration confirmation page. 
+The confirmation is usually the final step of the event registration process and the registration confirmation page is the last page that the registrant will see for the whole process.
 
-Event Confirmation Description: The description that appears on the registration confirmation page. 
- 
+**Event Confirmation Title**: The title(heading) that appears on the registration confirmation page. 
 
+**Event Confirmation Description**: The description that appears on the registration confirmation page. 
 
 ## Cancel Review page section fields
-Event Cancel Review Title: The title(heading) that appears on the event cancellation review page.
-Event Cancel Review Description: The description that appears on the cancellation review page.
-Event Cancelled Notification Text: The description to tell the registrant that the event is canceled. 
-NOTE: The event cancellation page can be viewed in the event registration page. You can click the hyperlink of the Event Registration Cancel Link field. 
- 
 
-NOTE: You may notice that there are 2 fields Created By and Last Modified By in the Cancel Review page section. Those 2 fields actually belong to the whole event record. 
-The Created By field shows the user who created the event and the date and time that the event was first created. The Last Modified By field shows the user who last modified the event and the date and time. They are the standard Salesforce fields that require no user input. They will be filled in and updated automatically by the system. 
- 
+**Event Cancel Review Title**: The title(heading) that appears on the event cancellation review page.
+
+**Event Cancel Review Description**: The description that appears on the cancellation review page.
+
+**Event Cancelled Notification Text**: The description to tell the registrant that the event is canceled. 
+
+_NOTE: The event cancellation page can be viewed in the event registration page. You can click the hyperlink of the Event Registration Cancel Link field._
+
+_NOTE: You may notice that there are 2 fields Created By and Last Modified By in the Cancel Review page section. Those 2 fields actually belong to the whole event record._
+* _The Created By field shows the user who created the event and the date and time that the event was first created._
+* _The Last Modified By field shows the user who last modified the event and the date and time._
+
+_They are the standard Salesforce fields that require no user input. They will be filled in and updated automatically by the system._
 
 ## Analytic Tracking (Advanced users only) section fields
  
-This five fields in this section are for adding an analytic tracking script to the corresponding event pages. They are used for advanced users only. 
+This five fields in this section are for adding an analytic tracking script to the corresponding event pages. They are used for advanced users only.
+
 Tracking Event Registration: Analytic tracking script on the event registration page. 
 Tracking Options Registration: Analytic tracking script on the event options registration page.
 Tracking Submit Registration: Analytic tracking script on the event submission page.
