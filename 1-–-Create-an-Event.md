@@ -268,11 +268,15 @@ _They are the standard Salesforce fields that require no user input. They will b
  
 This five fields in this section are for adding an analytic tracking script to the corresponding event pages. They are used for advanced users only.
 
-Tracking Event Registration: Analytic tracking script on the event registration page. 
-Tracking Options Registration: Analytic tracking script on the event options registration page.
-Tracking Submit Registration: Analytic tracking script on the event submission page.
-Tracking Confirmation Registration: Analytic tracking script on the event confirmation page.
-Tracking Cancel Registration: Analytic tracking script on the event cancel page.
+**Tracking Event Registration**: Analytic tracking script on the event registration page.
+
+**Tracking Options Registration**: Analytic tracking script on the event options registration page.
+
+**Tracking Submit Registration**: Analytic tracking script on the event submission page.
+
+**Tracking Confirmation Registration**: Analytic tracking script on the event confirmation page.
+
+**Tracking Cancel Registration**: Analytic tracking script on the event cancel page.
 
 5.	Click the Save button to save the record or click Save & New to save the record and create a new event. Once you click either of the buttons, you will exit the Exit page/mode of the event and enter to the View mode. In the View mode, you can still edit the record by clicking the Edit button to re-enter the Edit page or double-clicking the field value of a certain field to edit that field. 
 If you click Cancel, the new data that you put in will not be saved. 
