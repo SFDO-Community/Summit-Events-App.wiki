@@ -141,6 +141,8 @@ If Ask but do not require or Ask and require is selected, the registrant will ne
 * Touchpoint
 
 ## Audience and Location section fields
+
+![Audience and Location section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.8%20-%20Audience%20and%20Location%20section.png?raw=true)
  
 **Location Type**: Select the campus where the event will be hosted or off campus. The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
 
@@ -173,6 +175,8 @@ Use this field if you know all the event registrants will fall under the same ap
 ## Programs related to Event section fields
 _Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
 
+![Programs related to Event section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.9%20-%20Programs%20related%20to%20event%20section.png?raw=true)
+
 **Ask Registration Program of Interest**: Specify whether to ask the registrant the program of interest. It will be displayed under the Additional Information section on the registration page and the registrant will select a program/programs from a dropdown list. 
 The field has the following picklist values:
 * Do Not Ask: Do not ask the program of interest on the registration page.
@@ -198,6 +202,8 @@ _Note 2: As mentioned in the Audience and Location section, the value in the Sch
 
 ## Event Description section fields
 
+![Event Description section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.10%20-%20Event%20Description%20section.png?raw=true)
+
 **Event Description**: The description that will display on the event registration page. You can insert pictures in the description. 
 
 **Event Short Listing Description**: The description that will display on the event calendar when the cursor is on the event tile. The Event Short Listing Description will also display on the concise list of the events.
@@ -211,6 +217,8 @@ _Note: The deadline of the registration can be set by the field Close Event Days
 ## Additional Questions (Optional) section fields
 
 This section is very useful if you want to ask additional questions on the registration page. The question can be a pick-list or an open-ended question. You can add up to 5 additional questions. 
+
+![Additional Questions (Optional) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.11%20-%20Additional%20Questions%20(optional)%20section.png?raw=true)
  
 **Add Info Question Type**: The type of the additional question. 
 The field has the following picklist values:
@@ -231,28 +239,35 @@ _Note: The additional questions will be displayed under the Additional Informati
 
 ## Appointment Option Page section fields
 
+![Appointment Option Page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.12%20-%20Appointment%20Option%20Page%20section.png?raw=true)
+
 **Event Appointment Title**: The title (heading) that appears on the appointment (if any) scheduling page. The event appointment will be explained more in the Summit Event Appointments object
 
 **Event Appointment Description**: The description that appears on the appointment scheduling page.
 
 ## Submit Page section fields
 
-**Event Submit Title**: The title(heading) that appears on the registration submit page.
+**Event Submit Title**: The title (heading) that appears on the registration submit page.
 
 **Event Submit Description**: The description that appears on the registration submit page.
 
 _Note: The registrant will not see the Submit page if the event does not include appointments (will be explained in the Summit Event Appointments object)_
 
 ## Confirmation Page section fields
+
 The confirmation is usually the final step of the event registration process and the registration confirmation page is the last page that the registrant will see for the whole process.
 
-**Event Confirmation Title**: The title(heading) that appears on the registration confirmation page. 
+![Confirmation Page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.13%20-%20Confirmation%20Page%20section.png?raw=true)
+
+**Event Confirmation Title**: The title (heading) that appears on the registration confirmation page. 
 
 **Event Confirmation Description**: The description that appears on the registration confirmation page. 
 
 ## Cancel Review page section fields
 
-**Event Cancel Review Title**: The title(heading) that appears on the event cancellation review page.
+![Cancel Review page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.14%20-%20Cancel%20Review%20Page%20section.png?raw=true)
+
+**Event Cancel Review Title**: The title (heading) that appears on the event cancellation review page.
 
 **Event Cancel Review Description**: The description that appears on the cancellation review page.
 
@@ -267,6 +282,8 @@ _NOTE: You may notice that there are 2 fields Created By and Last Modified By in
 _They are the standard Salesforce fields that require no user input. They will be filled in and updated automatically by the system._
 
 ## Analytic Tracking (Advanced users only) section fields
+
+![Analytic Tracking (Advanced users only) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.15%20-%20Analytic%20Tracking%20(Advanced%20users%20only)%20section.png?raw=true)
  
 This five fields in this section are for adding an analytic tracking script to the corresponding event pages. They are used for advanced users only.
 
@@ -280,12 +297,19 @@ This five fields in this section are for adding an analytic tracking script to t
 
 **Tracking Cancel Registration**: Analytic tracking script on the event cancel page.
 
+***
+
 5.	Click the Save button to save the record or click Save & New to save the record and create a new event. Once you click either of the buttons, you will exit the Exit page/mode of the event and enter to the View mode. In the View mode, you can still edit the record by clicking the Edit button to re-enter the Edit page or double-clicking the field value of a certain field to edit that field. 
 If you click Cancel, the new data that you put in will not be saved. 
 
 6.	Now you have created an event. That is a parent event that may contain more than one event occurrences. Therefore, you will also need to create event instances (will be explained in the Summit Event Instances object) to allow the user to register. Only creating an event without an event instance will not create a registration page to allow the prospective participants to register. You can also add Event Appointments, Event Emails and Event Hosts to a parent event. Those will be explained in each of the objects respectively.
 
+## Viewing Related Objects
+
 On the Summit Events view page, you will also find there are sections that allow you to view the information on other objects related to the parent event and navigate to the objects.
 
 * You can view the related information of other objects at the top of the Event page. Just simply move your cursor to the name of the object and the information will be displayed. If you click the object name, it will direct you to the object page.
-* On the right you will see Summit Event Instances, Summit Event Appointment Types, Summit Events Registrations and Summit Event Emails.
+
+![Related List Quick Links](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.16%20-%20Related%20List%20Links.png?raw=true)
+
+* On the right of the Summit Events view page you will also see components that display Summit Event Instances, Summit Event Appointment Types, Summit Events Registrations and Summit Event Emails.
