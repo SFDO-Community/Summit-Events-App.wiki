@@ -46,7 +46,7 @@ _Note: You can preview how the event appears on the calendar by clicking the Pre
 
 ![The Previewed Event Calendar](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.4%20-%20Calendar%20view.png?raw=true)
  
-**Event Name**: The name of the event. The Event Label and Event Name can be different. The event registration page only shows the Event name. Event Label is used internally in Salesforce.  
+**Event Name**: The name of the event, the value in this field displays on the event registration page. Note that the  Event Label and Event Name fields can have different values although most users use the same value for these two fields (Event Label is only used internally in Salesforce).  
 
 **Event Type**: Choose an event type from the picklist to meet your needs. The Event Type is usually used for reporting. 
 The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
@@ -79,10 +79,6 @@ _Note: You are encouraged to create your own custom templates and add them as op
 **Community Base URL**: (Formula) The base URL of the Salesforce community. This is not the start of the event app, just the start of the orgs community.
 
 **Event Instance Feed URL**: (Formula) You will not need to edit this.
-
-_Note: Although you will need to set up a Summit Event Instance to view the event registration page, the screenshot below shows how the fields in the Information section display on the registration page._
-
-
 
 ## Options section fields
 
