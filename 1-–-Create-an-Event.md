@@ -247,6 +247,8 @@ _Note: The additional questions will be displayed under the Additional Informati
 
 ## Submit Page section fields
 
+![Submit Page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.17%20-%20Submit%20Page%20section.png?raw=true)
+
 **Event Submit Title**: The title (heading) that appears on the registration submit page.
 
 **Event Submit Description**: The description that appears on the registration submit page.
