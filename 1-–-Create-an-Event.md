@@ -172,7 +172,9 @@ Use this field if you know all the event registrants will fall under the same ap
  
 **Event Sponsor**: Select an event sponsor from the picklist. This will allow filtering on the event based on non-program events and can be used for reporting in the future. This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-## Programs related to Event section fields _(note on 4/8/20: the Programs field and related functionality is currently be refactored and is not in the current version while this being reworked)_
+## Programs related to Event section fields 
+
+_(note on 4/8/20: the Programs field and related functionality is currently be refactored and is not in the current version while this being reworked)_
 
 _Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
 
