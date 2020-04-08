@@ -1,5 +1,5 @@
 # How To Create an Event:
-1.	Click on the **Summit Events** tab on the top.
+1.	Click on the **Summit Events** tab on the top menu.
 
 2.	Click the **New** button on the Summit Event Home page.
 
