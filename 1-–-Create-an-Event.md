@@ -162,7 +162,7 @@ _Note: The URL link in the browser might not be the link of the map. For example
 **Audience**: Choose the audience that the event is targeted. The selection will affect whether the event is visible to prospective event participants based on their responses to who they are on the event calendar. It will also affect whether and how the registration page asks about the high school or college info if Auto Select on Audience is selected for the College High School Ask field(explained in the Options section above). 
 This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-**School**: School that the event is representing. 
+**School**: School that the event is representing. _(note on 4/8/20: the School field and related functionality is currently be refactored and is not in the current version while this being reworked)_
 It is a lookup field that is linked to the School object (or the object where your organization stores school records). The value entered should be matched with the School Name value in the School object. You can manually type in the school name or click the Lookup button on the right to open a lookup page. You can find the school name on the lookup page by searching the school name or school-related info (field value in the School object) such as Dean, School Address, City and so on. 
 The value in the School field here will also affect the Available Programs to choose if we want to ask registrant the program of interest in the next section of “Programs related to event”, which will be explained more later. 
 
@@ -172,7 +172,8 @@ Use this field if you know all the event registrants will fall under the same ap
  
 **Event Sponsor**: Select an event sponsor from the picklist. This will allow filtering on the event based on non-program events and can be used for reporting in the future. This is a multi-select field that has the values that have been defined by your Salesforce admin for your org and record type.
 
-## Programs related to Event section fields
+## Programs related to Event section fields _(note on 4/8/20: the Programs field and related functionality is currently be refactored and is not in the current version while this being reworked)_
+
 _Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
 
 ![Programs related to Event section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.9%20-%20Programs%20related%20to%20event%20section.png?raw=true)
