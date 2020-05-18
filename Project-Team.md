@@ -1,8 +1,13 @@
-Summit Events has a community of collaborators that are involved in the overall success of the project. Below are Summit Events current Project Team Members:
+Summit Events has a dedicated group of Project Maintainers that are involved in the overall success of the project. Below is a current list of the Summit Events Project Team:
 
-Role | Description | Members
--------|------------|-------------
-Project Team Members: | Members who are involved in the overall development of Summit Events doing a variety of things to advance the Open Source solution | [Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw), [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5), [Jim Hubert](https://powerofus.force.com/s/profile/0051E000003iaTwQAI), [Mike Walter](https://powerofus.force.com/s/profile/00580000008ZkSLAA0), [Farrah Friedrich](https://powerofus.force.com/s/profile/0058000000A6dbNAAR), [Shayna Stockon](https://powerofus.force.com/s/profile/0058000000FLsXBAA1)
+Maintainers | Organization
+|-------|------------
+[Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw) | University of St. Thomas 
+[Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | University of St. Thomas  
+[Jim Hubert](https://powerofus.force.com/s/profile/0051E000003iaTwQAI) | Foundation Partners  
+[Mike Walter](https://powerofus.force.com/s/profile/00580000008ZkSLAA0) | University of St. Thomas  
+[Farrah Friedrich](https://powerofus.force.com/s/profile/0058000000A6dbNAAR) | University of St. Thomas  
+[Shayna Stockon](https://powerofus.force.com/s/profile/0058000000FLsXBAA1) | University of St. Thomas 
 
 
 
