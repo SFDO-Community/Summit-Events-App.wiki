@@ -1,4 +1,4 @@
-Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints. The next upcoming sprint will be at the top with past springs to follow.
+Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints.
 
 ## Mini-Sprint - July 2020
 ### Project Team
@@ -8,14 +8,51 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * List of all Contributors:
 
 ### [Project Resources](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Support-Tool-Definition-for-Summit-Events)
-* [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/edit)
+* [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/)
 
 ### Project Goals
-### Project Team Accomplishments
-#### Future Contributions (AKA what were you unable to finish at the Sprint)
-#### Team Needs:
+* Be Package Ready! (or SUPER close to it)
+** [Details](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/) of what needs to be done
+* Evaluate Global picklist uses
+* Enhance Transactional Emails
+* Payment discussion - What are schools needs? What gateways are being utilized?
 
-<---------------------------------------------------------------------------------------------------->
+### Project Team Accomplishments
+
+### Future Contributions (AKA what were you unable to finish at the Sprint)
+
+### Team Needs:
+* need-developer
+* need-doc-writer
+* need-qa-tester
+* need-user-stories
+* need-thought-leader
+* need-general-volunteers
+
+<----------------------------------------------------Next Sprints-------------------------------------------------------->
+## Sprint Two - August 2020
+
+Convert legacy documentation into Markdown [Done]
+
+Convert to Lightning Component to run in lightning communities, visualforce pages, and us SLDS. [Done]
+
+EDA Programs link to Events (currently link to ERx Programs, School lookup) [Changed]
+
+Video walk-through of application for documentation purposes (How dose a user use the event application) [Done]
+
+## Sprint Three - 2020
+
+Wait-list Functionality
+
+* Enable Wait-list from Summit Events
+* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
+* Wait-list Order and “Waitlist” Status
+* Trigger to Promote from Waitlist to registered if capacity because available.
+* If Payment involved, open registration to complete payment process
+* Date Stamp and Expiration if payment not received
+
+
+<--------------------------------------------------Past Sprints---------------------------------------------------------->
 ## Sprint One - March/April 2020
 
 Hope to see you virtually March 31 - April 1 at the [Salesforce.org Open Source Community Sprint - Virtual](https://quip.com/CyI6AWvRrw7O)!
@@ -67,25 +104,3 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * need-user-stories
 * need-thought-leader
 * need-general-volunteers
-
-## Sprint Two - 2020
-
-Convert legacy documentation into Markdown [Done]
-
-Convert to Lightning Component to run in lightning communities, visualforce pages, and us SLDS. [Done]
-
-EDA Programs link to Events (currently link to ERx Programs, School lookup) [Changed]
-
-Video walk-through of application for documentation purposes (How dose a user use the event application) [Done]
-
-## Sprint Three - 2020
-
-Wait-list Functionality
-
-* Enable Wait-list from Summit Events
-* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
-* Wait-list Order and “Waitlist” Status
-* Trigger to Promote from Waitlist to registered if capacity because available.
-* If Payment involved, open registration to complete payment process
-* Date Stamp and Expiration if payment not received
-
