@@ -1,6 +1,22 @@
-Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints
+Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints. The next upcoming sprint will be at the top with past springs to follow.
 
-## Sprint One - 2020
+## Mini-Sprint - July 2020
+### Project Team
+Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
+* Team Leader(s): Ryan Blake, Thad Dahlberg
+* GitHub Scribe(s): Ryan Blake
+* List of all Contributors:
+
+### [Project Resources](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Support-Tool-Definition-for-Summit-Events)
+* [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/edit)
+
+### Project Goals
+### Project Team Accomplishments
+#### Future Contributions (AKA what were you unable to finish at the Sprint)
+#### Team Needs:
+
+<---------------------------------------------------------------------------------------------------->
+## Sprint One - March/April 2020
 
 Hope to see you virtually March 31 - April 1 at the [Salesforce.org Open Source Community Sprint - Virtual](https://quip.com/CyI6AWvRrw7O)!
 
@@ -52,16 +68,15 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * need-thought-leader
 * need-general-volunteers
 
-
 ## Sprint Two - 2020
 
-Convert legacy documentation into Markdown
+Convert legacy documentation into Markdown [Done]
 
-Convert to Lightning Component to run in lightning communities, visualforce pages, and us SLDS.
+Convert to Lightning Component to run in lightning communities, visualforce pages, and us SLDS. [Done]
 
-EDA Programs link to Events (currently link to ERx Programs, School lookup)
+EDA Programs link to Events (currently link to ERx Programs, School lookup) [Changed]
 
-Video walk-through of application for documentation purposes (How dose a user use the event application)
+Video walk-through of application for documentation purposes (How dose a user use the event application) [Done]
 
 ## Sprint Three - 2020
 
