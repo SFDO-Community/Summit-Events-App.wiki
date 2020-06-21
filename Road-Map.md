@@ -3,7 +3,7 @@ Developments identified below are articulating when development will start with 
 ## Mini-Sprint - July 2020
 ### Project Team
 Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
-* Team Leader(s): Ryan Blake, Thad Dahlberg
+* Team Leader(s): Ryan Blake, Thad Dahlberg, Jim Hubert
 * GitHub Scribe(s): Ryan Blake
 * List of all Contributors:
 
@@ -11,11 +11,10 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/)
 
 ### Project Goals
-* Be Package Ready! (or SUPER close to it)
-**  [Details](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/) of what needs to be done
+* Be Package Ready! (or SUPER close to it)! [Details](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/) of what needs to be done are seen in 1-7.
 * Evaluate Global picklist uses
-* Enhance Transactional Emails
-* Payment discussion - What are schools needs? What gateways are being utilized?
+* Enhance Transnational Emails - Document requirements & start development
+* Payment discussion - Capture what payment needs are and gateways being utilized.
 
 ### Project Team Accomplishments
 
@@ -29,7 +28,11 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * need-thought-leader
 * need-general-volunteers
 
-<----------------------------------------------------Next Sprints-------------------------------------------------------->
+***
+<----------------------------------------------------Next Sprints----------------------------------------------------->
+
+***
+
 ## Sprint Two - August 2020
 
 Convert legacy documentation into Markdown [Done]
@@ -52,7 +55,13 @@ Wait-list Functionality
 * Date Stamp and Expiration if payment not received
 
 
-<--------------------------------------------------Past Sprints---------------------------------------------------------->
+
+***
+
+<----------------------------------------------------Past Sprints----------------------------------------------------->
+
+***
+
 ## Sprint One - March/April 2020
 
 Hope to see you virtually March 31 - April 1 at the [Salesforce.org Open Source Community Sprint - Virtual](https://quip.com/CyI6AWvRrw7O)!
