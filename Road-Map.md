@@ -12,7 +12,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 
 ### Project Goals
 * Be Package Ready! (or SUPER close to it)
-** [Details](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/) of what needs to be done
+**  [Details](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/) of what needs to be done
 * Evaluate Global picklist uses
 * Enhance Transactional Emails
 * Payment discussion - What are schools needs? What gateways are being utilized?
