@@ -5,13 +5,12 @@ Maintainers | Organization
 [Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw) | University of St. Thomas 
 [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | University of St. Thomas  
 [Jim Hubert](https://powerofus.force.com/s/profile/0051E000003iaTwQAI) | Foundation Partners  
-[Mike Walter](https://powerofus.force.com/s/profile/00580000008ZkSLAA0) | University of St. Thomas  
-[Farrah Friedrich](https://powerofus.force.com/s/profile/0058000000A6dbNAAR) | University of St. Thomas  
 [Jeff Hilyard](https://powerofus.force.com/s/profile/00580000006UDQWAA4) |  University of Georgia, Terry College of Business
 [Sandya Gupta](https://powerofus.force.com/s/profile/0051E00000GSTW1QAP) |  Illinois Institute of Technology Office of Technology Services
 [Kathleen Lueckeman](https://powerofus.force.com/s/profile/0058000000AthkwAAB) |  Higher Education Advisory Council
 [Esteban Dozsa](https://powerofus.force.com/s/profile/0058000000AEwg8AAD) | HandsOn Connect
-
+[Mike Walter](https://powerofus.force.com/s/profile/00580000008ZkSLAA0) | University of St. Thomas  
+[Farrah Friedrich](https://powerofus.force.com/s/profile/0058000000A6dbNAAR) | University of St. Thomas  
 
 
 
