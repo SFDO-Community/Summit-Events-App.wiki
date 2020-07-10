@@ -6,7 +6,7 @@ Maintainers | Organization
 [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | University of St. Thomas  
 [Jim Hubert](https://powerofus.force.com/s/profile/0051E000003iaTwQAI) | Foundation Partners  
 [Jeff Hilyard](https://powerofus.force.com/s/profile/00580000006UDQWAA4) |  University of Georgia, Terry College of Business
-[Sandya Gupta](https://powerofus.force.com/s/profile/0051E00000GSTW1QAP) |  Illinois Institute of Technology Office of Technology Services
+[Sandhya Rakesh](https://powerofus.force.com/s/profile/0051E00000GSTW1QAP) |  Illinois Institute of Technology Office of Technology Services
 [Kathleen Lueckeman](https://powerofus.force.com/s/profile/0058000000AthkwAAB) |  Higher Education Advisory Council
 [Esteban Dozsa](https://powerofus.force.com/s/profile/0058000000AEwg8AAD) | HandsOn Connect
 [Mike Walter](https://powerofus.force.com/s/profile/00580000008ZkSLAA0) | University of St. Thomas  
@@ -20,7 +20,7 @@ Role | Description | Lead | Support
 -------|------------|-------------|---------------|
 Product Owner | Person to sets direction for Summit Events.| [Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw) | 
 Project Manager: | This person leads the project as a whole, schedules and runs meetings, and provides meeting notes. The PM is the hub of communication and keeps the team on track. |[Ryan Blake](https://powerofus.force.com/s/profile/0051E00000GSBvw)| |
-Developer | Develops the building of Summit Events, from Objects, to Apex to Triggers | [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | [Jeff Hilyard](https://powerofus.force.com/s/profile/00580000006UDQWAA4), [Sandya Gupta](https://powerofus.force.com/s/profile/0051E00000GSTW1QAP)
+Developer | Develops the building of Summit Events, from Objects, to Apex to Triggers | [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | [Jeff Hilyard](https://powerofus.force.com/s/profile/00580000006UDQWAA4), [Sandhya Rakesh](https://powerofus.force.com/s/profile/0051E00000GSTW1QAP)
 Release Engineer: | Projects with technical elements (like custom code or apps) need a technical engineer to develop the build. This role will likely also package and release your application using GitHub and CumulusCI. Manages pull requests. | [Thad Dahlberg](https://powerofus.force.com/s/profile/0051E00000GSGCIQA5) | 
 Quality Assurance Tester: | Each new element will need to be thoroughly tested to ensure a quality product. | | [Shayna Stockon](https://powerofus.force.com/s/profile/0058000000FLsXBAA1)
 Technical Writer: | Documentation can make or break your project. If users don't know how to use what you've built, support needs increase and users will likely abandon the solution. | [Jim Hubert](https://powerofus.force.com/s/profile/0051E000003iaTwQAI) | 
