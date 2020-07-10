@@ -47,6 +47,7 @@ _Note: This application is being built with a focus on Higher Education. That be
 * Method: Couple EDA and/or NPSP data as much as possible to not reinvent already in use best data architecture practices.
     * Measure(s):
         * School lookup and program linkages re-established in event definition (currently commented out because of previous non-Salesforce.org data architectures).
+        * Keep core Summit Events package free of dependencies on other packages to maximize who can use it, but create "extension" packages to work with EDA and NPSP to provide needed functionality to work tightly with those tools (similar approach of how Outbound Funds has both a core package and an extension package for NPSP) 
 
 ## Obstacles
 
