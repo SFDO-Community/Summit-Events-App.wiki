@@ -28,12 +28,6 @@ to address this new security.*
 * [GIT Notes][5]
 * [License][6]
 
-## Legacy documentation
-
-The [University of St. Thomas][7] has been running the Summit Events application (*under its former name UST Events*) in it's production org since September 6th, 2018. This running version is heavily integrated with their current admission application solution so diverges some in functionality from what you see in this repository. Part of the work to be done here is to bring back functionality that had to be cut and integrate the missing features with EDA and/or NPSP. All that being said, St. Thomas' running application has quite a bit of documentation (we're going to call it legacy documentation) that largely overlaps with this repository and could be helpful.
-
-* [Legacy documentation (zip)][8]
-
 ## Working Together
 
 [March 2020 Open Source Sprint](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Road-Map#sprint-one---2020)
