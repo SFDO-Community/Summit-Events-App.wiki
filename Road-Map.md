@@ -57,6 +57,9 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * Payment discussion - Capture what payment needs are and gateways being utilized.
 
 ### Project Team Accomplishments
+
+
+* [Mini-Sprint Project Board](https://github.com/SFDO-Community-Sprints/Summit-Events-App/projects/5)
 * Guidance on Packaging
 * Developed "philosophy" around what code is needed
 * "How to" on using Metecho for SEA collaboration
