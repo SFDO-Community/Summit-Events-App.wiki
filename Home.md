@@ -30,6 +30,7 @@ to address this new security.*
 
 ## Working Together
 
+[July 2020 Virtual Mini-Sprint}(https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Road-Map#mini-sprint---july-2020)
 [March 2020 Open Source Sprint](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Road-Map#sprint-one---2020)
 
 *Copyright 2019 University of St. Thomas - Minnesota. All rights reserved.
