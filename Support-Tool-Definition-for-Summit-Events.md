@@ -25,9 +25,9 @@ Github is the public facing site for the Open Source Tool (Summit Events) regard
 ### [**Metecho**<h3>](https://metecho.herokuapp.com/repositories/summit-events-app)
 
 Metecho is a Heroku app that works with the Summit Events GitHub repository.  It has its own [GitHub repository](https://github.com/SFDO-Tooling/Metecho). Metecho is the Summit Events web-based tool with the intention of it being used for:
-* Creating short time Salesforce scratch orgs that have Summit Events pre-installed.
-* Admin and Developer collaboration on completing and testing project backlog tasks and issues. 
-* Managing all in progress and completed changes, including development and testing efforts, status and notes. 
+> * Creating short time Salesforce scratch orgs that have Summit Events pre-installed.
+> * Admin and Developer collaboration on completing and testing project backlog tasks and issues. 
+> * Managing all in progress and completed changes, including development and testing efforts, status and notes. 
 
  
 ### [**Asana**<h3>](https://app.asana.com/0/1161331834969618/board)
