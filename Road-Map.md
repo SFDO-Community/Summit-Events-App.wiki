@@ -5,7 +5,7 @@ Developments identified below are articulating when development will start with 
 Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
 * Team Leader(s): Ryan Blake, Thad Dahlberg, Jim Hubert
 * GitHub Scribe(s): Ryan Blake
-* List of all Contributors:
+* List of all Contributors: Ryan Blake, Thad Dahlberg, Dean Ernzen, Farrah Friedrich, Justin Gilmore, Jeff Hilyard, Jim Hubert, Kim Katzenmeyer, Debbie Klein, Elisa Landgraf, Kathy Lueckeman, Akash Mishra, Kathryn Powell, Sandhya Rakesh, Caroline Renard, Shayna Stockton, Dar Veverka, TJ Warfield
 
 ### [Project Resources](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Support-Tool-Definition-for-Summit-Events)
 * [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/)
