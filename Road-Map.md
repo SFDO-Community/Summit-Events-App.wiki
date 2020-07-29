@@ -1,5 +1,42 @@
 Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints.
 
+
+## Sprint Two - September 2020
+September 23rd - Thursday, September 24th
+
+Convert legacy documentation into Markdown [Done]
+
+Convert to Lightning Component to run in lightning communities, visualforce pages, and us SLDS. [Done]
+
+EDA Programs link to Events (currently link to ERx Programs, School lookup) [Changed]
+
+Video walk-through of application for documentation purposes (How dose a user use the event application) [Done]
+
+
+***
+<----------------------------------------------------Next Sprints----------------------------------------------------->
+
+***
+
+## Sprint Three - 2020
+
+Wait-list Functionality
+
+* Enable Wait-list from Summit Events
+* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
+* Wait-list Order and “Waitlist” Status
+* Trigger to Promote from Waitlist to registered if capacity because available.
+* If Payment involved, open registration to complete payment process
+* Date Stamp and Expiration if payment not received
+
+
+
+***
+
+<----------------------------------------------------Past Sprints----------------------------------------------------->
+
+***
+
 ## Mini-Sprint - July 2020
 ### Project Team
 Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
@@ -51,39 +88,6 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * need-thought-leader
 * need-general-volunteers
 
-***
-<----------------------------------------------------Next Sprints----------------------------------------------------->
-
-***
-
-## Sprint Two - August 2020
-
-Convert legacy documentation into Markdown [Done]
-
-Convert to Lightning Component to run in lightning communities, visualforce pages, and us SLDS. [Done]
-
-EDA Programs link to Events (currently link to ERx Programs, School lookup) [Changed]
-
-Video walk-through of application for documentation purposes (How dose a user use the event application) [Done]
-
-## Sprint Three - 2020
-
-Wait-list Functionality
-
-* Enable Wait-list from Summit Events
-* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
-* Wait-list Order and “Waitlist” Status
-* Trigger to Promote from Waitlist to registered if capacity because available.
-* If Payment involved, open registration to complete payment process
-* Date Stamp and Expiration if payment not received
-
-
-
-***
-
-<----------------------------------------------------Past Sprints----------------------------------------------------->
-
-***
 
 ## Sprint One - March/April 2020
 
