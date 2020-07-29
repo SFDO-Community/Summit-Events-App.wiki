@@ -9,6 +9,9 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 
 ### [Project Resources](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Support-Tool-Definition-for-Summit-Events)
 * [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/)
+* [Summit Events Documentation](https://drive.google.com/drive/u/0/folders/1voUSQxPJnmdWStmiPwfnIW7XMhuxdQHS)
+* [Metecho](https://metecho.herokuapp.com/repositories/summit-events-app)
+* [Jamboard](https://jamboard.google.com/d/1gdhTuBpI4GD3Zp0mYCIdpzRj-UUCcRfnLviENsf5eNY/viewer?f=0)
 
 ### Project Goals
 * Be Package Ready! (or SUPER close to it)! [Details](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/) of what needs to be done are seen in 1-7.
@@ -17,8 +20,28 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * Payment discussion - Capture what payment needs are and gateways being utilized.
 
 ### Project Team Accomplishments
+* Guidance on Packaging
+* Developed "philosophy" around what code is needed
+* "How to" on using Metecho for SEA collaboration
+* Admin initial setup documentation
+* Permission reviewed
+* End User Experience and Updates
+** Page Layout Updates
+** Field Label and Help Text Updates
+** Picklist Updates for inclusivity
+* New Field to allow for asking Pronouns
+* Setup all collaborators to use Metecho (and most spun up a dev org), allowing everyone to get their hands dirty
+* Removed additional St. Thomas elements
+* Registrant Experience updates on VF page (Ex: Student to Registrant)
+* Great conversation around "What Payments Mean?" for the Open Source Summit Events App
+* EDA Dependency removed (pre-sprint)
 
 ### Future Contributions (AKA what were you unable to finish at the Sprint)
+* Additional Page Layout and User Experience Updates
+* Additional Help Text updates so there is clarity on intention of the field
+* Contact Creation and Match Logic without TDTM
+* Automated Email process (since TDTM triggers were removed)
+* Email functionality documentation (Setup and Merge field process)
 
 ### Team Needs:
 * need-developer
