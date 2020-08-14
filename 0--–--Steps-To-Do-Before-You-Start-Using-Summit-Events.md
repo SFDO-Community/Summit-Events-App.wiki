@@ -50,4 +50,10 @@ Other Customizations You Can Make:
 * Add Record Types on objects such as "Summit Events Host" and Summit Events to provide custom page layouts and picklist values to users based on their departments or roles in the organization
   + Example - add custom Record Types of "Admissions" and "Advancement" on the Summit Events object 
 
+Step 3 only applies if you are using record types. Record types are used to only display the fields and picklist values relevant to your department instead of displaying all fields
+
+![Selecting a record type](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.2%20-%20Record%20type.png?raw=true)
+
+   Optional: If you will only be using one record type, you can skip the step of selecting the record type each time by using these instructions to [set a default record type](https://help.salesforce.com/articleView?id=user_recordtype.htm&type=5).
+
 * Add your custom parking pass for use with the "UG Parking Pass Link" on the the Summit Events Registration object 
