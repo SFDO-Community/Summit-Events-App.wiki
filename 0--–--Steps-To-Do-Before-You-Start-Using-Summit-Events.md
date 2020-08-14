@@ -42,6 +42,10 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 
 3. Other Customizations You Can Make:
 
+* If you are seeing fields that you will not use you can customize the page layouts so you don't see them
+
+ [How to create and edit page layouts](https://help.salesforce.com/articleView?id=customize_layoutcreate.htm&type=5)
+
 * Configure the fields that display in the "Default" Search Layouts for each of the Summit Events objects by following these instructions (https://help.salesforce.com/articleView?id=search_results_setup_lex.htm&type=5) (this also helps you see more details in the 'Recently Viewed' list view on each object)
 
 * If you need to change the display name of a field to better match your your organization works you can do that by following these instructions [How to change field label for managed package fields](https://www.greytrix.com/blogs/salesforce/2017/10/06/how-to-rename-the-field-label-in-salesforce-for-managed-package/)
@@ -55,8 +59,6 @@ Here are the picklist fields that need to be reviewed and personalized for your 
    Optional: If you will only be using one record type, you can skip the step of selecting the record type each time by using these instructions to [set a default record type](https://help.salesforce.com/articleView?id=user_recordtype.htm&type=5).
 
 [How to create Record Types](https://trailhead.salesforce.com/en/content/learn/projects/customize-a-salesforce-object/create-record-types)
-
-[How to create and edit page layouts](https://help.salesforce.com/articleView?id=customize_layoutcreate.htm&type=5)
 
 __Future__
 
