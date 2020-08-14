@@ -5,15 +5,7 @@
 
 ![Creating a new Summit Event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.1%20-%20New%20Event.png?raw=true)
 
-_Step 3 only applies if you are using record types. Record types are used to only display the fields and picklist values relevant to your department instead of displaying all fields_
-
-3.	Select the Summit Event Record Type for your department and click **Next** to open the Summit Event Edit page. You will be in the Edit mode of the event.
-
-![Selecting a record type](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.2%20-%20Record%20type.png?raw=true)
-
-   Optional: If you will only be using one record type, you can skip the step of selecting the record type each time by using these instructions to [set a default record type](https://help.salesforce.com/articleView?id=user_recordtype.htm&type=5).
-
-4.	You will need to enter information to set up an event on the Summit Event Edit page. Salesforce organizes the fields into sections. These are the sections on the page (these sections are described in detail below):
+3.	You will need to enter information to set up an event on the Summit Event Edit page. Salesforce organizes the fields into sections. These are the sections on the page (these sections are described in detail below):
     * Information (“Details” in the View mode)
     * Options
     * Audience and Location
