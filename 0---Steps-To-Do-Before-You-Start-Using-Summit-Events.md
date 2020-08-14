@@ -1,1 +1,1 @@
-Test
+[Setting Up Summit Events after installing package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/set-up.md&type=5)
