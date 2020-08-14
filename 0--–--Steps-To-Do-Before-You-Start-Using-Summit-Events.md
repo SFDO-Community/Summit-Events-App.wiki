@@ -1,34 +1,34 @@
 After you install Summit Events in your org there are some setup steps that you need do before you start using it:
 
-1. Make sure you do the steps listed in the [Setting Up Summit Events after installing package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/set-up.md) instructions
+1. Make sure you do the steps listed in the [Setting Up Summit Events after installing package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/set-up.md) instructions.
 
 2. Edit and Create Picklist Values
 
-We deliver sample values for the picklist fields, but you will want to edit these fields to create your own values.  You can do this following the instructions here [how to edit and create picklist values](https://trailhead.salesforce.com/en/content/learn/modules/picklist_admin/picklist_admin_manage)
+We deliver sample values for the picklist fields, but you will want to edit these fields to create your own values.  You can do this following the instructions here [how to edit and create picklist values](https://trailhead.salesforce.com/en/content/learn/modules/picklist_admin/picklist_admin_manage).
 
-Here are the picklist fields that need to be edited:
+Here are the picklist fields that need to be reviewed and personalized:
 
-Summit Events object
+<ins>Summit Events object</ins>
 * Event Type
 * Audience
 * Event Sponsor
 * Location Type
 * Building 
 
-Summit Events Instance object
+<ins>Summit Events Instance object</ins>
 * Category
 * Location Type Override
 * Building Override
 
-Summit Events Appointment object
+<ins>Summit Events Appointment object</ins>
 * Building
 
-Summit Events Appointment Type object
+<ins>Summit Events Appointment Type object</ins>
 * Appointment Category
 * Appointment Type
 * Auto Add Building
 
-Summit Events Registration object
+<ins>Summit Events Registration object</ins>
 * Presentation Location
 * Campus Tour Location
 * Registrant Gender
@@ -40,20 +40,22 @@ Summit Events Registration object
 * Participation Type
 
 
+3. Other Customizations You Can Make:
 
-Other Customizations You Can Make:
-* Template - customize the "General SLDS" template or create a custom template
-* Search Layouts on each object
-* Custom Views on each object
+* Configure the fields that display in the "Default" Search Layouts for each of the Summit Events objects by following these instructions (https://help.salesforce.com/articleView?id=search_results_setup_lex.htm&type=5) (this also helps you see more details in the 'Recently Viewed' list view on each object)
+
 * If you need to change the display name of a field to better match your your organization works you can do that by following these instructions [How to change field label for managed package fields] (https://www.greytrix.com/blogs/salesforce/2017/10/06/how-to-rename-the-field-label-in-salesforce-for-managed-package/)
-  + Example:  The "Ask Applicant Type" field on Summmit Events object could be renamed to "Ask Registrant Type" and the "Applicant Type" field on the Summit Events Registration object could be renamed to the "Registrant Type" field if your organization doesn't have applications but you want to categorize people registering for events.
-* Add Record Types on objects such as "Summit Events Host" and Summit Events to provide custom page layouts and picklist values to users based on their departments or roles in the organization
-  + Example - add custom Record Types of "Admissions" and "Advancement" on the Summit Events object 
+  + Example:  The "Ask Applicant Type" field on Summmit Events object could be renamed to "Ask Registrant Type" and the "Applicant Type" field on the Summit Events Registration object could be renamed to the "Registrant Type" field if your organization doesn't have applications but you want to use this field to categorize people registering for events.
 
-Step 3 only applies if you are using record types. Record types are used to only display the fields and picklist values relevant to your department instead of displaying all fields
+* Add Record Types and custom page layouts on objects such as "Summit Events Host" and Summit Events to provide custom page layouts and picklist values to users based on their departments or roles in the organization
+  + Example - add custom Record Types of "Admissions" and "Advancement" on the Summit Events object so each area sees fields and picklist values that are relevant to their department instead of showing them all fields and field values.
 
 ![Selecting a record type](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.2%20-%20Record%20type.png?raw=true)
 
    Optional: If you will only be using one record type, you can skip the step of selecting the record type each time by using these instructions to [set a default record type](https://help.salesforce.com/articleView?id=user_recordtype.htm&type=5).
 
+__Future__
+
 * Add your custom parking pass for use with the "UG Parking Pass Link" on the the Summit Events Registration object 
+
+* Template - customize the "General SLDS" template or create a custom template
