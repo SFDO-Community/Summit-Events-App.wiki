@@ -29,6 +29,7 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 * Auto Add Building
 
 <ins>Summit Events Registration object</ins>
+* Applicant Type 
 * Presentation Location
 * Campus Tour Location
 * Registrant Gender
