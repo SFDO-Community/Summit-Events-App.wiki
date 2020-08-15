@@ -45,7 +45,7 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 
  [How to create and edit page layouts](https://help.salesforce.com/articleView?id=customize_layoutcreate.htm&type=5)
 
-* Configure the fields that display in the "Default" Search Layouts for [each of the Summit Events objects](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/ERD) by following these instructions (https://help.salesforce.com/articleView?id=search_results_setup_lex.htm&type=5). Configuring the default search layouts also helps you see more details on records in the 'Recently Viewed' list view for each object.
+* Configure the fields that display in the "Default" Search Layouts for [each of the Summit Events objects](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/ERD) by following these instructions [How to customize Search Layouts](https://help.salesforce.com/articleView?id=search_results_setup_lex.htm&type=5). Configuring the default search layouts also helps you see more details on records in the 'Recently Viewed' list view for each object.
 
 * If you need to change the display name of a field to better match your your organization works you can do that by following these instructions [How to change field label for managed package fields](https://www.greytrix.com/blogs/salesforce/2017/10/06/how-to-rename-the-field-label-in-salesforce-for-managed-package/)
   + Example:  The "Ask Applicant Type" field on Summmit Events object could be renamed to "Ask Registrant Type" and the "Applicant Type" field on the Summit Events Registration object could be renamed to the "Registrant Type" field if your organization doesn't have applications but you want to use this field to categorize people registering for events.
