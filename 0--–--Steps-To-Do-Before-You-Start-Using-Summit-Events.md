@@ -36,8 +36,6 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 * Registrant Pronouns
 * Relationship to Institution
 * Registrant Program Interest
-* Presentation Location
-* Campus Tour Location
 * Participation Type
 
 
