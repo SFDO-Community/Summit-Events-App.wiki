@@ -7,6 +7,7 @@ Once Summit Events is installed many organizations want to display their event c
           * Go to Setup -> Security ->CORS
           * Click “New”
           * Enter the "Original URL Pattern" value for your domain - for example "https://*.crown.edu"
+![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20Publish%20on%20website%20screenshot%206%20-%20CORS.png)
  
 2) Get the "Feed URL" for your Salesforce org. You can get the Feed URL by going to any Summit Events record and looking at the "Event Instance Feed URL" field.
             Select everything before the "?" field (so in the example below the feed text is http://crown.force.com/services/apexrest/summit/summiteventsfeed )
