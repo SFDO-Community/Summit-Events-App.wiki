@@ -41,7 +41,8 @@ Once Summit Events is installed many organizations want to display their event c
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%203.png)
 
-     d) Lines 56-221 of the code provide the styles and Javascript that connect the Summit Events information in your Salesforce org to the calendar
+     d) Lines 56-221 of the code provide the styles and Javascript that connect the Summit Events information in 
+        your Salesforce org to the calendar
 
           * Place this code on your web page after the code section above
 
