@@ -2,7 +2,7 @@ Once Summit Events is installed many organizations want to display their event c
 
 **Salesforce Administrator Steps:**
 
-1)  Setup CORS rules in Salesforce.  This allows the calendar code running in the web browser to communicate with Salesforce on your web domain.
+1)  Create a CORS record in Salesforce.  This allows the calendar code running in the web browser to communicate with Salesforce on your web domain.
 
           * Go to Setup -> Security ->CORS
           * Click “New”
