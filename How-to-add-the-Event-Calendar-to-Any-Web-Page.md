@@ -1,4 +1,4 @@
-Once Summit Events is installed many organizations want to display their event calendar on their website so the public can view their events and it looks like the calendar on this web page https://stthomas.edu/admissions/undergraduate/campus-visits/schedule/index.html.  This is easy to do by following the instructions below. 
+Once Summit Events is installed many organizations want to display their event calendar on their website so the public can see the events they are offering.  Here is an [example](https://stthomas.edu/admissions/undergraduate/campus-visits/schedule/index.html) of what the event calendar looks like on a web page - you can accomplish the same thing by following the instructions below. 
 
 **Salesforce Administrator Steps:**
 
