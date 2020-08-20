@@ -1,4 +1,21 @@
-Once they have Summit Events installed many organizations want to display their event calendar on their website so the public can view their events and it looks like the calendar on this web page https://stthomas.edu/admissions/undergraduate/campus-visits/schedule/index.html.  This is easy to do by following the instructions below. 
+Once Summit Events is installed many organizations want to display their event calendar on their website so the public can view their events and it looks like the calendar on this web page https://stthomas.edu/admissions/undergraduate/campus-visits/schedule/index.html.  This is easy to do by following the instructions below. 
+
+**Salesforce Administrator Steps:**
+
+1)  Setup CORS rules in Salesforce.  This allows the calendar code running in the web browser to communicate with Salesforce on your web domain.
+
+          * Go to Setup -> Security ->CORS
+          * Click “New”
+          * Enter the "Original URL Pattern" value for your domain - for example "https://*.crown.edu"
+ 
+2) Get the "Feed URL" for your Salesforce org. You can get the Feed URL by going to any Summit Events record and looking at the "Event Instance Feed URL" field.
+            Select everything before the "?" field (so in the example below the feed text is http://crown.force.com/services/apexrest/summit/summiteventsfeed )
+
+![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%205.png)  
+
+3) Send the Feed URL and a link to this instruction page to the person who edits your web pages, as they will need this information to complete their setup steps.
+
+**Web Page Editor Steps:**
 
 1) Open your web page you want to add the Summit Events calendar to in a web editing tool
 
@@ -28,15 +45,11 @@ Once they have Summit Events installed many organizations want to display their 
 
           * Place this code on your web page after the code section above
 
-          * Replace the "View URL" on line 67 with the Summit Events 'feed info' URL from your org 
-            (place the feed URL between the single quotes and remove the brackets)
+          * Replace the "View URL" on line 67 with the Summit Events 'feed info' URL value that your Salesforce Administrator sent to you
+            (see step #2 in the Salesforce Administrator section above for details).  
+                + Make sure you place the feed URL between the single quotes and remove the brackets.
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%204.png)
           
-          * You can get the feed info from your org by going to any Summit Events record and looking at the "Event Instance Feed URL" field.
-            Select everything before the "?" field (so in the example below the feed text is http://crown.force.com/services/apexrest/summit/summiteventsfeed )
-
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%205.png)
-
-
+          
 4) Save and publish your web page after completing the steps listed above, and view to verify the page is now displaying your Summit Events calendar and any events you have created in Summit Events.
