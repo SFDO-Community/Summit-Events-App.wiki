@@ -47,8 +47,8 @@ Once Summit Events is installed many organizations want to display their event c
 
  * Place this code on your web page after the code section above
 
- * Replace the "View URL" on line 67 with the Summit Events 'feed info' URL value that your Salesforce Administrator sent to you (see step #2 in the Salesforce Administrator section above for details).  
- + Make sure you place the feed URL between the single quotes and remove the brackets.
+ * Replace the {!feedURL} on line 67 with the Summit Events "Feed URL" value that your Salesforce Administrator sent to you (see step #2 in the Salesforce Administrator section above for details).  
+ + Make sure you place the Feed URL between the single quotes and remove the brackets.
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%204.png)
           
