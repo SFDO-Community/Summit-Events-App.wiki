@@ -29,19 +29,19 @@ Once Summit Events is installed many organizations want to display their event c
 
  * We recommend this code be added to the [head](https://html.com/tags/head/) of your web page 
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%201.png)
+![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%201%20-%20Lines%2015-29.png)
 
  b) Lines 42-44 of the code provide the functionality to Select an Audience on the calendar 
 
  * This code can go anyplace on the page after the the section above
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%202.png)
+![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%202%20-%20Lines%2042-44.png)
 
  c) Lines 50-54 of the code provide a 'hook' for Javascript to build the calendar on your web page
  
  * Place this code where you want the calendar to display on your web page (and after the code section above) 
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%203.png)
+![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%203%20-%20Lines%2050-54.png)
 
  d) Lines 58-304 of the code provide the styles and Javascript that connect the Summit Events information in your Salesforce org to the calendar
 
@@ -50,7 +50,7 @@ Once Summit Events is installed many organizations want to display their event c
  * Replace the {!feedURL} on line 116 with the Summit Events "Feed URL" value that your Salesforce Administrator sent to you (see step #2 in the Salesforce Administrator section above for details).  
  + Make sure you place the Feed URL between the single quotes and remove the brackets.
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%204.png)
+![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%204-%20Line%20117%20Feed%20URL%20replace.png)
           
           
 4) Save and publish your web page after completing the steps listed above, and view to verify the page is now displaying your Summit Events calendar and any events you have created in Summit Events.
