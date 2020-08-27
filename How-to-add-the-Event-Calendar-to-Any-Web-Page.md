@@ -25,29 +25,29 @@ Once Summit Events is installed many organizations want to display their event c
  
 3) You will be copying 4 sections of code from the Summit Events calendar page code into your web page:
 
- a) Lines 15-27 of the code include the Styles and Scripts that make the calendar 
+ a) Lines 15-29 of the code include the Styles and Scripts that make the calendar 
 
  * We recommend this code be added to the [head](https://html.com/tags/head/) of your web page 
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%201.png)
 
- b) Lines 40-42 of the code provide the functionality to Select an Audience on the calendar 
+ b) Lines 42-44 of the code provide the functionality to Select an Audience on the calendar 
 
  * This code can go anyplace on the page after the the section above
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%202.png)
 
- c) Lines 48-52 of the code provide a 'hook' for Javascript to build the calendar on your web page
+ c) Lines 50-54 of the code provide a 'hook' for Javascript to build the calendar on your web page
  
  * Place this code where you want the calendar to display on your web page (and after the code section above) 
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%203.png)
 
- d) Lines 56-221 of the code provide the styles and Javascript that connect the Summit Events information in your Salesforce org to the calendar
+ d) Lines 58-304 of the code provide the styles and Javascript that connect the Summit Events information in your Salesforce org to the calendar
 
  * Place this code on your web page after the code section above
 
- * Replace the {!feedURL} on line 67 with the Summit Events "Feed URL" value that your Salesforce Administrator sent to you (see step #2 in the Salesforce Administrator section above for details).  
+ * Replace the {!feedURL} on line 116 with the Summit Events "Feed URL" value that your Salesforce Administrator sent to you (see step #2 in the Salesforce Administrator section above for details).  
  + Make sure you place the Feed URL between the single quotes and remove the brackets.
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%204.png)
