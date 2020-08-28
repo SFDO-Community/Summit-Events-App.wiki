@@ -6,7 +6,7 @@ You can also scroll down to the bottom of the page and find the Summit Event Ema
  
 _Note: We recommend creating an event email. If you go to the Summit Event Emails object and create an event email, you will need to assign an existing event record to the Event field. If the value you input does not match with an existing record, an error will be triggered. But if you create an event email from the event, that field will be automatically filled in._
 
-## Summit Even Email Detail (Information)
+## Summit Event Email Detail (Information)
 **Summit  Event Email Name**: An identification number of each event email. It is a standard Salesforce field and displays in a format of Email-{0000}. The system will automatically generate and assign a number to this field once an event email is created. No need for any user input and this field cannot be edited.
 
 **Event**: The event name that the email is defined for. It is a lookup field that pulls the Event Label value from the Summit Event object. As mentioned above, the value must be matched with a record in the Summit Event object. When you hover the cursor over to the Event field on the View page, a mini page of the contact will show up. 
