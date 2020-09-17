@@ -16,9 +16,13 @@ Salesforce Duplicate Rule:
 When a new Contact is created the following fields from the Summit Events Registration record are added to the Contact record:
 
 
-If you want additional field values to be added to the Contact record you can use the "Custom Metadata Contact Matching Method" on Summit Events to do this.
-1) Select the Custom Metadata Contact Matching Method" on the Summit Events record
-2) Go to "Setup", then in the Quick Find box at the top of the setup menu type "Custom Metadata Types"
-3) Click on the "Custom Metadata Types" link and find the "Summit Events Contact Matching Mapping" section.  Click on "Manage Records" link before this section (don't click on the Summit Events Contact Matching Mapping" link)
-4) Create a Custom Metadata record for each field value you want to be added to the Contact record.  Note that you have the option to either map values from the Summit Events Registration record or add hardcoded values that will be added to the Contact record.
+If you want additional field values to be added to the Contact record you can use the "Custom Metadata Contact Matching Method" on Summit Events to do this.  Custom Metadata Types is the Salesforce tool that allows an admin to create mappings that are read by the package code - for details take a look at [More Info On Custom Metadata Types](https://help.salesforce.com/articleView?id=custommetadatatypes_about.htm&type=5)
+
+To setup your custom field mappings: 
+1) Select a "Custom Metadata Contact Matching Method" value on the Summit Events record
+2) Follow the instructions here to access the Custom Metadata records in Setup [Add or Edit Custom Metadata Records](https://help.salesforce.com/articleView?id=custommetadatatypes_ui_populate.htm&type=5) 
+     + Go to "Setup", then in the Quick Find box at the top of the setup menu type "Custom Metadata Types
+     + Click on the "Custom Metadata Types" link and find the "Summit Events Contact Matching Mapping" section.  
+     + Click on "Manage Records" link before this section (don't click on the Summit Events Contact Matching Mapping" link)
+3) Create a Custom Metadata record for each field value you want to be added to the Contact record.  Note that you have the option to either map values from the Summit Events Registration record or add hardcoded values that will be added to the Contact record.
 
