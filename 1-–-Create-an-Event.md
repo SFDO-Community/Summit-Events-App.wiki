@@ -52,7 +52,7 @@ The field uses picklist values that have been defined by your Salesforce admin f
 * Hard matching contact creation and with no duplicate management
 * No matching or contact creation
 
-**Owner**: The Salesforce user who creates the event. Salesfoce automatically fills in the value when a user creates an event.
+**Owner**: The Salesforce user who creates the event. Salesforce automatically fills in the value when a user creates an event.
 
 **Template**: Pre-programmed template/page layout for the event registration pages. 
 The field has the following picklist values:
