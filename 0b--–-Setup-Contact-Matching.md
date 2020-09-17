@@ -11,12 +11,13 @@ Summit Matching Rule 2:
 * Matching Rule logic - Last Name/Previous last name, Class year, First name, Phone => Last Name, Class Year, First 3 chars of First name
 
 Salesforce Duplicate Rule:
-* Custom Matching Rule that allows organizations to create their own matching logic using a Salesforce Duplicate Rule
+* Custom Matching Rule that allows organizations to create their own matching logic using a [Salesforce Duplicate Rule and Matching Rule](https://help.salesforce.com/articleView?id=duplicate_rules_map_of_reference.htm&type=5)
 
-When a new Contact is created the following fields from the Summit Events Registration record are added to the Contact record:
+When a new Contact is created by the Contact Matching Rule the following fields from the Summit Events Registration record are automatically added to the Contact record:
 
+![Hardcoded values mapped from Summit Events Registration to Contact](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Contact%20Matching%20Rule%20hardcoded%20fields.png)
 
-If you want additional field values to be added to the Contact record you can use the "Custom Metadata Contact Matching Method" on Summit Events to do this.  Custom Metadata Types is the Salesforce tool that allows an admin to create mappings that are read by the package code - for details take a look at [More Info On Custom Metadata Types](https://help.salesforce.com/articleView?id=custommetadatatypes_about.htm&type=5)
+If you want additional field values to be added to the Contact record you can use the "Custom Metadata Contact Matching Method" on Summit Events to do this.  Custom Metadata Types is the Salesforce tool that allows an admin to create field mappings that are read by the code in the managed package - for details take a look at [More Info On Custom Metadata Types](https://help.salesforce.com/articleView?id=custommetadatatypes_about.htm&type=5)
 
 To setup your custom field mappings: 
 1) Select a "Custom Metadata Contact Matching Method" value on the Summit Events record
@@ -26,3 +27,6 @@ To setup your custom field mappings:
      + Click on "Manage Records" link before this section (don't click on the Summit Events Contact Matching Mapping" link)
 3) Create a Custom Metadata record for each field value you want to be added to the Contact record.  Note that you have the option to either map values from the Summit Events Registration record or add hardcoded values that will be added to the Contact record.
 
+Here is an example of what the Custom Metadata records look like:
+
+![Summit Events Custom Metadata example](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20Contact%20Matching%20Mappings%20Custom%20Metadata%20screenshot.png)
