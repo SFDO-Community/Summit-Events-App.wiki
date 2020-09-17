@@ -1,8 +1,8 @@
-When a Summit Events Registration record is created several fields about the person registering are populated.   These values only exist in the Summit Events Registration object unless you select a Contact Matching Rule.  The Contact Matching Rule will check to see if a Contact record exists in Salesforce for this person.
+When a Summit Events Registration record is created several fields about the person registering are populated.   These values only exist in the Summit Events Registration object unless you select a Contact Matching Rule.  If you select a Contact Matching Rule on the Summit Events record this rule will check to see if a Contact record exists in Salesforce for this person.
 * If the Contact Matching Rule finds a Contact record that matches the rule logic it matches this Contact with the Summit Events Registration record.
 * If the Contact Matching Rule does not find a Contact record that matches the rule logic it will create a new Contact record and match this newly created Contact with the Summit Events Registration record.
 
-There are three different Contact Matching Rules available in Summit Events.
+There are three different Contact Matching Rules available in Summit Events:
 
 Summit Matching Rule 1:
 * Matching Rule logic - First 3 chars of First Name/Pref first name, Last Name, Birthdate => Last Name, Email
@@ -15,4 +15,10 @@ Salesforce Duplicate Rule:
 
 When a new Contact is created the following fields from the Summit Events Registration record are added to the Contact record:
 
+
+If you want additional field values to be added to the Contact record you can use the "Custom Metadata Contact Matching Method" on Summit Events to do this.
+1) Select the Custom Metadata Contact Matching Method" on the Summit Events record
+2) Go to "Setup", then in the Quick Find box at the top of the setup menu type "Custom Metadata Types"
+3) Click on the "Custom Metadata Types" link and find the "Summit Events Contact Matching Mapping" section.  Click on "Manage Records" link before this section (don't click on the Summit Events Contact Matching Mapping" link)
+4) Create a Custom Metadata record for each field value you want to be added to the Contact record.  Note that you have the option to either map values from the Summit Events Registration record or add hardcoded values that will be added to the Contact record.
 
