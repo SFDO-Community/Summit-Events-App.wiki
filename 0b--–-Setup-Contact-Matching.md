@@ -2,6 +2,7 @@ When a Summit Events Registration record is created several fields about the per
 * If the Contact Matching Rule finds a Contact record that matches the rule logic, it matches this Contact with the Summit Events Registration record.
 * If the Contact Matching Rule does not find a Contact record that matches the rule logic, it will create a new Contact record and match this newly created Contact with the Summit Events Registration record.
 
+# Matching Rules
 There are three different Contact Matching Rules available in Summit Events:
 
 Summit Matching Rule 1:
@@ -17,6 +18,7 @@ When a new Contact is created by the Contact Matching Rule the following fields 
 
 ![Hardcoded values mapped from Summit Events Registration to Contact](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Contact%20Matching%20Rule%20hardcoded%20fields.png)
 
+# Adding Additional Field Values When Matching Rules Create New Contacts
 If you want additional field values to be added to the Contact record you can use the "Custom Metadata Contact Matching Method" on Summit Events to do this.  Custom Metadata Types is the Salesforce tool that allows an admin to create field mappings that are read by the code in the managed package - for details take a look at [More Info On Custom Metadata Types](https://help.salesforce.com/articleView?id=custommetadatatypes_about.htm&type=5)
 
 To setup your custom field mappings: 
