@@ -14,6 +14,14 @@ Summit Matching Rule 2:
 Salesforce Duplicate Rule:
 * Custom Matching Rule that allows organizations to create their own matching logic using a [Salesforce Duplicate Rule and Matching Rule](https://help.salesforce.com/articleView?id=duplicate_rules_map_of_reference.htm&type=5)
 
+Note that the "Contact Creation" value on Summit Events determine how these Matching Rules will create Contacts for your event registrants. Here are the three options available:
+
+* Full matching contact creation with duplicate management
+* Hard matching contact creation and with no duplicate management
+* No matching or contact creation
+
+# Field Values Automatically Added to Contacts When Matching Rules Create New Contacts
+
 When a new Contact is created by the Contact Matching Rule the following fields from the Summit Events Registration record are automatically added to the Contact record:
 
 ![Hardcoded values mapped from Summit Events Registration to Contact](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Contact%20Matching%20Rule%20hardcoded%20fields%20v2.png)
@@ -28,6 +36,7 @@ To setup your custom field mappings:
      + Click on the "Custom Metadata Types" link and find the "Summit Events Contact Matching Mapping" section 
      + Click on "Manage Records" link before this section (_don't_ click on the Summit Events Contact Matching Mapping" link)
 3) Create a Custom Metadata record for each field value you want to be added to the Contact record.  Note that you have the option to either map values from the Summit Events Registration record or add hardcoded values that will be added to the Contact record.
+      + If you are mapping field values from Summit Events Registration make sure you use the field API name, not the field label.
 
 Here is an example of what the Custom Metadata records look like:
 
