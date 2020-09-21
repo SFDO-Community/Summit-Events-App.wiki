@@ -11,7 +11,7 @@ There are three different Contact Matching Rules available in Summit Events:
 2) Summit Matching Rule 2:
 * Matching Rule logic - Last Name/Previous last name, Class year, First name, Phone => Last Name, Class Year, First 3 characters of First name
 
-_Note that the "Contact Creation" value on Summit Events determine how the Summit Matching Rule 1 and Summit Matching Rule 2 will create Contacts for your event registrants. Here are the three options available:_
+_Note that the "Contact Creation" value on the Summit Events record determines how the Summit Matching Rule 1 and Summit Matching Rule 2 will create Contacts for your event registrants. Here are the three options available:_
 
 * _Full matching contact creation with duplicate management_
 * _Hard matching contact creation and with no duplicate management_
@@ -20,11 +20,11 @@ _Note that the "Contact Creation" value on Summit Events determine how the Summi
 3) Salesforce Duplicate Rule:
 * Custom Matching Rule that allows organizations to create their own matching logic using a [Salesforce Duplicate Rule and Matching Rule](https://help.salesforce.com/articleView?id=duplicate_rules_map_of_reference.htm&type=5)
 
+_Note that any fields mapped using Custom Metadata (as detailed in the "Adding Additional Field Values When Matching Rules Create New Contacts" section below) are available to be included in your Salesforce Duplicate Rule._
+
 _Note that when using a Salesforce Duplicate Rule it is important that you set the "Record-Level Security" field value to "Bypass sharing rules" so the guest user profile used for registration can see the Contacts in the org, and also that the "Alert" checkboxes are unchecked so the registrant does not receive alert messages:_
   
 ![Duplicate Rule Settings](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Duplicate%20Rule%20settings%20screenshot%20for%20Summit%20Events%20matching.png)
-
-
 
 # Field Values Automatically Added to Contacts When Matching Rules Create New Contacts
 
