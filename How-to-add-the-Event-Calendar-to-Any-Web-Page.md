@@ -59,4 +59,4 @@ Optional Settings:
 4) Save and publish your web page after completing the steps listed above, and view to verify the page is now displaying your Summit Events calendar and any events you have created in Summit Events.
 
 --------------------
-Summit Events uses the "Full Calendar" tool (https://fullcalendar.io/), the most popular full-sized JavaScript Calendar, to display event feeds on web pages.  Full Calendar is open-source and developer friendly, which provides organizations the ability to customize the view of event calendars and filtering events that display on the calendar. 
+Summit Events uses the "Full Calendar" tool (https://fullcalendar.io/), the most popular full-sized JavaScript Calendar, to display event feeds on web pages.  Full Calendar is open-source and developer friendly, which provides organizations the ability to customize how their events are viewed - the view of event calendars, filtering events that display on the calendar, even viewing events in formats other than a calendar! (see the "event cards" example at https://business.stthomas.edu/)
