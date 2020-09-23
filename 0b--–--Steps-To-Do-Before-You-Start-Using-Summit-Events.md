@@ -41,14 +41,16 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 
 3. Other Customizations You Can Make:
 
-* If you are seeing fields that you will not use you can customize the page layouts so you don't see them
+* We include all fields for an object on the page layout so you know everything that is included.  You likely will not use all of these fields, so you should customize the page layouts so your users only see the fields you will be using.
 
  [How to create and edit page layouts](https://help.salesforce.com/articleView?id=customize_layoutcreate.htm&type=5)
+
+* Add the Summit Events Registrant" related list to the Contact page layout so your users can easily see the events that your contacts have registered for.
 
 * Configure the fields that display in the "Default" Search Layouts for [each of the Summit Events objects](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/ERD) by following these instructions on [How to configure Search Layouts](https://help.salesforce.com/articleView?id=search_results_setup_lex.htm&type=5). Configuring the default search layouts also helps you see more details on records in the 'Recently Viewed' list view for each object.
 
 * If you need to change the display name of a field to better match your your organization works you can do that by following these instructions [How to change field label for managed package fields](https://www.greytrix.com/blogs/salesforce/2017/10/06/how-to-rename-the-field-label-in-salesforce-for-managed-package/)
-  + Example:  The "Ask Applicant Type" field on Summmit Events object could be renamed to "Ask Registrant Type" and the "Applicant Type" field on the Summit Events Registration object could be renamed to the "Registrant Type" field if your organization doesn't have applications but you want to use this field to categorize people registering for events.
+  + Example:  The "Ask Applicant Type" field on Summit Events object could be renamed to "Ask Registrant Type" and the "Applicant Type" field on the Summit Events Registration object could be renamed to the "Registrant Type" field if your organization doesn't have applications but you want to use this field to categorize people registering for events.
 
 * Add Record Types and custom page layouts on objects such as "Summit Events Host" and Summit Events to provide custom page layouts and picklist values to users based on their departments or roles in the organization
   + Example - add custom Record Types of "Admissions" and "Advancement" on the Summit Events object so each area sees fields and picklist values that are relevant to their department instead of showing them all fields and field values.
