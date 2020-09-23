@@ -1,4 +1,4 @@
-Create a site subdomain
+### Create a site subdomain
 If your org does not already have a site to display public visual force pages you will need to set one up. You may use an existing site if one has been set up previously.
 
 In Setup go to User Interface -> Sites and Domains -> Sites
@@ -20,6 +20,7 @@ Right click on the site URL and copy the URL to your clipboard. You will need it
 Set Custom Settings
 Since each installation can have a different site URL we need to define that URL for the event application to use as it's root web presence. This is used for feed URLs for external sites to access and a host of other things.
 
+### Edit Custom Settings
 In Setup go to User Custom Code -> Custom Settings
 
 Click on the "Manage" link for the custom setting "Summit Events Settings"
@@ -32,8 +33,8 @@ Click "Save"
 
 Once you hit "Save" the "New" button will be replaced with "Edit." This is what you will need to hit to make future adjustments to this setting.
 
-Set Sharing Rules
-Salesforce winter '20 and Spring '20 releases will begin to severely limit Guest User access to objects. Sharing rules will limit the Guest User to insert access only by default. The Summit Events application requires that the Guest user be able to read, and upsert to it's custom objects. In order to align this application with the new security rules we need to set a sharing rule to allow the application to read it's objects. Code has also been adjust to allow for the required upserts. The following instructions will help you set up the required sharing rules. Unfortunately, we are not able to automate these steps yet due to limitations in SFDX.
+### Set Sharing Rules
+Salesforce Winter '20 and Spring '20 releases severely limited Guest User access to objects. The Summit Events application requires that the Guest user be able to read, and upsert to it's custom objects. In order to align this application with the new security rules we need to set a sharing rule to allow the application to read it's objects. Code has also been adjust to allow for the required upserts. The following instructions will help you set up the required sharing rules. Unfortunately, we are not able to automate these steps yet due to limitations in SFDX.
 
 Set Sharing Object Access
 Type "Sharing" in the quick-find box in Setup and click on "Sharing Settings".
@@ -58,7 +59,7 @@ Set Access Level to "Read Only"
 
 Click "Save"
 
-Apply Permission Sets
+### Apply Permission Sets
 There are two permission sets tracked in this application. These permission sets can be applied
 
 Summit Events Admin: Apply to admin users that need to create and maintain events.
@@ -78,4 +79,4 @@ On the user list find your guest user and click on the name of that user.
 
 Go to Permission Set Assignment and assign "Summit Events Registrant" permission set.
 
-At this point you should have a functioning Summit Events Package. You only need to set up some events and instances (see other Wiki pages).
+At this point you should have a functioning Summit Events Package.
