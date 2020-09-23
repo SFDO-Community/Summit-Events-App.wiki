@@ -54,7 +54,7 @@ Once Summit Events is installed many organizations want to display their event c
 
 Options:
 * You can now hide the Calendar until the Audience value is selected - change the "hideCalendarUntilAudience" value to True on line 120 of the code
-*) You can now hide the 'Instance Title' field from displaying for events on the calendar. Change the "hideInstanceTitle" value to True on line 121 of the code.          
+* You can now hide the 'Instance Title' field from displaying for events on the calendar. Change the "hideInstanceTitle" value to True on line 121 of the code.          
           
 4) Save and publish your web page after completing the steps listed above, and view to verify the page is now displaying your Summit Events calendar and any events you have created in Summit Events.
 
