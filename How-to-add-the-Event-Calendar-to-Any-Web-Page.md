@@ -52,7 +52,7 @@ Once Summit Events is installed many organizations want to display their event c
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%204-%20Line%20117%20Feed%20URL%20replace.png)
 
-Options:
+Optional Settings:
 * You can now hide the Calendar until the Audience value is selected - change the "hideCalendarUntilAudience" value to True on line 120 of the code
 * You can now hide the 'Instance Title' field from displaying for events on the calendar. Change the "hideInstanceTitle" value to True on line 121 of the code.          
           
