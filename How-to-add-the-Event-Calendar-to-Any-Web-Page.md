@@ -51,7 +51,10 @@ Once Summit Events is installed many organizations want to display their event c
  + Make sure you place the Feed URL between the single quotes and remove the brackets.
 
 ![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%204-%20Line%20117%20Feed%20URL%20replace.png)
-          
+
+Options:
+* You can now hide the Calendar until the Audience value is selected - change the "hideCalendarUntilAudience" value to True on line 120 of the code
+*) You can now hide the 'Instance Title' field from displaying for events on the calendar. Change the "hideInstanceTitle" value to True on line 121 of the code.          
           
 4) Save and publish your web page after completing the steps listed above, and view to verify the page is now displaying your Summit Events calendar and any events you have created in Summit Events.
 
