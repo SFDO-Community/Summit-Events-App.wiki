@@ -59,6 +59,8 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 
 [How to create Record Types](https://trailhead.salesforce.com/en/content/learn/projects/customize-a-salesforce-object/create-record-types)
 
+* Add the Summit Events calendar to your website using these instructions [Add Event Calendar to Your Web Page](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/How-to-add-the-Event-Calendar-to-Any-Web-Page)
+
 __Future__
 
 * Add your custom parking pass for use with the "UG Parking Pass Link" on the the Summit Events Registration object 
