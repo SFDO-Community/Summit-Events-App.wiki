@@ -1,82 +1,85 @@
-### Create a site subdomain
+## Create a site subdomain
 If your org does not already have a site to display public visual force pages you will need to set one up. You may use an existing site if one has been set up previously.
 
-In Setup go to User Interface -> Sites and Domains -> Sites
-Select a subdomain that is available.
-Click "Register My Salesforce Site Domain"
+1. In Setup go to User Interface -> Sites and Domains -> Sites
+2. Select a subdomain that is available.
+3. Click "Register My Salesforce Site Domain"
+
 Once your domain has been registered continue:
 
-Click the "New" button next to the site header
-Select "Guest" as the "Type of New Site"
-Enter the following data in the form (label, name, and homepage can be adjust to what makes sense for your site)
-Site Label: Summit Events
-Site Name: Summit_Events
-Active Site Home Page:
-Select the magnifying glass look-up icon and in the dialog select SummitEvents
-Leave all other settings at their defaults
-Click "Save"
-Click the "Activate" link under Action next to the site you just created
-Right click on the site URL and copy the URL to your clipboard. You will need it in the next stage of installation.
-Set Custom Settings
+1. Click the "New" button next to the site header
+2. Select "Guest" as the "Type of New Site"
+3. Enter the following data in the form (label, name, and homepage can be adjust to what makes sense for your site)
+    * Site Label: Summit Events
+    * Site Name: Summit_Events
+    * Active Site Home Page:
+             * Select the magnifying glass look-up icon and in the dialog select "SummitEvents"
+    * Leave all other settings at their defaults
+4. Click "Save"
+5. Click the "Activate" link under Action next to the site you just created
+6. Right click on the site URL and copy the URL to your clipboard. You will need it in the next stage of installation.
+
+## Set Custom Settings
 Since each installation can have a different site URL we need to define that URL for the event application to use as it's root web presence. This is used for feed URLs for external sites to access and a host of other things.
 
-### Edit Custom Settings
-In Setup go to User Custom Code -> Custom Settings
+1. In Setup go to User Custom Code -> Custom Settings
 
-Click on the "Manage" link for the custom setting "Summit Events Settings"
+2. Click on the "Manage" link for the custom setting "Summit Events Settings"
 
-Click "New" button just before the "Default Organization Level Value." There are two "New" buttons on the page. You will know you are on the wrong one if you are asked to assign a user or a profile. You should only need to enter the URL in the follow step.
+3. Click "New" button just before the "Default Organization Level Value." There are two "New" buttons on the page. You will know you are on the wrong one if you are asked to assign a user or a profile. You should only need to enter the URL in the follow step.
 
-From step 7 in the "Create a site record" use the URL you copied there and enter it into the Community Based URL field.
+4. From step 6 in the "Create a site record" section use the URL you copied there and enter it into the Community Based URL field.
 
-Click "Save"
+5. Click "Save"
 
 Once you hit "Save" the "New" button will be replaced with "Edit." This is what you will need to hit to make future adjustments to this setting.
 
-### Set Sharing Rules
+## Set Sharing Rules
 Salesforce Winter '20 and Spring '20 releases severely limited Guest User access to objects. The Summit Events application requires that the Guest user be able to read, and upsert to it's custom objects. In order to align this application with the new security rules we need to set a sharing rule to allow the application to read it's objects. Code has also been adjust to allow for the required upserts. The following instructions will help you set up the required sharing rules. Unfortunately, we are not able to automate these steps yet due to limitations in SFDX.
 
-Set Sharing Object Access
-Type "Sharing" in the quick-find box in Setup and click on "Sharing Settings".
+### Set Sharing Object Access
 
-Click "Edit" to expose sharing option settings for editing
+1.  Type "Sharing" in the quick-find box in Setup and click on "Sharing Settings".
 
-In the "Manage sharing settings for:" picklist choose "Summit Events"
+2.  Click "Edit" to expose sharing option settings for editing
 
-Make sure the Summit Events object is "Public Read/Write" in the "Organization-Wide Defaults". Edit if needed.
+3.  In the "Manage sharing settings for:" picklist choose "Summit Events"
 
-Under the "Sharing Rules" header click the "New" button in the "Summit Events Sharing Rules" section.
+4.  Make sure the Summit Events object is "Public Read/Write" in the "Organization-Wide Defaults". Edit if needed.
 
-Label your rule "Guest User Read Access" with rule name "Guest_User_Read_Access"
+5.  Under the "Sharing Rules" header click the "New" button in the "Summit Events Sharing Rules" section.
 
-Set the radio button for "Rule Type" to "Guest user access, based on criteria"
+6.  Label your rule "Guest User Read Access" with rule name "Guest_User_Read_Access"
 
-Set "Criteria" to Field = Event Name, Operator = "not equal to", Value = null (type the word 'null' for the value)
+7.  Set the radio button for "Rule Type" to "Guest user access, based on criteria"
 
-Share with can only be set to "Summit Events Site Guest User"
+8.  Set "Criteria" to Field = Event Name, Operator = "not equal to", Value = null (type the word 'null' for the value)
 
-Set Access Level to "Read Only"
+9.  Share with can only be set to "Summit Events Site Guest User"
 
-Click "Save"
+10. Set Access Level to "Read Only"
+
+11. Click "Save"
 
 ### Apply Permission Sets
 There are two permission sets tracked in this application. These permission sets can be applied
 
-Summit Events Admin: Apply to admin users that need to create and maintain events.
+**Summit Events Admin:** Apply to admin users that need to create and maintain events.
 
-Summit Events Registrant: Needs to be applied to the Guest User of your site for public access to registration forms.
+**Summit Events Registrant:** Needs to be applied to the Guest User of your site for public access to registration forms.
 
-Apply Summit Events Registrant permission set to the Guest User of your site
-Go to Sites in Setup
+#### Apply Summit Events Registrant permission set to the Guest User of your site
 
-Click on the "Site Label" of the site that you Summit Events to be active in.
+1. Go to Sites in Setup
 
-Click on the "Public Access Settings" button at the top of the site definition page.
+2. Click on the "Site Label" of the site that you Summit Events to be active in.
 
-On the site details page click on the "Assigned Users" button.
+3. Click on the "Public Access Settings" button at the top of the site definition page.
 
-On the user list find your guest user and click on the name of that user.
+4. On the site details page click on the "Assigned Users" button.
 
-Go to Permission Set Assignment and assign "Summit Events Registrant" permission set.
+5. On the user list find your guest user and click on the name of that user.
 
-At this point you should have a functioning Summit Events Package.
+6. Go to Permission Set Assignment and assign "Summit Events Registrant" permission set.
+
+Congrats! At this point you should have a functioning Summit Events Package.
