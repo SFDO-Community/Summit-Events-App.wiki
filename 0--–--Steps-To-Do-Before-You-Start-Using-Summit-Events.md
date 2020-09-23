@@ -61,6 +61,8 @@ Here are the picklist fields that need to be reviewed and personalized for your 
 
 * Add the Summit Events calendar to your website using these instructions [Add Event Calendar to Your Web Page](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/How-to-add-the-Event-Calendar-to-Any-Web-Page)
 
+* If you want event Registrants to match with Contacts in Salesforce please use these instructions to setup this functionality [Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0b--%E2%80%93-Setup-Contact-Matching)
+
 __Future__
 
 * Add your custom parking pass for use with the "UG Parking Pass Link" on the the Summit Events Registration object 
