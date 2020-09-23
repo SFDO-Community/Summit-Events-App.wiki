@@ -68,7 +68,7 @@ Summit Events Registrant: Needs to be applied to the Guest User of your site for
 Apply Summit Events Registrant permission set to the Guest User of your site
 Go to Sites in Setup
 
-Click on the name of the site that you Summit Events to be active in.
+Click on the "Site Label" of the site that you Summit Events to be active in.
 
 Click on the "Public Access Settings" button at the top of the site definition page.
 
