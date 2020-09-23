@@ -54,3 +54,6 @@ Once Summit Events is installed many organizations want to display their event c
           
           
 4) Save and publish your web page after completing the steps listed above, and view to verify the page is now displaying your Summit Events calendar and any events you have created in Summit Events.
+
+--------------------
+Summit Events uses the "Full Calendar" tool (https://fullcalendar.io/) which is the most popular full-sized JavaScript Calendar.  Full Calendar is open-source and developer friendly, which provides organizations the ability to customize the view of event calendars and filtering events that display on the calendar. 
