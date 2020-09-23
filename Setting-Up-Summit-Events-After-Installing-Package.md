@@ -15,7 +15,7 @@ Active Site Home Page:
 Select the magnifying glass look-up icon and in the dialog select SummitEvents
 Leave all other settings at their defaults
 Click "Save"
-Click the "Active" link under Action next to the site you just created
+Click the "Activate" link under Action next to the site you just created
 Right click on the site URL and copy the URL to your clipboard. You will need it in the next stage of installation.
 Set Custom Settings
 Since each installation can have a different site URL we need to define that URL for the event application to use as it's root web presence. This is used for feed URLs for external sites to access and a host of other things.
@@ -50,7 +50,7 @@ Label your rule "Guest User Read Access" with rule name "Guest_User_Read_Access"
 
 Set the radio button for "Rule Type" to "Guest user access, based on criteria"
 
-Set "Criteria" to Field => Event Name, Operator => "not equal to", Value => null (type the world null for the value)
+Set "Criteria" to Field = Event Name, Operator = "not equal to", Value = null (type the word 'null' for the value)
 
 Share with can only be set to "Summit Events Site Guest User"
 
@@ -65,7 +65,7 @@ Summit Events Admin: Apply to admin users that need to create and maintain event
 
 Summit Events Registrant: Needs to be applied to the Guest User of your site for public access to registration forms.
 
-Apply Summit Events Registrant premission set to the Guest User of your site
+Apply Summit Events Registrant permission set to the Guest User of your site
 Go to Sites in Setup
 
 Click on the name of the site that you Summit Events to be active in.
