@@ -4,7 +4,7 @@ The Summit Events App is a sustainable open source community events app that ser
 
 ## Project information
 
-* [V2MOM statement](https://github.com/tcdahlberg/Summit-Events-App/wiki/V2MOM) (Vision, Values, Methods, Obstacles, Measures)
+* [V2MOM: Vision, Values, Methods, Obstacles, and Measures](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/V2MOM)
 * [Project Roadmap](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Road-Map)
 * [Recorded Demo - March 2020](https://stthomas.zoom.us/rec/play/7JQpceuoqj03GYGT5gSDUfMoW43rJq-s13JL-aENxBqwUXVRNgKkZLURZ7eMpSdBz3AK4f8bDToecuUf?startTime=1585079741000&_x_zm_rtaid=SgeYI3aNSYiMtMXEBn0KIQ.1585950513439.27f6ac6e8370c20412dce88e54fdb019&_x_zm_rhtaid=158)
 
