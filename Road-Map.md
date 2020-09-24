@@ -30,14 +30,16 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * Highlighted some needs for development as it pertains to the package
 * Highlighted the needs for documentation
 * Improved the documentation for install
-* Started Coding the Enhanced Email functionality
+* Started Coding the Enhanced Email functionality - Proof of Concepts with LWC and Triggers
 * More thorough stories on Use Cases and User Stories
 * Email Reminders without Pardot/Marketing Cloud (or other third party applications)
+* Built 3 of 16 reports that are common use cases for reporting
 
 #### Future Contributions (AKA what were you unable to finish at the Sprint)
 * Package Upgrade process documentation
 * Complete the enhanced Email process
 * Enhance the User Stories and Wiki docs
+* Build the other 13 reports
 
 #### Team Needs:
 * need-developer
