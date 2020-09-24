@@ -1,7 +1,53 @@
 Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints.
 
 
-## Sprint Two - September 2020
+## Sprint Two - September Virtual 2020
+
+### Project Team
+Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
+* Team Leader(s): Ryan Blake, Thad Dahlberg, Jim Hubert
+* GitHub Scribe(s): Ryan Blake, Jim Hubert
+* List of all Contributors: Jim Hubert, Brandelle Unkrich, Mike Walter, Gayle Grant, Ryan Blake, Candice Washington, Bryn Scott, Reed Marquand, Tasha Rucker, Donna Whitig, Heath Parks, Olena Elsea, Kathy Lueckeman, Jace Bryan, Dar Veverka, Thaddaeus Dahlberg, Daniel Fuller, Jeff Hilyard, Farrah Friedrich
+
+
+### [Project Resources]()
+* [September Jamboard](https://jamboard.google.com/d/1MThispD3DaX9_J-o0qzNdtUlPAC4Q-P57wNqMI8UDD0/viewer?f=4)
+* [September Sprint Quip Doc](https://stthomas.quip.com/jC4wAmKLXEOi/September-Sprint)
+* [Google Docs](https://drive.google.com/drive/folders/1YD0TGmHotBkJytInJ9YhcCd7pPgRnhxI?usp=sharing)
+* [Issues Jamboard](https://jamboard.google.com/d/1MThispD3DaX9_J-o0qzNdtUlPAC4Q-P57wNqMI8UDD0/viewer?f=6)
+
+
+### Project Goals
+* Get more familiarity with the tool to new user
+* Build some functional, standard reports
+* Enhance the email functionality to leverage native Salesforce templates
+* Capture User Stories and Use cases
+* Enhance the documentation for Install and Setup
+
+
+### Project Team Accomplishments
+* More users got into the tool with Trailhead and the Beta package
+* Highlighted some needs for development as it pertains to the package
+* Highlighted the needs for documentation
+* Improved the documentation for install
+* Started Coding the Enhanced Email functionality
+* More thorough stories on Use Cases and User Stories
+* Email Reminders without Pardot/Marketing Cloud (or other third party applications)
+
+#### Future Contributions (AKA what were you unable to finish at the Sprint)
+* Package Upgrade process documentation
+* Complete the enhanced Email process
+* Enhance the User Stories and Wiki docs
+
+#### Team Needs:
+* need-developer
+* need-doc-writer
+* need-qa-tester
+* need-general-volunteers
+
+
+
+### Prior to September Sprint 2020
 September 23rd - Thursday, September 24th
 
 Convert legacy documentation into Markdown [Done]
