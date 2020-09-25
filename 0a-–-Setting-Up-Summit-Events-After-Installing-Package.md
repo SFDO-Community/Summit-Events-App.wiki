@@ -1,41 +1,47 @@
 ## Create a site subdomain
 If your org does not already have a Salesforce “Site,” which is used to display public visual force pages, you will need to set up one. If your org has one set up, you may use the existing Site.
 
-# In Setup, go to User Interface -> Sites and Domains -> Sites.
-# Determine the name you want to use for the Site (it will be in the form of [site.force.com]) and click the “Check Availability” button to see whether or not it is available. Note: Each Site must be unique.
-# Click on the "Register My Salesforce Site Domain" button.
+1. In Setup, go to User Interface -> Sites and Domains -> Sites.
+2. Determine the name you want to use for the Site (it will be in the form of [site.force.com]) and click the “Check Availability” button to see whether or not it is available. Note: Each Site must be unique.
+3. Click on the "Register My Salesforce Site Domain" button.
 
+[Image Site Setup]
 
 Once your domain has been registered continue:
 
-1. Click the "New" button next to the site header
-2. Enter the following data in the form (label, name, and homepage can be adjust to what makes sense for your site)
+1. Click the "New" button next to the site header.
+2. Enter the following data in the form (label, name, and homepage can be adjust to whatever makes sense for your site):
     * Site Label: Summit Events
     * Site Name: Summit_Events
     * Active Site Home Page:
              * Select the magnifying glass look-up icon and in the dialog select "SummitEvents"
-    * Leave all other settings at their defaults
-3. Click "Save"
-4. Click the "Activate" link under Action next to the site you just created
-5. Right click on the site URL and copy the URL to your clipboard. You will need it in the next stage of installation.
+    * Leave all other settings at their defaults and text areas blank
+3. Click "Save".
+4. Upon save, you will see the Site under the Sites section. Under the Action column, click the "Activate" link (next to the site you just created).
+5. In that same section, right-click on the Site URL link and copy the URL to your clipboard. You will need the Site URL in the next stage of post-installation set-up steps.
+
+[image: Site Configuration]
+[image: Site URL Capture]
+
 
 ## Set Custom Settings
-Since each installation can have a different site URL we need to define that URL for the event application to use as it's root web presence. This is used for feed URLs for external sites to access and a host of other things.
+Since each installation can have a different site URL, we need to define that URL for the event application to use as its root web presence. This is used for feed URLs, allowing external sites to access it, among other things.
 
-1. In Setup go to User Custom Code -> Custom Settings
+1. In Setup go to User Custom Code -> Custom Settings.
+2. Click on the "Manage" link for the custom setting "Summit Events Settings".
+3. Click "New" button just before the "Default Organization Level Value." NOTE: There are two "New" buttons on the page, which can be confusing. You will know you are on the wrong one if you are asked to assign a user or a profile. You will know you are on the right one if you only need to enter the URL in the following step.
+4. Use the URL you copied from the “Create a site record” section (step 5 above) and enter it into the Community Base URL field.
+5. Click the "Save" button.
 
-2. Click on the "Manage" link for the custom setting "Summit Events Settings"
+Once you hit "Save" the "New" button will be replaced with "Edit." (You will need to click the Edit button to make future adjustments to this setting.)
 
-3. Click "New" button just before the "Default Organization Level Value." There are two "New" buttons on the page. You will know you are on the wrong one if you are asked to assign a user or a profile. You should only need to enter the URL in the follow step.
+[image: Custom Settings 1]
+[image: Custom Settings 2]
+[image: Custom Settings 3]
 
-4. From step 5 in the "Create a site record" section use the URL you copied there and enter it into the Community Based URL field.
-
-5. Click "Save"
-
-Once you hit "Save" the "New" button will be replaced with "Edit." This is what you will need to hit to make future adjustments to this setting.
 
 ## Set Sharing Rules
-Salesforce Winter '20 and Spring '20 releases severely limited Guest User access to objects. The Summit Events application requires that the Guest user be able to read, and upsert to it's custom objects. In order to align this application with the new security rules we need to set a sharing rule to allow the application to read it's objects. Code has also been adjust to allow for the required upserts. The following instructions will help you set up the required sharing rules. Unfortunately, we are not able to automate these steps yet due to limitations in SFDX.
+Salesforce Winter '20 and Spring '20 releases severely limited Guest User access to objects to ensure security. The Summit Events application requires the Guest User profile used by the event registrant to be able to read and upsert to the solution’s custom objects. To comply with these new security requirements, we need to create a sharing rule. Code has also been adjusted to allow for the required upserts. The following instructions will help you set up the required sharing rule. Unfortunately, we are not able to automate these steps yet due to limitations in SFDX.
 
 ### Set Sharing Object Access
 
