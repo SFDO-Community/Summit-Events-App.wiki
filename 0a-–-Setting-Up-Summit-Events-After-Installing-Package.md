@@ -72,9 +72,9 @@ Salesforce Winter '20 and Spring '20 releases severely limited Guest User access
 8. In the "Step 2: Select your rule type" section, select the "Guest user access, based on criteria" radio button.
 
 9. In the "Step 3: Select which records to be shared" section, set the following:
-* "Criteria" to Field = Event Name
-* Operator = "not equal to"
-* Value = null (type the word 'null' for the value).
+** "Criteria" to Field = Event Name
+** Operator = "not equal to"
+** Value = null (type the word 'null' for the value).
 
 10. In the "Step 4: Select the users to share with" section, click the Share With drop-down arrow and select "Summit Events Site Guest User" (the only option).
 
