@@ -1,9 +1,10 @@
 ## Create a site subdomain
-If your org does not already have a site to display public visual force pages you will need to set one up. You may use an existing site if one has been set up previously.
+If your org does not already have a Salesforce “Site,” which is used to display public visual force pages, you will need to set up one. If your org has one set up, you may use the existing Site.
 
-1. In Setup go to User Interface -> Sites and Domains -> Sites
-2. Select a subdomain that is available.
-3. Click "Register My Salesforce Site Domain"
+# In Setup, go to User Interface -> Sites and Domains -> Sites.
+# Determine the name you want to use for the Site (it will be in the form of [site.force.com]) and click the “Check Availability” button to see whether or not it is available. Note: Each Site must be unique.
+# Click on the "Register My Salesforce Site Domain" button.
+
 
 Once your domain has been registered continue:
 
