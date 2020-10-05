@@ -17,7 +17,7 @@ Once your domain has been registered continue:
     * Site Label: Summit Events
     * Site Name: Summit_Events
     * Active Site Home Page:
-             * Select the magnifying glass look-up icon and in the dialog select "SummitEvents"
+        * Select the magnifying glass look-up icon and in the dialog select "SummitEvents"
     * Leave all other settings at their defaults and text areas blank
 
 3. Click "Save".
