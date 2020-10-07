@@ -1,10 +1,1 @@
-<div id='seaNav'>
-    <strong>Summit Events App</strong>
-    <ul>
-        <li>
-            <a href='https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki'>
-                Home
-           </a>
-        </li>
-    </ul>
-</div>
+![Summit Events App - Open Source Commons](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20App%20Badge%20fv.png =100px)
