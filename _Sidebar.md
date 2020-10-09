@@ -1,5 +1,7 @@
 <img src='https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20App%20Badge%20fv.png' width="250px"/>
 
+[Go to Wiki Home Page](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki)
+
 ### Project Documentation (Start here!)
 1. [Setting Up Summit Events After Installing Package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0a-%E2%80%93-Setting-Up-Summit-Events-After-Installing-Package)
 1. [Steps To Do Before You Start Using Summit Events](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0b--%E2%80%93--Steps-To-Do-Before-You-Start-Using-Summit-Events)
