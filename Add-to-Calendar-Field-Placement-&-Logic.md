@@ -26,4 +26,9 @@ Calendar Body | - | - | Follows the same fields and logic for Subject and Locati
 " | Summit Event | Event Description | If "Instance Short Description" has a value, use "Instance Short Description", otherwise use Event Description from Summit Event object
 " | Summit Event Instance | Instance Short Description	
 
+## Calendar Example with Field Placement
+For additional context, below is an Outlook Calendar image showing where the fields will be placed, based on the above logic.
+
+The field in brackets indicate that they will appear "instead of", according to the field placement logic.
+
 [image of calendar]
