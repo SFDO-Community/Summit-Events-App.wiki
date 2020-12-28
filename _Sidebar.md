@@ -32,3 +32,4 @@
 * [Meet the Project Team!](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Project-Team)
 * [Work done at past Sprints!](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki#working-together)
 * [How to add the Event Calendar to Any Web Page](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/How-to-add-the-Event-Calendar-to-Any-Web-Page)
+* [Add to Calendar Functionality](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Add-to-Calendar-Functionality)
