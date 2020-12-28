@@ -1,5 +1,5 @@
 
-## What to expect with the "Add to Calendar" functionality
+## Fields Utilized & Logic for the "Add to Calendar" functionality
 
 Below are the objects, fields and logic being utilized in the Add to Calendar functionality.  The below captures all of the different options for adding to the calendar and intended for use in a transactional email as the date/time are Instance specific.
 
