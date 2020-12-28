@@ -1,4 +1,9 @@
+
+## What to expect with the "Add to Calendar" functionality
+
 Below are the objects, fields and logic being utilized in the Add to Calendar functionality.  The below captures all of the different options for adding to the calendar and intended for use in a transactional email as the date/time are Instance specific.
+
+
 
 Calendar Location | Salesforce Object | Salesforce Field | Logic
 |--------|------------|-----------------|------------
@@ -21,3 +26,4 @@ Calendar Body | - | - | Follows the same fields and logic for Subject and Locati
 " | Summit Event | Event Description | If "Instance Short Description" has a value, use "Instance Short Description", otherwise use Event Description from Summit Event object
 " | Summit Event Instance | Instance Short Description	
 
+[image of calendar]
