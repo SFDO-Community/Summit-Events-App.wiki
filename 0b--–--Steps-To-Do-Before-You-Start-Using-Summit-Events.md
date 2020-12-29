@@ -1,6 +1,6 @@
 After you install Summit Events in your org there are some setup steps that you need do before you start using it:
 
-1. Make sure you do the steps listed in the [Setting Up Summit Events after installing package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Setting-Up-Summit-Events-After-Installing-Package) instructions.
+1. Make sure you do the steps listed in the [Setting Up Summit Events after installing package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0a-%E2%80%93-Setting-Up-Summit-Events-After-Installing-Package) instructions.
 
 2. Edit and Create Picklist Values
 
