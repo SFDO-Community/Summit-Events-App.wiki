@@ -31,4 +31,4 @@ For additional context, below is an Outlook Calendar image showing where the fie
 
 The field in brackets indicate that they will appear "instead of", according to the field placement logic.
 
-[image of calendar]
+![Calendar image with field location](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Add%20to%20Calendar%20Field%20Location%20image.jpg)
