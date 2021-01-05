@@ -206,10 +206,10 @@ The Summit Event App provides a basic way of splitting registration payments bet
 
 **Event Fee Additional Allocation**: Where internally the dollars should be allocated for reporting purposes (optional)
  
-[INSERT EventSummit-EventFees.PNG]
+[INSERT CreateEventSummit-EventFeesRegView.PNG]
 
 In the examples shown, when the person registers they will see the registration amount as $40.  When the payment record is written to Salesforce, the money is split between the two allocations - $30.00 to the Event Fee and $10 to the Give Away Value.
-[INSERT EventSummit-EventFeesView.PNG]
+[INSERT CreateEventSummit-EventFeesSection.PNG]
 
 ## Event Donation section fields
 With Summit Events, it is possible to also provide registrants with an opportunity to make an optional donation.
@@ -225,8 +225,8 @@ With Summit Events, it is possible to also provide registrants with an opportuni
 **Donation Allocation 1-5**: (optional) The donation allocation fields, if populated, display for the registrant to choose how the donation will be used.
 
 If asking for an optional donation, the donation information appears on the page just after the registration page.  If you have specified Donation Allocation options, those will appear for selection by the registrant allowing them to chose how they would like the donation used.  
-[INSERT EventSummit-DonationSec.PNG]
-[INSERT EventSummit-DonationUserView.PNG]
+[INSERT CreateEventSummit-DonationSec.PNG]
+[INSERT CreateEventSummit-DonationRegView.PNG]
 
 
 ## Event Description section fields
