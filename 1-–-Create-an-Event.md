@@ -1,4 +1,6 @@
-The first step in setting up a brand new event is to create a Summit Event record.  Summit Events are parent records to Summit Event Instance records.  You cannot have a summit event instance without it being tied to a parent summit event record.  Summit event instance records inherit much of the information from the parent Summit Event record.  There is an Overrides section on the event instance which will allow for overriding some of the parent Summit Event record configurations.  Some events, that are one off events held only once, will have one Summit Event record related to one Summit Event Instance record.  Other events, like a monthly webinar series may have one Summit Event record with 12 Summit Event Instance records tied to it, one for each month held.
+The first step in setting up a brand new event is to create a Summit Event record.  Summit Events are parent records to Summit Event Instance records.  You cannot have a summit event instance without it being tied to a parent summit event record.  Summit event instance records inherit much of the information from the parent Summit Event record.  There is an Overrides section on the event instance which will allow for overriding some of the parent Summit Event record configurations.  
+
+Some events, that are one off events held only once, will have one Summit Event record related to one Summit Event Instance record.  Other events, like a monthly webinar series may have one Summit Event record with 12 Summit Event Instance records tied to it, one for each month's webinar.
 
 # How To Create an Event:
 
@@ -190,6 +192,35 @@ _Note 2: As mentioned in the Audience and Location section, the value in the Sch
 **Academic Program List**: List of selected Academic Programs.
 
 **Academic Program List Selected**: List of the Selected Programs. No need to fill in.
+
+## Event Fee section fields
+In the event fees section, you can enter the default fee, if any, that will be used by event instances that reference this event.  This default dollar amount can be overwritten at the event instance level as needed.   Each event instance associated with this event will use the values entered here unless a different fee is entered in the Event Fee Override at the event instance level.
+
+The Summit Event App provides a basic way of splitting registration payments between two different areas.  The Event Fee and Event Fee Additional fields allow for showing one combined event fee amount but internally allocating the amount to two different areas.  For example, it costs $40 to attend the event.  Each person that attends is given a gift bag with a value of $10, you might put $30 in the Event Fee field with a corresponding Event Fee Allocation of Event Registration and $10 in Event Fee Additional with an Event Fee Additional Allocation of Give Away Value.  
+
+**Event Fee**: The amount being charged to attend the event. 
+**Event Fee Allocation**: Where internally the dollars should be allocated for reporting purposes (optional)
+**Event Fee Additional**: An additional amount that can be charged on top of the Event fee that would be allocated differently.  Amount entered here is added to the Event Fee and displayed as one combined number.
+**Event Fee Additional Allocation**: Where internally the dollars should be allocated for reporting purposes (optional)
+ 
+[INSERT EventSummit-EventFees.PNG]
+
+In the examples shown, when the person registers they will see the registration amount as $40.  When the payment record is written to Salesforce, the money is split between the two allocations - $30.00 to the Event Fee and $10 to the Give Away Value.
+[INSERT EventSummit-EventFeesView.PNG]
+
+## Event Donation section fields
+With Summit Events, it is possible to also provide registrants with an opportunity to make an optional donation.
+
+**Display optional donation**: Selecting this box makes the Event Donation section appear during the registration process.
+**Donation suggested amount**: You can specify preset amounts that appear for selection on the donation page.  Enter each donation amount with a hard return in between.  Enter numbers only (no $).
+**Donation Title**: Title that appears at the top of the donation page during the registration process.
+**Donation Description**: Text that appears at the top of the donation page during the registration process.
+**Donation Allocation 1-5**: (optional) The donation allocation fields, if populated, display for the registrant to choose how the donation will be used.
+
+If asking for an optional donation, the donation information appears on the page just after the registration page.  If you have specified Donation Allocation options, those will appear for selection by the registrant allowing them to chose how they would like the donation used.  
+[INSERT EventSummit-DonationSec.PNG]
+[INSERT EventSummit-DonationUserView.PNG]
+
 
 ## Event Description section fields
 
