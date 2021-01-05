@@ -205,12 +205,18 @@ In the event fees section, you can enter the default fee, if any, that will be u
 
 **Event Fee Additional Allocation**: Where internally the dollars should be allocated for reporting purposes (optional)
 
-The Summit Event App provides a basic way of allocating registration fees between two different categories.  For example let's say our event costs $40 to attend and each person that attends is given a gift bag worth a value of $10.   We want $30 of the registration fee to go towards the category called Event Registration and $10 to go towards the category called Give Away Value.  No problem!  We'll enter $30 in the Event Fee field.  In the corresponding Event Fee Allocation field, we'll choose select the value of Event Registration.  This takes care of the Event Fee dollars, now for gift bag.  We'll put  $10 in the Event Fee Additional field and choose Give Away Value in the corresponding Event Fee Additional Allocation field.  
+The Summit Event App provides a basic way of allocating registration fees between two different categories.  For example let's say our event costs $40 to attend and each person that attends is given a gift bag worth a value of $10.   We want $30 of the registration fee to go towards the category called Event Registration and $10 to go towards the category called Give Away Value.  No problem!  We'll enter $30 in the Event Fee field.  In the corresponding Event Fee Allocation field, we'll choose the value Event Registration.  This takes care of the Event Fee dollars, now for gift bag.  We'll put  $10 in the Event Fee Additional field and choose Give Away Value in the corresponding Event Fee Additional Allocation field.  
+
+[INSERT CreateEventSummit-EventFeesSection.PNG]
  
 [INSERT CreateEventSummit-EventFeesRegView.PNG]
 
 In the examples shown, when the person registers they will see the registration amount as $40.  When the registration fee record is written to Salesforce, the money is split between the two allocations - $30.00 to the Event Fee and $10 to the Give Away Value.
-[INSERT CreateEventSummit-EventFeesSection.PNG]
+
+[INSERT CreateEventSummit-EventFeesAllocation.PNG]
+
+
+
 
 ## Event Donation section fields
 With Summit Events, it is possible to provide registrants with an opportunity to make an optional donation.
