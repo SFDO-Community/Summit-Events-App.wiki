@@ -207,18 +207,13 @@ In the event fees section, you can enter the default fee, if any, that will be u
 
 The Summit Event App provides a basic way of allocating registration fees between two different categories.  For example let's say our event costs $40 to attend and each person that attends is given a gift bag worth a value of $10.   We want $30 of the registration fee to go towards the category called Event Registration and $10 to go towards the category called Give Away Value.  No problem!  We'll enter $30 in the Event Fee field.  In the corresponding Event Fee Allocation field, we'll choose the value Event Registration.  This takes care of the Event Fee dollars, now for gift bag.  We'll put  $10 in the Event Fee Additional field and choose Give Away Value in the corresponding Event Fee Additional Allocation field.  
 
-[INSERT CreateEventSummit-EventFeesSection.PNG]
- 
-[INSERT CreateEventSummit-EventFeesRegView.PNG]
+![Event Fees Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesSection.PNG?raw=true)
+
+![Event Fees Registrant View Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesRegView.PNG?raw=true)
 
 In the examples shown, when the person registers they will see the registration amount as $40.  When the registration fee record is written to Salesforce, the money is split between the two allocations - $30.00 to the Event Fee and $10 to the Give Away Value.
 
 ![Event Fees Allocation Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesAllocationPNG.PNG?raw=true)
-
-[INSERT CreateEventSummit-EventFeesAllocation.PNG]
-
-
-
 
 ## Event Donation section fields
 With Summit Events, it is possible to provide registrants with an opportunity to make an optional donation.
@@ -234,8 +229,10 @@ With Summit Events, it is possible to provide registrants with an opportunity to
 **Donation Allocation 1-5**: (optional) The donation allocation fields, if populated, display for the registrant to choose how the donation will be used.
 
 If asking for an optional donation, the donation information appears on the page just after the registration page.  If you have specified Donation Allocation options, those will appear under the donation amount so the registrant can select how they would like the donation to be used.  
-[INSERT CreateEventSummit-DonationSec.PNG]
-[INSERT CreateEventSummit-DonationRegView.PNG]
+
+![Event Donation Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationSec.PNG?raw=true)
+
+![Event Donation Registrant View Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationRegView.PNG?raw=true)
 
 
 ## Event Description section fields
