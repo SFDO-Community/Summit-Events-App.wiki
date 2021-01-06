@@ -213,8 +213,8 @@ The Summit Event App provides a basic way of allocating registration fees betwee
 
 In the examples shown, when the person registers they will see the registration amount as $40.  When the registration fee record is written to Salesforce, the money is split between the two allocations - $30.00 to the Event Fee and $10 to the Give Away Value.
 
+![Event Fees Allocation Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesAllocationPNG.PNG?raw=true)
 
-![Event Fees Allocation Image](images/CreateEventSummit-EventFeesAllocationPNG.PNG)
 [INSERT CreateEventSummit-EventFeesAllocation.PNG]
 
 
