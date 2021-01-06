@@ -8,7 +8,7 @@ Some events, that are one off events held only once, will have one Summit Event 
 
 2.	Click the **New** button on the Summit Event Home page.
 
-![Creating a new Summit Event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.1%20-%20New%20Event.png?raw=true =250x)
+![Creating a new Summit Event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.1%20-%20New%20Event.png?raw=true)
 
 3.	You will need to enter information to set up an event on the Summit Event Edit page. Salesforce organizes the fields into sections. These are the sections on the page (these sections are described in detail below):
     * Information (“Details” in the View mode)
