@@ -220,9 +220,9 @@ With Summit Events, it is possible to provide registrants with an opportunity to
 
 ![Event Donation Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationSec.PNG?raw=true)
 
-**Display optional donation**: Selecting this box makes the Event Donation section appear during the registration process.
+**Display Optional Donation**: Selecting this box makes the Event Donation section appear during the registration process.
 
-**Donation suggested amount**: You can specify preset amounts that appear for selection on the donation page.  Enter each donation amount with a hard return in between.  Enter numbers only (no $).
+**Donation Suggested Amount List**: You can specify preset amounts that appear for selection on the donation page.  Enter each donation amount with a hard return in between.  Enter numbers only (no $).
 
 **Donation Title**: Title that appears at the top of the donation page during the registration process.
 
