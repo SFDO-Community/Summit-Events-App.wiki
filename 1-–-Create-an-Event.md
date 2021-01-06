@@ -218,6 +218,8 @@ In the examples shown, when the person registers they will see the registration 
 ## Event Donation section fields
 With Summit Events, it is possible to provide registrants with an opportunity to make an optional donation.
 
+![Event Donation Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationSec.PNG?raw=true)
+
 **Display optional donation**: Selecting this box makes the Event Donation section appear during the registration process.
 
 **Donation suggested amount**: You can specify preset amounts that appear for selection on the donation page.  Enter each donation amount with a hard return in between.  Enter numbers only (no $).
@@ -229,8 +231,6 @@ With Summit Events, it is possible to provide registrants with an opportunity to
 **Donation Allocation 1-5**: (optional) The donation allocation fields, if populated, display for the registrant to choose how the donation will be used.
 
 If asking for an optional donation, the donation information appears on the page just after the registration page.  If you have specified Donation Allocation options, those will appear under the donation amount so the registrant can select how they would like the donation to be used.  
-
-![Event Donation Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationSec.PNG?raw=true)
 
 ![Event Donation Registrant View Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationRegView.PNG?raw=true)
 
