@@ -339,7 +339,9 @@ If you click Cancel, the new data that you put in will not be saved.
 
 6.	Now you have created an event. That is a parent event that may contain more than one event occurrences. Therefore, you will also need to create event instances (will be explained in the Summit Event Instances object) to allow the user to register. Only creating an event without an event instance will not create a registration page to allow the prospective participants to register. You can also add Event Appointments, Event Emails and Event Hosts to a parent event. Those will be explained in each of the objects respectively.
 
-**Contact Matching Section**: When a Summit Events Registration record is created several fields about the person registering are populated on the Summit Events Registration record, however, these values only exist in the Summit Events Registration object by default.  Optionally, you set up Contact Matching on the Summit Event record to create or match Contact records. For details on setting up Contact Matching see [Setup Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Contact-Matching)
+##  Contact Matching Section
+
+When a Summit Events Registration record is created several fields about the person registering are populated on the Summit Events Registration record, however, these values only exist in the Summit Events Registration object by default.  Optionally, you set up Contact Matching on the Summit Event record to create or match Contact records. For details on setting up Contact Matching see [Setup Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Contact-Matching)
 
 ![Contact Matching Section on the Event form](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/3.1_Contact_Matching_Options.png)
 
