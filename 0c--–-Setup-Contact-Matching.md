@@ -4,10 +4,7 @@ When a Summit Events Registration record is created several fields about the per
 
 # Matching Rules
 
-Contact Matching Rules in Summit Events utilizes native Salesforce Duplicate Rules:
-
-1) Salesforce Duplicate Rule:
-* Custom Matching Rule that allows organizations to create their own matching logic using a [Salesforce Duplicate Rule and Matching Rule](https://help.salesforce.com/articleView?id=duplicate_rules_map_of_reference.htm&type=5)
+Contact Matching Rules in Summit Events utilizes native Salesforce Duplicate Rules and Custom Matching Rules.  This allows an organization to create their own matching logic.  Learn more from Salesforce documentation [Salesforce Duplicate Rule and Matching Rule](https://help.salesforce.com/articleView?id=duplicate_rules_map_of_reference.htm&type=5)
 
 _Note that any fields mapped using Custom Metadata (as detailed in the "Adding Additional Field Values When Matching Rules Create New Contacts" section below) are also available to be included in your Salesforce Duplicate Rule._
 
