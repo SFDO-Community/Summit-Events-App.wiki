@@ -3,21 +3,10 @@ When a Summit Events Registration record is created several fields about the per
 * If the Contact Matching Rule does not find a Contact record that matches the rule logic, it will create a new Contact record and match this newly created Contact with the Summit Events Registration record.
 
 # Matching Rules
-There are three different Contact Matching Rules available in Summit Events:
 
-1) Summit Matching Rule 1:
-* Matching Rule logic - First 3 characters of First Name/Pref first name, Last Name, Birthdate => Last Name, Email
+Contact Matching Rules in Summit Events utilizes native Salesforce Duplicate Rules:
 
-2) Summit Matching Rule 2:
-* Matching Rule logic - Last Name/Previous last name, Class year, First name, Phone => Last Name, Class Year, First 3 characters of First name
-
-_Note that the "Contact Creation" value on the Summit Events record determines how the Summit Matching Rule 1 and Summit Matching Rule 2 will create Contacts for your event registrants. Here are the three options available:_
-
-* _Full matching contact creation with duplicate management_
-* _Hard matching contact creation and with no duplicate management_
-* _No matching or contact creation_
-
-3) Salesforce Duplicate Rule:
+1) Salesforce Duplicate Rule:
 * Custom Matching Rule that allows organizations to create their own matching logic using a [Salesforce Duplicate Rule and Matching Rule](https://help.salesforce.com/articleView?id=duplicate_rules_map_of_reference.htm&type=5)
 
 _Note that any fields mapped using Custom Metadata (as detailed in the "Adding Additional Field Values When Matching Rules Create New Contacts" section below) are also available to be included in your Salesforce Duplicate Rule._
