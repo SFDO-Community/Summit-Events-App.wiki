@@ -52,7 +52,7 @@ The field uses picklist values that have been defined by your Salesforce admin f
 
 **End Date**: The end date of the event. Same as the Start Date, the End Date will NOT be displayed on the event registration page or affects the event registration process. It is an informative field of the event and can be used for reporting.  
 
-**Contact Creation**: For details on how to add Contact Matching to the Events record please see this documentation on how to [Setup Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0b--%E2%80%93-Setup-Contact-Matching)
+**Contact Creation**: For details on how to add Contact Matching to the Events record please see this documentation on how to [Setup Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Contact-Matching)
 
 **Owner**: The Salesforce user who creates the event. Salesforce automatically fills in the value when a user creates an event.
 
