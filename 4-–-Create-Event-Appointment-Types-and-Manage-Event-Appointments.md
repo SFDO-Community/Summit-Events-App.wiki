@@ -1,7 +1,7 @@
 # Create Event Appointment Types and Manage Event Appointments
 You may notice that in the Salesforce event object, there are two objects that are related to event appointment: Summit Event Appointment Types and Summit Event Appointments. What is the difference and which one should I use when I want to add the appointment component to an event? 
 
-As you can see in the diagram of the high-level event objects relationships below, the Event Appointment Types are set up under the parent event. One parent event can have multiple appointment types. When people register for a specific event instance that belongs to a parent event, the registrant can also schedule appointments for all the appointment types that are included in the parent event. Once the appointment is scheduled by the registrant, a specific Event Appointment is generated for the registration.
+As you can see in the [diagram of the high-level event objects relationships](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/ERD), the Event Appointment Types are set up under the parent event. One parent event can have multiple appointment types. When people register for a specific event instance that belongs to a parent event, the registrant can also schedule appointments for all the appointment types that are included in the parent event. Once the appointment is scheduled by the registrant, a specific Event Appointment is generated for the registration.
 
 Event Appointment Types belong to parent events while Event Appointments belong to event registrations. Therefore, although they do not have a direct relationship, an Event Appointment is a registration for an Event Appointment Type. Event Appointment Types can own multiple Event Appointments. 
 
