@@ -32,8 +32,8 @@ Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Da
 * Completed Issues [#272](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/272), [#254](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/254), [#255](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/255), [#204](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/204), 
 * Security Review Update for AppExchange
 * Added additional documentation on how to [collaborate](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contributing-to-Summit-Events)
-* Started coding for Registration labels
 * Started POC for "unlimited additional questions"
+* Documentation on Contact Matching updates!
 
 #### Future Contributions (AKA what were you unable to finish at the Sprint)
 * Complete the enhanced Email process
