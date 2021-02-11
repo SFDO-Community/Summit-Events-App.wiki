@@ -1,1 +1,1 @@
-![Summit Events App ERD](/images/Summit%20Events%20ERD.PNG)
+![Summit Events App ERD](images/Summit Events ERD.PNG)
