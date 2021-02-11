@@ -4,7 +4,7 @@ Metecho is a Heroku app that works with the Summit Events GitHub repository.  It
 * Admin and Developer collaboration on completing and testing project backlog tasks and issues. 
 * Managing all in progress and completed changes, including development and testing efforts, status and notes.
 
-# Instructions for Creating a Summit Events Dev Org  using Metecho
+## Instructions for Creating a Summit Events Dev Org  using Metecho
 Pre-requisites: 
 * [Github Account](https://github.com/) 
 * Contributor access to the [Summit Events App Github Repository](https://github.com/SFDO-Community-Sprints/Summit-Events-App)
