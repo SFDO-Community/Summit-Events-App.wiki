@@ -66,7 +66,7 @@ Note: it will show everyone who is authorized to use Metecho and the names displ
 1. Complete the Submit Task Review fields, then click “Submit Review”.
 > Be clear about what was working and what wasn't.  If they are not related to the updates made, share that and create an issue in Github.
 
-### Reject/Approve Changes
+### Approved/Rejected Changes
 1. If Approved, it will now appear in the Commit History. 
 1. This will create a pull request that Project team will review, and approve the change to move into the master project Git Repository.
 1. If Rejected, it will go back to the Developer with comments and revert back to the "Make changes in Dev Org"
