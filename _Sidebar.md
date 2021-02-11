@@ -14,7 +14,7 @@
 1. [Create an Event Email](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/6-%E2%80%93-Create-an-Event-Email)
 
 ### Community Engagement & Support
-* [Contribute to Summit Events](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-with-Metecho)
+* [Contribute to Summit Events](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contributing-to-Summit-Events)
 * [Visit the Summit Events App in the Power of US Hub!](https://powerofus.force.com/s/group/0F91E000000bo8OSAQ/sprint-project-summit-events-app)
 
 ### Demos/Recordings
