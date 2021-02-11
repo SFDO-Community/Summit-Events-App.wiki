@@ -1,4 +1,4 @@
-<img src='https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20App%20Badge%20fv.png' width="250px"/>
+<img src='images/Summit%20Events%20App%20Badge%20fv.png' width="250px"/>
 
 [Go to Wiki Home Page](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki)
 
