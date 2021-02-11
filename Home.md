@@ -21,7 +21,7 @@ The Summit Events App is a sustainable open source community events app that ser
 
 *Note: In the Salesforce Winter '20 release Guest User access is severely restricted. There are new instructions in the "Scratch Org Installation"
 to address this new security.*
-* [Scratch Org Installation][1]
+* [Scratch Org Installation][1] & [Contributing to the Project](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contributing-to-Summit-Events)
 * [Installing (and Upgrading) in Production, Sandbox, or Dev org][2]
 * [Setting it up in Production, Sandbox, or Dev Orgs][3]
 * [CumulusCI Notes][4]
