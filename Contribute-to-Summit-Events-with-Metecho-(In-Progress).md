@@ -8,4 +8,5 @@ Metecho is a Heroku app that works with the Summit Events GitHub repository.  It
 Pre-requisites: 
 * [Github Account](https://github.com/) 
 * Contributor access to the [Summit Events App Github Repository](https://github.com/SFDO-Community-Sprints/Summit-Events-App)
- Go to GitHub page:  https://github.com/orgs/SFDO-Community-Sprints/teams/community-contributors, then start a discussion here to request access. Someone from the team will set up your access and notify you. 
+* > Go to GitHub page:  https://github.com/orgs/SFDO-Community-Sprints/teams/community-contributors, then start a discussion here to request access. Someone from the team will set up your access and notify you. 
+
