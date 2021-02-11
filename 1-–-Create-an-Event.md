@@ -8,7 +8,7 @@ Some events, that are one off events held only once, will have one Summit Event 
 
 2.	Click the **New** button on the Summit Event Home page.
 
-![Creating a new Summit Event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.1%20-%20New%20Event.png?raw=true)
+![Creating a new Summit Event record](images/1.1%20-%20New%20Event.png?raw=true)
 
 3.	You will need to enter information to set up an event on the Summit Event Edit page. Salesforce organizes the fields into sections. These are the sections on the page (these sections are described in detail below):
     * Information (“Details” in the View mode)
@@ -25,7 +25,7 @@ Some events, that are one off events held only once, will have one Summit Event 
 
 ## Information (Details) section fields
 
-![The Information (Details) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.5%20-%20Information%20details%20section%20of%20Summit%20Events%20page.png?raw=true)
+![The Information (Details) section](images/1.5%20-%20Information%20details%20section%20of%20Summit%20Events%20page.png?raw=true)
 
 **Event Label**: This is a Salesforce standard field. Salesforce uses this field across the system. For example, other event objects (will be explained later) such as Summit Event Instances and Summit Event Registrations use this field as a reference to a parent event. 
 
@@ -39,9 +39,9 @@ The field has the following picklist values:
 
 _Note: You can preview how the event appears on the calendar by clicking the Preview Event Webform button on the View page of the event._
 
-![The "Preview Event Webform" button](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.3%20-%20Preview%20Event%20Webform.png?raw=true)
+![The "Preview Event Webform" button](images/1.3%20-%20Preview%20Event%20Webform.png?raw=true)
 
-![The Previewed Event Calendar](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.4%20-%20Calendar%20view.png?raw=true)
+![The Previewed Event Calendar](images/1.4%20-%20Calendar%20view.png?raw=true)
  
 **Event Name**: The name of the event, the value in this field displays on the event registration page. Note that the  Event Label and Event Name fields can have different values although most users use the same value for these two fields (Event Label is only used internally in Salesforce).  
 
@@ -74,7 +74,7 @@ _Note: You are encouraged to create your own custom templates and add them as op
 
 ## Options section fields
 
-![The Information (Details) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.7%20Options%20section%20of%20Summit%20Events%20page.png?raw=true)
+![The Information (Details) section](images/1.7%20Options%20section%20of%20Summit%20Events%20page.png?raw=true)
  
 **Ask Mailing Address**: Specify whether to ask mailing address on the registration page. The default value is Checked. On the event registration page, the Street, Zip, City, and State are required to submit a registration.
 
@@ -130,7 +130,7 @@ If Ask but do not require or Ask and require is selected, the registrant will ne
 
 ## Audience and Location section fields
 
-![Audience and Location section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.8%20-%20Audience%20and%20Location%20section.png?raw=true)
+![Audience and Location section](images/1.8%20-%20Audience%20and%20Location%20section.png?raw=true)
  
 **Location Type**: Select the campus where the event will be hosted or off campus. The field uses picklist values that have been defined by your Salesforce admin for your org and record type.
 
@@ -166,7 +166,7 @@ _(note on 4/8/20: the Programs field and related functionality is currently be r
 
 _Note: For this section, it is much easier to work on in the View mode rather than the Edit page/mode. The attached screenshot below is a snapshot of the View Mode._
 
-![Programs related to Event section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.9%20-%20Programs%20related%20to%20event%20section.png?raw=true)
+![Programs related to Event section](images/1.9%20-%20Programs%20related%20to%20event%20section.png?raw=true)
 
 **Ask Registration Program of Interest**: Specify whether to ask the registrant the program of interest. It will be displayed under the Additional Information section on the registration page and the registrant will select a program/programs from a dropdown list. 
 The field has the following picklist values:
@@ -205,18 +205,18 @@ In the event fees section, you can enter the default fee, if any, that will be u
 
 The Summit Event App provides a basic way of allocating registration fees between two different categories.  For example let's say our event costs $40 to attend and each person that attends is given a gift bag worth a value of $10.   We want $30 of the registration fee to go towards the category called Event Registration and $10 to go towards the category called Give Away Value.  No problem!  We'll enter $30 in the Event Fee field.  In the corresponding Event Fee Allocation field, we'll choose the value Event Registration.  This takes care of the Event Fee dollars, now for gift bag.  We'll put  $10 in the Event Fee Additional field and choose Give Away Value in the corresponding Event Fee Additional Allocation field.  
 
-![Event Fees Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesSection.PNG?raw=true)
+![Event Fees Section Image](images/CreateEventSummit-EventFeesSection.PNG?raw=true)
 
-![Event Fees Registrant View Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesRegView.PNG?raw=true)
+![Event Fees Registrant View Image](images/CreateEventSummit-EventFeesRegView.PNG?raw=true)
 
 In the examples shown, when the person registers they will see the registration amount as $40.  When the registration fee record is written to Salesforce, the money is split between the two allocations - $30.00 to the Event Fee and $10 to the Give Away Value.
 
-![Event Fees Allocation Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-EventFeesAllocationPNG.PNG?raw=true)
+![Event Fees Allocation Image](images/CreateEventSummit-EventFeesAllocationPNG.PNG?raw=true)
 
 ## Event Donation section fields
 With Summit Events, it is possible to provide registrants with an opportunity to make an optional donation.
 
-![Event Donation Section Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationSec.PNG?raw=true)
+![Event Donation Section Image](images/CreateEventSummit-DonationSec.PNG?raw=true)
 
 **Display Optional Donation**: Selecting this box makes the Event Donation section appear during the registration process.
 
@@ -230,12 +230,12 @@ With Summit Events, it is possible to provide registrants with an opportunity to
 
 If asking for an optional donation, the donation information appears on the page just after the registration page.  If you have specified Donation Allocation options, those will appear under the donation amount so the registrant can select how they would like the donation to be used.  
 
-![Event Donation Registrant View Image](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/CreateEventSummit-DonationRegView.PNG?raw=true)
+![Event Donation Registrant View Image](images/CreateEventSummit-DonationRegView.PNG?raw=true)
 
 
 ## Event Description section fields
 
-![Event Description section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.10%20-%20Event%20Description%20section.png?raw=true)
+![Event Description section](images/1.10%20-%20Event%20Description%20section.png?raw=true)
 
 **Event Description**: The description that will display on the event registration page. You can insert pictures in the description. 
 
@@ -251,7 +251,7 @@ _Note: The deadline of the registration can be set by the field Close Event Days
 
 This section is very useful if you want to ask additional questions on the registration page. The question can be a pick-list or an open-ended question. You can add up to 5 additional questions. 
 
-![Additional Questions (Optional) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.11%20-%20Additional%20Questions%20(optional)%20section.png?raw=true)
+![Additional Questions (Optional) section](images/1.11%20-%20Additional%20Questions%20(optional)%20section.png?raw=true)
  
 **Add Info Question Type**: The type of the additional question. 
 The field has the following picklist values:
@@ -272,7 +272,7 @@ _Note: The additional questions will be displayed under the Additional Informati
 
 ## Appointment Option Page section fields
 
-![Appointment Option Page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.12%20-%20Appointment%20Option%20Page%20section.png?raw=true)
+![Appointment Option Page section](images/1.12%20-%20Appointment%20Option%20Page%20section.png?raw=true)
 
 **Event Appointment Title**: The title (heading) that appears on the appointment (if any) scheduling page. The event appointment will be explained more in the Summit Event Appointments object
 
@@ -280,7 +280,7 @@ _Note: The additional questions will be displayed under the Additional Informati
 
 ## Submit Page section fields
 
-![Submit Page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.17%20-%20Submit%20Page%20section.png?raw=true)
+![Submit Page section](images/1.17%20-%20Submit%20Page%20section.png?raw=true)
 
 **Event Submit Title**: The title (heading) that appears on the registration submit page.
 
@@ -292,7 +292,7 @@ _Note: The registrant will not see the Submit page if the event does not include
 
 The confirmation is usually the final step of the event registration process and the registration confirmation page is the last page that the registrant will see for the whole process.
 
-![Confirmation Page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.13%20-%20Confirmation%20Page%20section.png?raw=true)
+![Confirmation Page section](images/1.13%20-%20Confirmation%20Page%20section.png?raw=true)
 
 **Event Confirmation Title**: The title (heading) that appears on the registration confirmation page. 
 
@@ -300,7 +300,7 @@ The confirmation is usually the final step of the event registration process and
 
 ## Cancel Review page section fields
 
-![Cancel Review page section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.14%20-%20Cancel%20Review%20Page%20section.png?raw=true)
+![Cancel Review page section](images/1.14%20-%20Cancel%20Review%20Page%20section.png?raw=true)
 
 **Event Cancel Review Title**: The title (heading) that appears on the event cancellation review page.
 
@@ -318,7 +318,7 @@ _They are the standard Salesforce fields that require no user input. They will b
 
 ## Analytic Tracking (Advanced users only) section fields
 
-![Analytic Tracking (Advanced users only) section](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.15%20-%20Analytic%20Tracking%20(Advanced%20users%20only)%20section.png?raw=true)
+![Analytic Tracking (Advanced users only) section](images/1.15%20-%20Analytic%20Tracking%20(Advanced%20users%20only)%20section.png?raw=true)
  
 This five fields in this section are for adding an analytic tracking script to the corresponding event pages. They are used for advanced users only.
 
@@ -343,7 +343,7 @@ If you click Cancel, the new data that you put in will not be saved.
 
 When a Summit Events Registration record is created several fields about the person registering are populated on the Summit Events Registration record, however, these values only exist in the Summit Events Registration object by default.  Optionally, you set up Contact Matching on the Summit Event record to create or match Contact records. For details on setting up Contact Matching see [Setup Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Contact-Matching)
 
-![Contact Matching Section on the Event form](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/3.1_Contact_Matching_Options.png)
+![Contact Matching Section on the Event form](images/3.1_Contact_Matching_Options.png)
 
 ## Viewing Related Objects
 
@@ -351,6 +351,6 @@ On the Summit Events view page, you will also find there are sections that allow
 
 * You can view the related information of other objects at the top of the Event page. Just simply move your cursor to the name of the object and the information will be displayed. If you click the object name, it will direct you to the object page.
 
-![Related List Quick Links](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/1.16%20-%20Related%20List%20Links.png?raw=true)
+![Related List Quick Links](images/1.16%20-%20Related%20List%20Links.png?raw=true)
 
 * On the right of the Summit Events view page you will also see components that display Summit Event Instances, Summit Event Appointment Types, Summit Events Registrations and Summit Event Emails.

@@ -8,12 +8,12 @@ Once Summit Events is installed many organizations want to display their event c
  * Click “New”
  * Enter the "Original URL Pattern" value for your domain - for example "https://*.crown.edu"
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20Publish%20on%20website%20screenshot%206%20-%20CORS.png)
+![](images/Summit%20Events%20Publish%20on%20website%20screenshot%206%20-%20CORS.png)
  
 2) Get the "Feed URL" for your Salesforce org. You can get the Feed URL by going to any Summit Events record and looking at the "Event Instance Feed URL" field.
             Select everything before the "?" field (so in the example below the Feed URL is `http://crown.force.com/services/apexrest/summit/summiteventsfeed`)
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20publish%20on%20website%20screenshot%205.png)  
+![](images/Summit%20Events%20publish%20on%20website%20screenshot%205.png)  
 
 3) Send the Feed URL and a link to this instruction page to the person who edits your web pages, as they will need this information to complete their setup steps.
 
@@ -29,19 +29,19 @@ Once Summit Events is installed many organizations want to display their event c
 
  * We recommend this code be added to the [head](https://html.com/tags/head/) of your web page 
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%201%20-%20Lines%2015-29.png)
+![](images/Summit%20Events%20page%20code%20section%201%20-%20Lines%2015-29.png)
 
  b) Lines 42-44 of the code provide the functionality to Select an Audience on the calendar 
 
  * This code can go anyplace on the page after the the section above
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%202%20-%20Lines%2042-44.png)
+![](images/Summit%20Events%20page%20code%20section%202%20-%20Lines%2042-44.png)
 
  c) Lines 50-54 of the code provide a 'hook' for Javascript to build the calendar on your web page
  
  * Place this code where you want the calendar to display on your web page (and after the code section above) 
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%203%20-%20Lines%2050-54.png)
+![](images/Summit%20Events%20page%20code%20section%203%20-%20Lines%2050-54.png)
 
  d) Lines 58-304 of the code provide the styles and Javascript that connect the Summit Events information in your Salesforce org to the calendar
 
@@ -50,7 +50,7 @@ Once Summit Events is installed many organizations want to display their event c
  * Replace the {!feedURL} on line 116 with the Summit Events "Feed URL" value that your Salesforce Administrator sent to you (see step #2 in the Salesforce Administrator section above for details).  
  + Make sure you place the Feed URL between the single quotes and remove the brackets.
 
-![](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Summit%20Events%20page%20code%20section%204-%20Line%20117%20Feed%20URL%20replace.png)
+![](images/Summit%20Events%20page%20code%20section%204-%20Line%20117%20Feed%20URL%20replace.png)
 
 Optional Settings:
 * You can now hide the Calendar until the Audience value is selected - change the "hideCalendarUntilAudience" value to True on line 120 of the code
