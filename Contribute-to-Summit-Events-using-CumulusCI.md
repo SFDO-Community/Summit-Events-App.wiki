@@ -14,7 +14,7 @@ A complete set of general instructions on setting up CumulusCI can be found in t
 
 Following the setting up the [Scratch Org Documentation](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/scatch-org-creation.md#gitting-the-code-get-it)
 
-## [Creating a Branch](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
+## [Create a Branch](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
 
 ## [Commit your Changes](https://docs.github.com/en/github/committing-changes-to-your-project/about-commits)
 * Review the changes within your org
@@ -24,7 +24,7 @@ Following the setting up the [Scratch Org Documentation](https://github.com/SFDO
 `cci task run dx_pull`
 * Review the code and remove any unwanted changes (like Profiles and Page Layouts where the code was removed entirely)
 
-## [Creating a Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
+## [Create a Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 
 ## Reviewing the Pull Request
 Once the Pull Request has been submitted, it'll be reviewed by the Summit Events Team. They will ask questions about the update and may bring the update/enhancement/changes to the monthly team meetings for discussion.
