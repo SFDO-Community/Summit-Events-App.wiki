@@ -28,6 +28,8 @@ Metecho is a Heroku app that works with the Summit Events GitHub repository.  It
 1. Once the task is created, click on that task name and select "Assign" on the Developer window.
 1. Assign yourself as the Developer and hit "save".
 1. You will see a new window where you can select "Create Org".  It will take a couple minutes to create the org, but this org will have Summit Events installed and configured.  There will also be sample data so you can start making edits and changes to your branch.
+> NOTE: If you're new to Summit Events and utilizing Metecho to learn more about the tool, [start here](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/1-%E2%80%93-Create-an-Event) with the documentation.
+
 > Additional Tasks can be added for different things you're hoping to tackle. The idea is that you would make your changes/updates/enhancements and commit those to be review by another contributor.
 
 ### Accessing your Metecho Org
