@@ -1,6 +1,6 @@
 There are two ways to contribute to the Summit Events App.
 
-1. Salesforce CLI
+1. [Salesforce CLI](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-using-Salesforce-CLI)
 1. [Metecho](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-with-Metecho) 
 
 We encourage the community to contribute with their thoughts and ideas, whether they are a developer, admin or a user.  For those that are a User or Admin and not comfortable with Salesforce CLI, we encourage you to connect with us in the Power of Us Hub so we can get you setup with [Metecho](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-with-Metecho). Metecho is all about the "clicks", so no Github or Salesforce CLI experience needed!
