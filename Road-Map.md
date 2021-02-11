@@ -30,7 +30,7 @@ Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Da
 * Updated Documentation for install, setup and additional features (Registration Template)
 * Complete Issues # & #
 * Security Review Update for AppExchange
-* Added additional documentation on how to collaborate (with Metecho & generally)
+* Added additional documentation on how to collaborate (with [Metecho](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-with-Metecho) & generally)
 
 #### Future Contributions (AKA what were you unable to finish at the Sprint)
 * Complete the enhanced Email process
