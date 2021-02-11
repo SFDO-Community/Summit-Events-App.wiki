@@ -7,7 +7,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * Team Leader(s): Ryan Blake, Thad Dahlberg, Jim Hubert
 * GitHub Scribe(s): Ryan Blake, Jim Hubert
 * List of all Contributors: 
-Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Dahlberg, Sam Drella, Katie Gumpertz, Jeff Hilyard, Royce Hodnett, Jim Hubert, Martin Humpolec, Sue Kolles, Elisa Landgraf, Kathleen Lueckeman, John McInnes, Tasha Rucker, Tiago Ruivo, Riley Schill, Kiran Timsina, Brandelle Unkrich, Mike Walter, Donna Whitig, Robert Wynter, Stephanie Zeitz
+Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Dahlberg, Sam Drella, Katie Gumpertz, Jeff Hilyard, Jim Hubert, Martin Humpolec, Sue Kolles, Elisa Landgraf, Kathleen Lueckeman, John McInnes, Tasha Rucker, Tiago Ruivo, Riley Schill, Brandelle Unkrich, Mike Walter, Donna Whitig, Robert Wynter, Stephanie Zeitz, Grace Kim, Corey Snow
 
 
 ### [Project Resources]()
@@ -25,12 +25,15 @@ Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Da
 
 
 ### Project Team Accomplishments
-* Worked through the Guest Registration Protype
+* Worked through the Guest Registration Prototype
+* Meaningful conversation around Guest Registration, calling for a phased approach
 * Highlighted some needs for development as it pertains to the package
 * Updated Documentation for install, setup and additional features (Registration Template)
-* Complete Issues # & #
+* Complete Issues [#272](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/272), 
 * Security Review Update for AppExchange
-* Added additional documentation on how to collaborate (with [Metecho](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-with-Metecho) & generally)
+* Added additional documentation on how to [collaborate](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contributing-to-Summit-Events)
+* Started coding for Registration labels
+* Started POC for "unlimited additional questions"
 
 #### Future Contributions (AKA what were you unable to finish at the Sprint)
 * Complete the enhanced Email process
