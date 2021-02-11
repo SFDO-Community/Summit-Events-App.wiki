@@ -29,7 +29,7 @@ Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Da
 * Meaningful conversation around Guest Registration, calling for a phased approach
 * Highlighted some needs for development as it pertains to the package
 * Updated Documentation for install, setup and additional features (Registration Template)
-* Complete Issues [#272](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/272), 
+* Completed Issues [#272](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/272), [#254](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/254), [#255](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/255), [#204](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues/204), 
 * Security Review Update for AppExchange
 * Added additional documentation on how to [collaborate](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contributing-to-Summit-Events)
 * Started coding for Registration labels
