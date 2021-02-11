@@ -23,6 +23,7 @@
 * [Higher Ed Summit 2019 - San Diego](https://www.youtube.com/watch?v=f1OhT9dKIi0&feature=youtu.be)
 
 ### Community Engagement & Support
+* [Contribute to Summit Events](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contribute-to-Summit-Events-with-Metecho)
 * [Visit the Summit Events App in the Power of US Hub!](https://powerofus.force.com/s/group/0F91E000000bo8OSAQ/sprint-project-summit-events-app)
 
 ### Additional Documentation
