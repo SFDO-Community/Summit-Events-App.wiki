@@ -17,6 +17,12 @@ Following the setting up the [Scratch Org Documentation](https://github.com/SFDO
 ## [Creating a Branch](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
 
 ## [Commit your Changes](https://docs.github.com/en/github/committing-changes-to-your-project/about-commits)
+* Review the changes within your org
+`cci task run list_changes`
+> You may see that Profiles have been updated as well as Page Layouts. DO NOT merge Profiles or changed layouts, unless appropriate.
+* Pull your changes down using the following command
+`cci task run dx_pull`
+* Review the code and remove any unwanted changes (like Profiles and Page Layouts where the code was removed entirely)
 
 ## [Creating a Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 
