@@ -34,9 +34,16 @@ Akhilesh Baddigam, Ryan Blake, Rachel Bloom, Jace Bryan, Rex Clark, Thaddaeus Da
 * Added additional documentation on how to [collaborate](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Contributing-to-Summit-Events)
 * Started POC for "unlimited additional questions"
 * Documentation on Contact Matching updates!
+* Updated layouts
 
 #### Future Contributions (AKA what were you unable to finish at the Sprint)
 * Complete the enhanced Email process
+* Page Layout Updates (In Progress)
+* Update the API Version 51
+* Complete the Documentation cleanup
+* Campaign Functionality (requirements captured)
+* Complete "Phase 1" of Guest Registrant process
+* Screen Shots and details to Registration Page templates
 
 #### Team Needs:
 * need-developer
