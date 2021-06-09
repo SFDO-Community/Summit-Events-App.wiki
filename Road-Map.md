@@ -161,7 +161,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 ### [Project Resources](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Support-Tool-Definition-for-Summit-Events)
 * [Pre-Sprint Notes](https://docs.google.com/document/d/1ljCZ6RZoeNVv-Wcx9G7K0QjsjhsM3E9rE6akRAi6XTo/)
 * [Summit Events Documentation](https://drive.google.com/drive/u/0/folders/1voUSQxPJnmdWStmiPwfnIW7XMhuxdQHS)
-* [Metecho](https://metecho.herokuapp.com/repositories/summit-events-app)
+* [Metecho](https://metecho.herokuapp.com/projects/summit-events-app)
 * [Jamboard](https://jamboard.google.com/d/1gdhTuBpI4GD3Zp0mYCIdpzRj-UUCcRfnLviENsf5eNY/viewer?f=0)
 
 ### Project Goals
