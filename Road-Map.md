@@ -15,6 +15,8 @@ Ryan Blake, Thaddaeus Dahlberg, Jeff Hilyard, Jim Hubert, Mike Walter, Donna Whi
 * [Issues Log](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues) 
 * [Google Drive](https://drive.google.com/drive/u/3/my-drive?ths=true)
 * [Intro Slides](https://docs.google.com/presentation/d/1X9nR4__H8ov0It8fLKZOFEvM7mlFA_ZOfGuUH7rGBFg/edit?usp=sharing)
+* [Project Board](https://github.com/SFDO-Community-Sprints/Summit-Events-App/projects/8)
+* [Security Review Board](https://github.com/SFDO-Community-Sprints/Summit-Events-App/projects/7)
 
 
 ### Project Goals
@@ -32,13 +34,13 @@ Ryan Blake, Thaddaeus Dahlberg, Jeff Hilyard, Jim Hubert, Mike Walter, Donna Whi
 * Refined the false positive document for security review
 * Initial Robot run on a Robot Test!!!
 
-#### Future Contributions (AKA what were you unable to finish at the Sprint)
+### Future Contributions (AKA what were you unable to finish at the Sprint)
 * Complete Robot Framework for front-end testing
 * Review and Test pull requests to add to post security review package
 * Complete initial development/iteration of Guest Registration and Additional Question functionality
 
 
-#### Team Needs:
+### Team Needs:
 * need-developer
 * need-doc-writer
 * need-qa-tester
@@ -57,8 +59,6 @@ Ryan Blake, Thaddaeus Dahlberg, Jeff Hilyard, Jim Hubert, Mike Walter, Donna Whi
 <----------------------------------------------------Future Sprints----------------------------------------------------->
 
 ***
-
-## Sprint Four - 2020
 
 Wait-list Functionality
 
