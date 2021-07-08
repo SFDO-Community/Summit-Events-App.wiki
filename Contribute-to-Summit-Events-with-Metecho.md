@@ -19,7 +19,14 @@ Metecho is a Heroku app that works with the Summit Events GitHub repository.  It
 1. Click on the Summit Events App icon to go into the Summit Events Metecho
 > Note: You do have to be a contributor to the Summit Events repository to see the option. If you don’t see the repository, please verify that you have Contributor level access to the GitHub repository. See pre-requisites above for how to request access.
 
-### Creating a Branch & Scratch Org
+### Development, Testing and Learning
+In Metecho, you can either create a scratch org to test the application or learn how it works. You can also create a branch, contributing towards the development of the project.  Depending on your purpose you'll want to follow the appropriate steps below:
+
+#### Creating a Scratch Org Only (No Development)
+1. From the main page, click on the "Create Scratch Org" button under "My Project Scratch Org" on the right side of the screen.
+2. This will create a scratch org that you can utilize to learn and test the Summit Events App from the main branch.
+
+#### Creating a Branch & Scratch Org
 1. From the main menu, you can see other scratch orgs that have been created.
 1. To create a new scratch org, click “Create an Epic". This "Epic" will create a new branch in Github.
 1. Create a new branch or select an existing branch. The branches available need to be a "feature" branch.
