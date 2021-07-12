@@ -1,5 +1,60 @@
 Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints.
 
+## July Virtual 2021 - Mini-Sprint #2
+
+### Project Team
+Help us give you the thanks you deserve and ensure future contributors know who to contact if they have questions! Please ensure that all contributing members of the team are included.
+* Team Leader(s): Ryan Blake, Thad Dahlberg, Jim Hubert
+* GitHub Scribe(s): 
+* List of all Contributors:
+
+
+### [Project Resources]()
+* [Github Wiki](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki) 
+* [Issues Log](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues) 
+* [Google Drive](https://drive.google.com/drive/u/3/my-drive?ths=true)
+* [Intro Slides]()
+* [Project Board](https://github.com/SFDO-Community-Sprints/Summit-Events-App/projects/8)
+* [Security Review Board](https://github.com/SFDO-Community-Sprints/Summit-Events-App/projects/7)
+
+
+### Project Goals
+* Test and validate pending enhancements (Admin Calendar, Layouts and labeling, Appointments)
+* Hosted Guest registration & Additional Questions (continued)
+* Outline differences between “Appointments” and Additional Questions
+* Guided support and training – script writing
+
+### Project Team Accomplishments
+
+### Future Contributions (AKA what were you unable to finish at the Sprint)
+
+### Team Needs:
+
+
+### Prior to July Mini-Sprint 2021
+* Security Review #2 Submitted
+
+
+***
+<----------------------------------------------------Future Sprints----------------------------------------------------->
+
+***
+
+Wait-list Functionality
+
+* Enable Wait-list from Summit Events
+* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
+* Wait-list Order and “Waitlist” Status
+* Trigger to Promote from Waitlist to registered if capacity because available.
+* If Payment involved, open registration to complete payment process
+* Date Stamp and Expiration if payment not received
+
+
+***
+
+<----------------------------------------------------Past Sprints----------------------------------------------------->
+
+***
 ## Sprint Four - June Virtual 2021
 
 ### Project Team
@@ -53,28 +108,6 @@ Ryan Blake, Thaddaeus Dahlberg, Jeff Hilyard, Jim Hubert, Mike Walter, Donna Whi
 * Submitted for security review and updated based on feedback
 * cleaned up values and depricated appropraite pages (like school specific templates)
 
-
-
-***
-<----------------------------------------------------Future Sprints----------------------------------------------------->
-
-***
-
-Wait-list Functionality
-
-* Enable Wait-list from Summit Events
-* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
-* Wait-list Order and “Waitlist” Status
-* Trigger to Promote from Waitlist to registered if capacity because available.
-* If Payment involved, open registration to complete payment process
-* Date Stamp and Expiration if payment not received
-
-
-***
-
-<----------------------------------------------------Past Sprints----------------------------------------------------->
-
-***
 
 ## Sprint Three - February Virtual 2021
 
