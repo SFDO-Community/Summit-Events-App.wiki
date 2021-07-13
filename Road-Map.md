@@ -33,6 +33,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 
 ### Prior to July Mini-Sprint 2021
 * Security Review #2 Submitted
+* Testing new features in Metecho
 
 
 ***
