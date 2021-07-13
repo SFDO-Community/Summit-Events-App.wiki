@@ -13,7 +13,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * [Intro Slides](https://docs.google.com/presentation/d/1EXig7qfqmByULdzxhnuuJKF3jlaeGY7vTrbS3IU_ND8/edit?usp=sharing)
 * [Github Wiki](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki) 
 * [Issues Log](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues) 
-* [Google Drive](https://drive.google.com/drive/u/4/my-drive?ths=true)
+* [Google Drive](https://drive.google.com/drive/folders/11YpCMsRjfaVh6A_Zwevar-I_szVnvqyH?usp=sharing)
 * [Project Board](https://github.com/SFDO-Community-Sprints/Summit-Events-App/projects/9)
 * [Script Guide](https://docs.google.com/spreadsheets/d/1qdlvxa0OmfswJ3MgRtI-mJF5odtjWab8BoJfNpYnKsY/edit?usp=drive_web&ouid=104694467684698371472)
 
