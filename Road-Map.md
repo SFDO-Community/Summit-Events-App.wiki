@@ -9,7 +9,7 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * List of all Contributors:
 
 
-### [Project Resources]()
+### Project Resources
 * [Intro Slides](https://docs.google.com/presentation/d/1EXig7qfqmByULdzxhnuuJKF3jlaeGY7vTrbS3IU_ND8/edit?usp=sharing)
 * [Github Wiki](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki) 
 * [Issues Log](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues) 
