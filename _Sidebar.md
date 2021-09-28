@@ -6,7 +6,7 @@
 1. [Setting Up Summit Events After Installing Package](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0a-%E2%80%93-Setting-Up-Summit-Events-After-Installing-Package)
 1. [Steps To Do Before You Start Using Summit Events](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0b--%E2%80%93--Steps-To-Do-Before-You-Start-Using-Summit-Events)
 1. [Setup Contact Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Contact-Matching)
-1. [Setup Lead Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Lead-Matching)
+1. [Setup Lead Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c-%E2%80%93-Setup-Lead-Matching)
 1. [Create an Event](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/1-%E2%80%93-Create-an-Event)
 1. [Create an Event Instance](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/2-%E2%80%93-Create-an-Event-Instance)
 1. [View and Edit Event Registration](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/3-%E2%80%93-View-and-Edit-Event-Registration)
