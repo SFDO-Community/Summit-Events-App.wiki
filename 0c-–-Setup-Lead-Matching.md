@@ -1,4 +1,4 @@
-_Note:  This is optional functionality, if your organization does not use Leads or does not want to match Summit Events Registration records with Leads then you can stop reading and skip this step_
+_Note:  This is optional functionality, if your organization does not use Leads or does not want to match Summit Events Registration records with Leads then you can stop reading and skip this step_  [If you are looking for Contact Matching instead click here](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c--%E2%80%93-Setup-Contact-Matching)
 
 When a Summit Events Registration record is created several fields about the person registering are populated.   These values only exist in the Summit Events Registration object unless you select a Contact or Lead Matching Rule on the Summit Events record.  If you select a Lead Matching Rule on the Summit Events record this rule will check to see if a Lead record exists in Salesforce for this person:
 * If the Lead Matching Rule finds a Lead record that matches the rule logic, it matches this Lead with the Summit Events Registration record.
