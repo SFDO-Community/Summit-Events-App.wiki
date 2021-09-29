@@ -32,4 +32,4 @@ To setup your custom field mappings:
 
 Here is an example of what the Custom Metadata records look like:
 
-![Summit Events Custom Metadata example](images/Summit%20Events%20Contact%20Matching%20Mappings%20Custom%20Metadata%20screenshot.png)
+![Summit Events Custom Metadata example](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Lead%20Matching%20Custom%20Metadata%20Mappings.png?raw=true)
