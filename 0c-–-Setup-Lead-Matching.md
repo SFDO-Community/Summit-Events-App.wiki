@@ -30,6 +30,6 @@ To setup your custom field mappings:
 3) Create a Custom Metadata record for each field value you want to be added to the Lead record.  Note that you have the option to either map values from the Summit Events Registration record or add hardcoded values that will be added to the Lead record.
       + If you are mapping field values from Summit Events Registration make sure you use the field API name, not the field label.
 
-Here is an example of what the Custom Metadata records look like:
+Here is an example of what the Custom Metadata records look like for Leads:
 
 ![Summit Events Custom Metadata example](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Lead%20Matching%20Custom%20Metadata%20Mappings.png?raw=true)
