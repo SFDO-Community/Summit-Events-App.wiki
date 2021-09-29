@@ -12,6 +12,13 @@ _Note that when using a Salesforce Duplicate Rule it is important that you set t
   
 ![Lead Duplicate Rule Settings](https://raw.githubusercontent.com/SFDO-Community-Sprints/Summit-Events-App/master/images/Lead%20Duplicate%20Rule%20settings%20screenshot%20for%20Summit%20Events%20matching.png)
 
+# How to Set Fields on Summit Events record to Use Lead Matching Rules
+## Option 1: Contact Matching first, then Lead Matching if Contact match not found
+![Both Contact Matching and Lead Matching setup on an event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Contact%20and%20Lead%20Matching%20Setup%20when%20using%20both%20on%20Summit%20Event%20record.png?raw=true)
+
+## Option 2:  Lead Matching only
+![Lead Matching only setup on an event record](https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/images/Lead%20Matching%20only%20Setup%20on%20Summit%20Event%20record.png?raw=true)
+
 # Field Values Automatically Added to Leads When Matching Rules Create New Leads
 
 When a new Lead is created by the Lead Matching Rule the following fields from the Summit Events Registration record are automatically added to the Lead record:
