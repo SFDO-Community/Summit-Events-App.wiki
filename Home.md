@@ -10,7 +10,7 @@ The Summit Events App is a sustainable open source community events app that ser
 
 [1]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/scatch-org-creation.md> "Setting up Summit Events App for Scratch org Development"
 [2]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/Prod-Install.md> "How to install Summit Events in Production, Sandbox, or Dev org"
-[3]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/set-up.md> "How to set up Summit Events in Salesforce"
+[3]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0a-%E2%80%93-Setting-Up-Summit-Events-After-Installing-Package> "How to set up Summit Events in Salesforce"
 [4]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/CumulusCI-notes.md> "Notes on using Cumulus CI"
 [5]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/GIT-notes.md> "Notes on using GIT"
 [6]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/LICENSE.md> "License"
