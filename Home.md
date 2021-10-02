@@ -6,7 +6,7 @@ The Summit Events App is a sustainable open source community events app that ser
 
 * [V2MOM: Vision, Values, Methods, Obstacles, and Measures](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/V2MOM)
 * [Project Roadmap](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/Road-Map)
-* [Recorded Demo](https://www.youtube.com/channel/UCfc-Xkm-RrNxsK6Bs3KO6Rw)
+* [YouTube Channel](https://www.youtube.com/channel/UCfc-Xkm-RrNxsK6Bs3KO6Rw) - More recorded demos to come!
 
 [1]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/scatch-org-creation.md> "Setting up Summit Events App for Scratch org Development"
 [2]: <https://github.com/SFDO-Community-Sprints/Summit-Events-App/blob/master/docs/Prod-Install.md> "How to install Summit Events in Production, Sandbox, or Dev org"
