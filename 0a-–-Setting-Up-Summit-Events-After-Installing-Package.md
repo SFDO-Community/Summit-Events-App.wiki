@@ -1,3 +1,7 @@
+[![Summit Events Post Installation Video](https://img.youtube.com/vi/ph1LAh6FoQY/0.jpg)](https://www.youtube.com/embed/ph1LAh6FoQY)
+
+_Click image to watch post install video._
+
 ## Create a site subdomain
 If your org does not already have a Salesforce “Site,” which is used to display public visual force pages, you will need to set up one. If your org has one set up, you may use the existing Site.
 
