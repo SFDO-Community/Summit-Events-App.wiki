@@ -1,5 +1,28 @@
 Developments identified below are articulating when development will start with a release of the development in the following Trimester Sprints.
 
+
+
+
+***
+<----------------------------------------------------Future Sprints----------------------------------------------------->
+
+***
+
+Wait-list Functionality
+
+* Enable Wait-list from Summit Events
+* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
+* Wait-list Order and “Waitlist” Status
+* Trigger to Promote from Waitlist to registered if capacity because available.
+* If Payment involved, open registration to complete payment process
+* Date Stamp and Expiration if payment not received
+
+
+***
+
+<----------------------------------------------------Past Sprints----------------------------------------------------->
+
+***
 ## July Virtual 2021 - Mini-Sprint #2
 
 ### Project Team
@@ -35,27 +58,6 @@ Help us give you the thanks you deserve and ensure future contributors know who 
 * Security Review #2 Submitted
 * Testing new features in Metecho
 
-
-***
-<----------------------------------------------------Future Sprints----------------------------------------------------->
-
-***
-
-Wait-list Functionality
-
-* Enable Wait-list from Summit Events
-* If Instance reaches capacity, wait-list begins and defaults submitted registration to wait-list status
-* Wait-list Order and “Waitlist” Status
-* Trigger to Promote from Waitlist to registered if capacity because available.
-* If Payment involved, open registration to complete payment process
-* Date Stamp and Expiration if payment not received
-
-
-***
-
-<----------------------------------------------------Past Sprints----------------------------------------------------->
-
-***
 ## Sprint Four - June Virtual 2021
 
 ### Project Team
