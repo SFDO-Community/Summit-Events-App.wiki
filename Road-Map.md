@@ -12,6 +12,7 @@ Thank you to the volunteers who contributed and engaged during this sprint!
 ### [Project Resources]()
 * [Github Wiki](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki) 
 * [Issues Log](https://github.com/SFDO-Community-Sprints/Summit-Events-App/issues) 
+* [Working Doc utilized for Sprint](https://docs.google.com/spreadsheets/d/19TEqDSAKlKeTrtwqTQIQq8hUdtcnDGLU-fDZ25RQPcg/edit?usp=sharing)
 * [Google Drive](https://drive.google.com/drive/u/3/my-drive?ths=true)
 * [Intro Slides](https://docs.google.com/presentation/d/1AMd56gsVe9OxvHOL1u4JbP3KbsP7kdkilhHAmEzADXY/edit?usp=sharing)
 
