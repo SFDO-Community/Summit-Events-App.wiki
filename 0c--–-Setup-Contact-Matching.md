@@ -44,4 +44,4 @@ Here is an example of what the Custom Metadata records look like for Contacts:
 
 ![Summit Events Custom Metadata example](images/Summit%20Events%20Contact%20Matching%20Mappings%20Custom%20Metadata%20screenshot.png)
 
-[Optional Next Step if you use Leads: Setup Lead Matching](https://github.com/SFDO-Community-Sprints/Summit-Events-App/wiki/0c-%E2%80%93-Setup-Lead-Matching)
+[Optional Next Step if you use Leads: Setup Lead Matching](https://github.com/SFDO-Community/Summit-Events-App/wiki/0c-%E2%80%93-Setup-Lead-Matching)
