@@ -1,6 +1,7 @@
 *Note: Summit Event's Documentation is being transitioned to our new documentation site.*
 
-**Please see the new [Summit Events documentation site](https://sfdo-community-sprints.github.io/summit-events-app-documentation/) for the latest version of this documentation.**
+<span style="color: red;">
+**Please see the new [Summit Events documentation site](https://sfdo-community-sprints.github.io/summit-events-app-documentation/) for the latest version of this documentation.**</span>
 
 
 
