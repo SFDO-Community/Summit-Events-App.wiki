@@ -1,3 +1,12 @@
+*Note: Summit Event's Documentation is being transitioned to our new documentation site.*
+
+**Please see the new [Summit Events documentation site](https://sfdo-community-sprints.github.io/summit-events-app-documentation/) for the latest version of this documentation.**
+
+
+
+====
+
+
 <a href="https://www.youtube.com/embed/ph1LAh6FoQY" target="_blank">![Summit Events Post Installation Video](https://img.youtube.com/vi/ph1LAh6FoQY/0.jpg)</a>
 <br/>_Click image to watch post install video._
 
