@@ -1,3 +1,11 @@
+
+***
+
+>**We're Moving!!!  At least, the documentation is! We are transition our documentation to a new site, so please bare with us as we make updates on the [new site ](https://sfdo-community-sprints.github.io/summit-events-app-documentation/). You may be referred back to this Wiki at times, though the latest updates will be found there.**
+
+
+***
+
 # What is Summit Events?
 
 The Summit Events App is a sustainable open source community events app that serves a broad variety of needs for EDUs and NGOs. The event solution has the flexibility needed to offer events of different types: paid, free, group, guests, and individual. The solution will include the full life cycle of the event: registration, receipting, confirmation, reporting and web faced exposure. This solution facilitates a Salesforce connected campus and will be compatible with Salesforce.org’s Data Architectures. 
