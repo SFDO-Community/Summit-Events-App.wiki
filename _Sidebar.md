@@ -15,8 +15,8 @@
 1. [Create an Event Email](https://github.com/SFDO-Community/Summit-Events-App/wiki/6-%E2%80%93-Create-an-Event-Email)
 
 ### Community Engagement & Support
-* [Contribute to Summit Events](https://github.com/SFDO-Community/Summit-Events-App/wiki/Contributing-to-Summit-Events)
-* [Visit the Summit Events App in the Power of US Hub!](https://powerofus.force.com/s/group/0F91E000000bo8OSAQ/sprint-project-summit-events-app)
+* [Contribute to Summit Events](https://sfdo-community-sprints.github.io/summit-events-app-documentation/docs/project-info/Contributing-to-Summit-Events/)
+* [Visit the Summit Events App in the Power of US Hub!](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000kHi2SAE?tab=discussion&sort=LAST_MODIFIED_DATE_DESC)
 
 ### Demos/Recordings
 * [Latest Demo - March 2020](https://stthomas.zoom.us/rec/play/7JQpceuoqj03GYGT5gSDUfMoW43rJq-s13JL-aENxBqwUXVRNgKkZLURZ7eMpSdBz3AK4f8bDToecuUf?startTime=1585079741000&_x_zm_rtaid=SgeYI3aNSYiMtMXEBn0KIQ.1585950513439.27f6ac6e8370c20412dce88e54fdb019&_x_zm_rhtaid=158)
