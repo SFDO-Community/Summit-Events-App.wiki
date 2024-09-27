@@ -1,7 +1,7 @@
 
 ***
 
->**We're Moving!!!  At least, the documentation is! We are transition our documentation to a new site, so please bare with us as we make updates on the [new site ](https://sfdo-community-sprints.github.io/summit-events-app-documentation/). You may be referred back to this Wiki at times, though the latest updates will be found there.**
+>**We're Moving!!!  At least, the documentation is! **The Summit Events Documentation has been transitioned our documentation to a new site**, so please bare with us as we make updates on the [new site ](https://sfdo-community-sprints.github.io/summit-events-app-documentation/). You may be referred back to this Wiki at times, though the latest updates will be found there.**
 
 
 ***
